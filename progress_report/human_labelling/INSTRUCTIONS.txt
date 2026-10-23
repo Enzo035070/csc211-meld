@@ -1,0 +1,6 @@
+Listen to each clip in clips/ in order and fill in your own labels CSV.
+Allowed labels (type exactly): anger, joy, neutral, sadness
+Judge from what you hear, as a listener would. Do not look at eval_set.csv.
+Do not discuss clips with your partner until both of you are finished.
+confidence_1to3: 1 = guessing, 3 = sure.
+Write your start and end time at the top of notes for the first and last clip (needed for the cost comparison).

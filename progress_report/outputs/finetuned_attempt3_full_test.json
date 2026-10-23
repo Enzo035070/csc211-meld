@@ -1,0 +1,27 @@
+{
+  "n_clips": 1983,
+  "macro_f1": 0.3028,
+  "accuracy": 0.3802,
+  "per_class_f1": {
+    "anger": 0.2795,
+    "joy": 0.2862,
+    "neutral": 0.5098,
+    "sadness": 0.1356
+  },
+  "dev": {
+    "best_epoch": 3,
+    "best_val_macro_f1": 0.3012,
+    "val_accuracy_at_best": 0.3514
+  },
+  "epochs_run": 5,
+  "train_seconds": 661.7,
+  "learning_rates": {
+    "pretrained_layers": 1e-05,
+    "new_layers": 0.001
+  },
+  "frozen_epochs": 1,
+  "timing_seconds_on_eval": {
+    "loading_and_model": 1.555,
+    "n_clips": 200
+  }
+}

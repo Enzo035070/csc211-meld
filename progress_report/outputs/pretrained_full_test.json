@@ -1,0 +1,16 @@
+{
+  "n_clips": 1983,
+  "chosen_C": 0.01,
+  "macro_f1": 0.3667,
+  "accuracy": 0.4019,
+  "per_class_f1": {
+    "anger": 0.4303,
+    "joy": 0.3089,
+    "neutral": 0.486,
+    "sadness": 0.2418
+  },
+  "timing_seconds_on_eval": {
+    "embedding_and_classifier": 2.602,
+    "n_clips": 200
+  }
+}

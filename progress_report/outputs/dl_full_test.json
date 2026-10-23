@@ -1,0 +1,21 @@
+{
+  "n_clips": 1983,
+  "macro_f1": 0.3347,
+  "accuracy": 0.4604,
+  "per_class_f1": {
+    "anger": 0.2986,
+    "joy": 0.2267,
+    "neutral": 0.633,
+    "sadness": 0.1807
+  },
+  "timing_seconds_on_eval": {
+    "features": 4.216,
+    "model": 0.109,
+    "n_clips": 200
+  },
+  "model": {
+    "width": 16,
+    "seed": 213,
+    "checkpoint": "D:\\csc211-meld\\progress_report\\dl_runs\\w16_s213\\best.pt"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "label_set": "emotion4",
+  "acoustic": {
+    "hi": 0.1,
+    "lo": -0.5,
+    "bright": -0.25,
+    "feature_stats": {
+      "energy_db": {
+        "mean": -28.919726431820195,
+        "std": 4.317095495718748
+      },
+      "pitch_var_st": {
+        "mean": 6.083576479469751,
+        "std": 2.285513161385165
+      },
+      "rate": {
+        "mean": 7.621089390102587,
+        "std": 1.6949209948808515
+      },
+      "brightness": {
+        "mean": 1820.2086563401595,
+        "std": 336.89179970620376
+      }
+    },
+    "dev_macro_f1": 0.3218792658334441
+  },
+  "lexicon": {
+    "threshold": 0.3,
+    "dev_macro_f1": 0.3626490625387675
+  },
+  "timing_seconds_on_eval": {
+    "acoustic": 2.6696200999999746,
+    "lexicon": 0.008095799999864539,
+    "n_clips": 200
+  }
+}

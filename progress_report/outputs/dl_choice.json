@@ -1,0 +1,18 @@
+{
+  "width": 16,
+  "seed": 213,
+  "run_dir": "D:\\csc211-meld\\progress_report\\dl_runs\\w16_s213",
+  "checkpoint": "D:\\csc211-meld\\progress_report\\dl_runs\\w16_s213\\best.pt",
+  "best_val_macro_f1": 0.3861104276369654,
+  "best_epoch": 16,
+  "width_mean_val_macro_f1": {
+    "16": 0.3746,
+    "32": 0.3716,
+    "64": 0.3745
+  },
+  "width_sd_val_macro_f1": {
+    "16": 0.0164,
+    "32": 0.0083,
+    "64": 0.0111
+  }
+}

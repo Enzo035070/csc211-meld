@@ -1,0 +1,795 @@
+clip_id,split,path,label,Emotion,Sentiment,Speaker,Utterance,duration
+dia0_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia0_utt0.flac,sadness,sadness,negative,Phoebe,"Oh my God, hes lost it. Hes totally lost it.",2.7946875
+dia1_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt0.flac,neutral,neutral,neutral,Ross,"Or! Or, we could go to the bank, close our accounts and cut them off at the source.",6.272
+dia1_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt1.flac,joy,joy,positive,Chandler,Youre a genius!,1.6426875
+dia1_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt2.flac,sadness,sadness,negative,Joey,"Aww, man, now we wont be bank buddies!",3.3066875
+dia1_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt3.flac,neutral,neutral,neutral,Chandler,"Now, theres two reasons.",1.3866875
+dia1_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt4.flac,neutral,neutral,neutral,Phoebe,Hey.,1.0453125
+dia1_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt5.flac,joy,joy,positive,All,Hey!,1.1093125
+dia1_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt6.flac,neutral,neutral,neutral,Phoebe,"Ohh, you guys, remember that cute client I told you about? I bit him.",5.5253125
+dia1_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt9.flac,neutral,neutral,neutral,Ross,And,2.176
+dia1_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt12.flac,neutral,neutral,neutral,Monica,"Well, next time your massaging him, you should try and distract yourself.",8.5546875
+dia1_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt13.flac,joy,joy,positive,Joey,Yeah! Yeah! Yeah! Like-like when Im doing something exciting and I dont wanna get,7.36
+dia1_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt14.flac,neutral,neutral,neutral,Chandler,"Thank you, Joey.",1.088
+dia1_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia1_utt15.flac,neutral,neutral,neutral,Joey,"No-no, thank you.",1.1093125
+dia2_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia2_utt0.flac,neutral,neutral,neutral,Joey,"Hey Estelle, listen",3.9893125
+dia2_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia2_utt4.flac,joy,joy,positive,Joey,Yeah!,1.2373125
+dia2_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia2_utt5.flac,neutral,neutral,neutral,Estelle,"Oh well, no harm, no foul.",3.0933125
+dia3_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia3_utt0.flac,neutral,neutral,neutral,Gary,"Okay, you guys free tonight?",1.344
+dia3_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia3_utt1.flac,joy,joy,positive,Ross,Yeah!!,1.6853125
+dia4_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt0.flac,neutral,neutral,neutral,Ross,Yes? Yes?! How can I help you?,2.752
+dia4_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt1.flac,neutral,neutral,neutral,Guy,"Yeah, we werewe were just looking around.",1.8133125
+dia4_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt3.flac,neutral,neutral,neutral,Ross,"What exactly were you looking for, hmm?",2.5173125
+dia4_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt4.flac,neutral,neutral,neutral,Ross,"Perhaps,  perhaps Dr. Chester Stocks musings on the Smiledon Californicus?",7.1893125
+dia4_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt5.flac,neutral,neutral,neutral,Guy,Uhh.,1.1733125
+dia4_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt7.flac,neutral,neutral,neutral,Woman,"Uh, actually I find Marions views far too progressionist.",4.608
+dia4_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt8.flac,neutral,neutral,neutral,Ross,I find Marions views far too progressionist.,3.3066875
+dia4_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt10.flac,neutral,neutral,neutral,Ross,"Im a professor here uh, RossGeller.",2.2186875
+dia4_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia4_utt14.flac,neutral,neutral,neutral,Ross,"Well I uh, I skipped forth grade.",4.0533125
+dia5_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt0.flac,anger,anger,negative,Ross,You had no right to tell me you ever had feelings for me.,2.688
+dia5_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt2.flac,anger,anger,negative,Ross,I was doing great with Julie before I found out about you.,3.52
+dia5_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt3.flac,anger,anger,negative,Rachel,"Hey, I was doin' great before I found out about you. You think it's easy for me to see you with Julie?",4.608
+dia5_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt4.flac,anger,anger,negative,Ross,The point is I...,1.1946875
+dia5_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt5.flac,anger,anger,negative,Ross,"I don't need this right now, OK.",1.664
+dia5_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt6.flac,anger,anger,negative,Ross,"It, it's too late, I'm with somebody else, I'm happy.",4.928
+dia5_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt7.flac,anger,anger,negative,Ross,This ship has sailed.,2.9653125
+dia5_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt8.flac,anger,anger,negative,Rachel,"Alright, fine, you go ahead and you do that, alright Ross.",2.4106875
+dia5_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt10.flac,anger,anger,negative,Rachel,Cause I don't need your stupid ship.,1.3866875
+dia5_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia5_utt11.flac,anger,anger,negative,Ross,Good.,1.0453125
+dia6_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia6_utt0.flac,joy,joy,positive,Phoebe,"Oh, it's so romantic to send people off on their honeymoon.",4.352
+dia6_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia6_utt2.flac,neutral,neutral,neutral,Phoebe,All in good time my love.,3.008
+dia6_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia6_utt3.flac,neutral,neutral,neutral,Phoebe,All in good time.,3.1146875
+dia6_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia6_utt5.flac,sadness,sadness,negative,Phoebe,I left my guitar in their apartment.,1.984
+dia6_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia6_utt6.flac,neutral,neutral,neutral,Phoebe,Well you can let me in later.,1.664
+dia6_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia6_utt7.flac,neutral,neutral,neutral,Joey,"I dont have a key, they took mine to give to you.",2.3466875
+dia7_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt0.flac,joy,joy,positive,Ross,Wow! It looks like we got a lot of good stuff.,1.856
+dia7_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt1.flac,joy,joy,positive,Rachel,"Oh we did, but my mom got us the greatest gift of all.",2.8373125
+dia7_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt2.flac,neutral,neutral,neutral,Ross,A,1.9626875
+dia7_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt3.flac,neutral,neutral,neutral,Rachel,No. Shes going to live with us for eight weeks.,4.1386875
+dia7_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt5.flac,joy,joy,positive,Rachel,Yes! Shes gonna help us take care of the baby! Woo-hoo.,3.7973125
+dia7_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt7.flac,anger,anger,negative,Ross,"I mean shes a very nice woman, but there is no way we can take eight weeks of her.",4.352
+dia7_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia7_utt10.flac,joy,joy,positive,Ross,Hi roomie!,2.2186875
+dia8_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt0.flac,neutral,neutral,neutral,Monica,Hey! What did you decide to do about the movie?,2.5173125
+dia8_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt1.flac,neutral,neutral,neutral,Joey,I dont know!,2.3893125
+dia8_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt2.flac,neutral,neutral,neutral,Joey,Its not like its porn!,1.472
+dia8_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt3.flac,neutral,neutral,neutral,Joey,"This is a serious, legitimate movie.",2.6026875
+dia8_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt4.flac,neutral,neutral,neutral,Joey,And the nudity is really important to the story.,2.432
+dia8_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt5.flac,neutral,neutral,neutral,Monica,Thats what you say about porn.,2.176
+dia8_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt6.flac,neutral,neutral,neutral,Joey,Youre right. Maybe I shouldnt even go on the call back.,2.3466875
+dia8_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt7.flac,joy,joy,positive,Monica,"No! No you should! A lot of major actors do nude scenes! I mean, the chance to star in a movie? Come on!",6.8053125
+dia8_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt8.flac,neutral,neutral,neutral,Joey,Well thats true.,1.024
+dia8_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt9.flac,neutral,neutral,neutral,Joey,And I am only naked in one scene.,2.752
+dia8_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt10.flac,neutral,neutral,neutral,Joey,Plus it sounds really great.,1.536
+dia8_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt11.flac,neutral,neutral,neutral,Joey,My characters catholic and he falls in love with this Jewish girl.,3.0933125
+dia8_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt12.flac,neutral,neutral,neutral,Joey,Who run away together and they get caught in this big rainstorm.,2.688
+dia8_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt13.flac,neutral,neutral,neutral,Joey,So we go into this barn and undress each other and hold each other.,3.5626875
+dia8_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia8_utt14.flac,joy,joy,positive,Joey,Its really sweet and-and tender.,3.0506875
+dia9_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt0.flac,neutral,neutral,neutral,Joey,"Hey, whats up?",1.6426875
+dia9_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt1.flac,sadness,sadness,negative,Chandler,"Nothing, Monica and I had a stupid fight.",2.1333125
+dia9_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt2.flac,neutral,neutral,neutral,Joey,"But youre still moving in together, right? Because my ad came out today.",3.4346875
+dia9_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt3.flac,joy,joy,positive,Chandler,"""Wanted. Female roommate, non-smoker, non-ugly."" Nice!",3.4346875
+dia9_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt4.flac,neutral,neutral,neutral,Joey,Yeah?,1.5146875
+dia9_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt5.flac,neutral,neutral,neutral,Joey,"I just figured yknow, after living with you itd be an interesting change of pace to have a female roommate, yknow?",4.6293125
+dia9_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt6.flac,neutral,neutral,neutral,Joey,"Someone I can learn from, someone-someone whos different than me.",3.648
+dia9_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia9_utt7.flac,neutral,neutral,neutral,Joey,And whats more different than me. A guy whos,3.6693125
+dia10_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt0.flac,neutral,neutral,neutral,Ross,So where are we going next?,1.0026875
+dia10_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt1.flac,neutral,neutral,neutral,Gary,This witness won't return my calls so we're gonna see if we can surprise him coming home.,3.3493125
+dia10_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt3.flac,joy,joy,positive,Joey,"Come on man!  Listen so uh, are you gonna squeeze the perps shoes a little bit before he lawyers up?",6.1013125
+dia10_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt4.flac,anger,anger,negative,Gary,It's a witness not a perp. And no one talks like that!,2.496
+dia10_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt6.flac,anger,anger,negative,Joey,Oh what? Like your Mr. Cop!,1.7493125
+dia10_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt7.flac,anger,anger,negative,Ross,"Hey, I'm more cop than you two!",1.984
+dia10_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt8.flac,neutral,neutral,neutral,Chandler,How do you figure that?,1.6426875
+dia10_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia10_utt9.flac,neutral,neutral,neutral,Ross,"Hello! I'm in the front seat, okay? I'm Gary's partner!",5.3546875
+dia11_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt0.flac,neutral,neutral,neutral,Phoebe,I guess so.,1.1306875
+dia11_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt1.flac,neutral,neutral,neutral,Rachel,Here you go. Thank you!,2.3893125
+dia11_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt4.flac,anger,anger,negative,Phoebe,"Rachel Karen Green, where's the other earring?!",2.4746875
+dia11_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt6.flac,neutral,neutral,neutral,Rachel,"I know it's in the apartment, but I",3.5626875
+dia11_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt8.flac,anger,anger,negative,Rachel,Tell her to wear her own earrings.,3.328
+dia11_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt10.flac,anger,anger,negative,Rachel,Nooo! Nooooo! You lent me Monica's earrings?! I'm not allowed to borrow her stuff!,6.272
+dia11_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia11_utt12.flac,anger,anger,negative,Rachel,Because I lose her stuff!,1.728
+dia12_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia12_utt0.flac,neutral,neutral,neutral,Ross,"Uh Phoebe, can I see you for a second?",1.664
+dia12_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia12_utt1.flac,neutral,neutral,neutral,Phoebe,Yeah!,1.8773125
+dia12_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia12_utt2.flac,neutral,neutral,neutral,Phoebe,Whats going on?,1.7493125
+dia12_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia12_utt4.flac,sadness,sadness,negative,Phoebe,Oh my God! Why would you play hide and seek with someone you know is a flight risk?!,5.44
+dia13_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt0.flac,neutral,neutral,neutral,Dr. Harad,Okay. You ready to push again?,1.9626875
+dia13_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt1.flac,anger,anger,negative,Phoebe,I already had a baby. Leave me alone.,2.304
+dia13_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt2.flac,joy,joy,positive,Frank,"Okay, okay, come on, you can do it. You can do it!",3.3493125
+dia13_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt3.flac,joy,joy,positive,Frank,Yeah!!,1.4293125
+dia13_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt4.flac,joy,joy,positive,Frank,Little Leslie is here!,1.9626875
+dia13_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt8.flac,joy,joy,positive,Frank,"Come on little Chandler, it's time to be born. Come on little Chandler! Come on!",4.5653125
+dia13_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt9.flac,joy,joy,positive,Dr. Harad,"All right, he's coming. He's coming!",2.0906875
+dia13_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt16.flac,joy,joy,positive,Chandler,"Okay, keep saying it!",1.6853125
+dia13_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt17.flac,neutral,neutral,neutral,Alice,Am I too late?!,3.008
+dia13_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt18.flac,joy,joy,positive,Frank,"No-no ah, everything's okay. Everybody's healthy there's 30 fingers and 30 toes.",2.432
+dia13_utt20,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt20.flac,joy,joy,positive,Frank,Yeah.,1.0453125
+dia13_utt21,dev,D:\csc211-meld\progress_report\data\dev\dia13_utt21.flac,joy,joy,positive,Alice,"Oh, we have our babies.",1.1733125
+dia14_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt1.flac,neutral,neutral,neutral,Chandler,Hey Bobby.,1.216
+dia14_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt2.flac,neutral,neutral,neutral,Bob,"Its Bob actually. Hey, you work up here, can you tell me where this Chandler",7.36
+dia14_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt3.flac,neutral,neutral,neutral,Chandler,"Uhh yeah. Yeah, its  right, right down there.  Right there, yeah. Can I ask you why?",8.5546875
+dia14_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt4.flac,anger,anger,negative,Bob,"I want to talk to that bastard, see what his problem is.",2.8373125
+dia14_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt5.flac,sadness,sadness,negative,Chandler,"Okay Bob listen uhh, Im the reason you didnt get the job up here.",6.3146875
+dia14_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt6.flac,sadness,sadness,negative,Bob,Toby dont.,1.2586875
+dia14_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia14_utt8.flac,anger,anger,negative,Bob,Toby! Im not gonna let you cover for him. Anything you say right now will just get me more upset with Chandler!,8.2773125
+dia15_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia15_utt0.flac,joy,joy,positive,Rachel,Thank you.  Oh Joey and look at this crib! Its so cute!,9.0666875
+dia15_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia15_utt1.flac,joy,joy,positive,Joey,I know! I found it on the street.,2.048
+dia15_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia15_utt3.flac,neutral,neutral,neutral,Joey,Yeah.,2.3893125
+dia15_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia15_utt5.flac,neutral,neutral,neutral,Joey,I dont know.,1.3866875
+dia16_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt0.flac,neutral,neutral,neutral,Whitney,"Well, I went over to Kyles last night to pick up a few things and we got to reminiscing",7.232
+dia16_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt1.flac,sadness,sadness,negative,Kyle,we talked through most of the night and we realized that the reason we were so angry at each other was because there are still feelings there. So,8.512
+dia16_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt3.flac,joy,joy,positive,Kyle,Were gonna give it another try.,1.8773125
+dia16_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt4.flac,anger,anger,negative,Phoebe,What about her whining and her constant need for attention?!,3.648
+dia16_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt5.flac,neutral,neutral,neutral,Whitney,Im gonna work on that.,1.216
+dia16_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt6.flac,anger,anger,negative,Phoebe,"Oh right, because youre so capable of change.",2.304
+dia16_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt7.flac,anger,anger,negative,Ross,"Yknow, he hums when he pees!",2.176
+dia16_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt8.flac,neutral,neutral,neutral,Whitney,I do know.,1.1733125
+dia16_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt10.flac,sadness,sadness,negative,Whitney,Were so sorry.,1.9626875
+dia16_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt11.flac,anger,anger,negative,Ross,"Thats all right, we-we dont need you. In fact, hey Im over it already.",3.84
+dia16_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt12.flac,anger,anger,negative,Phoebe,"Yeah, and yknow what? I dont give a tiny rats ass.",3.2213125
+dia16_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt13.flac,neutral,neutral,neutral,Kyle,"Yeah, were gonna go.",1.8346875
+dia16_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt14.flac,sadness,sadness,negative,Ross,"Im sorry. Ugh, Pheebs, you were, you were right about her. Yknow, she",6.3146875
+dia16_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt15.flac,neutral,neutral,neutral,Phoebe,"Oh. Yknow, he hums while he does other stuff to.",3.0933125
+dia16_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt16.flac,anger,anger,negative,Ross,"Yeah, we're better off without them.",3.392
+dia16_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt17.flac,anger,anger,negative,Phoebe,"And yknow, even if they break up again, youd better not let him in your sad mens club!",4.3093125
+dia16_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia16_utt18.flac,sadness,sadness,negative,Ross,Divorced mens club.,3.3066875
+dia17_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia17_utt0.flac,anger,anger,negative,Joey,Why isnt that valet back with my Porsche?,3.6693125
+dia17_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia17_utt1.flac,anger,anger,negative,Passerby,Maybe because youve got the keys?,1.92
+dia17_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia17_utt2.flac,anger,anger,negative,Rachel,This is totally your fault!,1.4506875
+dia17_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia17_utt3.flac,anger,anger,negative,Ross,My fault?! You threatened the judge!,2.496
+dia17_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia17_utt4.flac,anger,anger,negative,Rachel,"Well, you ripped the paper out of the court reporters machine!!",2.9226875
+dia18_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia18_utt10.flac,anger,anger,negative,Monica,"Well, Im never gonna listen to you again, thats for sure!",2.432
+dia18_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia18_utt11.flac,neutral,neutral,neutral,Monica,"""Yknow, harm can it do if you go and put your name down?""",3.3066875
+dia18_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia18_utt13.flac,anger,anger,negative,Monica,Well Rachels not here!,1.024
+dia19_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt0.flac,neutral,neutral,neutral,Ross,"Come on, come on.",1.7706875
+dia19_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt1.flac,anger,anger,negative,Ross,"Damnit, damnit, damnit, damnit.",2.9013125
+dia19_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt3.flac,anger,anger,negative,Ross,"This is supposed to be, like, the greatest day of my life, y'know?",2.688
+dia19_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt4.flac,anger,anger,negative,Ross,"My son is being born, and I should be in there, you know, instead of stuck in a closet with you.",5.056
+dia19_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt5.flac,anger,anger,negative,Susan,The woman I love is having a baby today. I've been waiting for this just as much as you have.,3.3493125
+dia19_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt6.flac,anger,anger,negative,Ross,"No no no, believe me.",1.2586875
+dia19_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt7.flac,anger,anger,negative,Ross,"No one has been waiting for this as much as I have, ok?",1.9413125
+dia19_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt8.flac,neutral,neutral,neutral,Ross,And you know what the funny thing is?,1.728
+dia19_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt9.flac,anger,anger,negative,Ross,"When this day is over, you get to go home with the baby, ok?",2.6026875
+dia19_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt11.flac,neutral,neutral,neutral,Susan,You get to be the baby's father.,1.7066875
+dia19_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt12.flac,neutral,neutral,neutral,Susan,Everyone knows who you are.,1.1306875
+dia19_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt13.flac,anger,anger,negative,Susan,Who am I?,2.6453125
+dia19_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt14.flac,sadness,sadness,negative,Susan,"There's Mother's Day, there's Father's Day, there's no... Lesbian Lover Day.",2.304
+dia19_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt15.flac,neutral,neutral,neutral,Ross,Every day is Lesbian Lover Day.,2.4746875
+dia19_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt16.flac,joy,joy,positive,Phoebe,This is so great.,1.7706875
+dia19_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt17.flac,neutral,neutral,neutral,Ross,You wanna explain that?,1.6
+dia19_utt20,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt20.flac,sadness,sadness,negative,Phoebe,And it's not even born yet.,2.432
+dia19_utt21,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt21.flac,joy,joy,positive,Phoebe,"It's just, it's just the luckiest baby in the whole world.",2.56
+dia19_utt22,dev,D:\csc211-meld\progress_report\data\dev\dia19_utt22.flac,sadness,sadness,negative,Phoebe,"I'm sorry, you were fighting.",2.0906875
+dia20_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia20_utt0.flac,neutral,neutral,neutral,Joey,"Okay, it's a typical New York City apartment. Two girls are just hanging out.",5.632
+dia20_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia20_utt1.flac,neutral,neutral,neutral,Monica,"Hi, how are you doing Kelly?",3.6053125
+dia20_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia20_utt2.flac,joy,joy,positive,Rachel,"I'm doing just fine! God, Tiffany, you smell so great!",2.752
+dia20_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia20_utt3.flac,neutral,neutral,neutral,Monica,It's my new perfume. Why don't you come closer where you can,6.1013125
+dia21_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia21_utt0.flac,neutral,neutral,neutral,Joey,"All right, I'll give you this, Mr. Peanut is a better dresser.",3.52
+dia21_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia21_utt1.flac,neutral,neutral,neutral,Joey,"I mean he's got the monocle, he's got the top hat...",3.0506875
+dia21_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia21_utt2.flac,neutral,neutral,neutral,Phoebe,You know he's gay?,1.8773125
+dia21_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia21_utt3.flac,neutral,neutral,neutral,Ross,I just wanna clarify this: are you outing Mr. Peanut?,4.1386875
+dia21_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia21_utt4.flac,neutral,neutral,neutral,Chandler,"Danielle! Hi! Uh- everybody, this is Danielle, Danielle, everybody.",5.4826875
+dia21_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia21_utt5.flac,neutral,neutral,neutral,All,Hi. Hi.,1.216
+dia22_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia22_utt5.flac,neutral,neutral,neutral,Chandler,That she left you for another woman that likes women?,2.176
+dia22_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia22_utt6.flac,anger,anger,negative,Ross,"Little louder, okay, I think there's a man on the twelfth floor in a coma that didn't quite hear you...",4.3946875
+dia22_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia22_utt7.flac,neutral,neutral,neutral,Chandler,Then what?,1.088
+dia22_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia22_utt8.flac,neutral,neutral,neutral,Ross,My first time with Carol was...,2.688
+dia22_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia22_utt9.flac,neutral,neutral,neutral,Joey,What?,1.4293125
+dia22_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia22_utt10.flac,neutral,neutral,neutral,Ross,It was my,2.7946875
+dia23_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt0.flac,neutral,neutral,neutral,Ross,Hi. Where is everybody?,1.6853125
+dia23_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt1.flac,sadness,sadness,negative,Phoebe,"Oh, its already closed, Chris gave me the keys to lock up-what is wrong?",4.1813125
+dia23_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt2.flac,sadness,sadness,negative,Ross,"My marriage, I think my marriage is um, is kinda over.",6.8053125
+dia23_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt8.flac,neutral,neutral,neutral,Phoebe,"Aw! Hey, do you think that Susan person is her lover?",5.0133125
+dia23_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt10.flac,sadness,sadness,negative,Phoebe,Im sorry.,1.0453125
+dia23_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt11.flac,sadness,sadness,negative,Ross,Seven years.,1.6853125
+dia23_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt12.flac,sadness,sadness,negative,Ross,"I mean weve been together seven years, shes the only woman whos ever loved me, and the only woman Ive-Ive ever....",9.3013125
+dia23_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia23_utt13.flac,sadness,sadness,negative,Phoebe,"Aw, God Ross. Oh.",1.344
+dia24_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia24_utt0.flac,neutral,neutral,neutral,Cookie,Ill do it.,1.728
+dia24_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia24_utt2.flac,sadness,sadness,negative,Joey,"Look he knows he did a terrible thing and I believe him, hes sorry.",5.568
+dia24_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia24_utt3.flac,neutral,neutral,neutral,Joey,"But,  youve got one more apology to make, all right, youve got to apologize to Mary-Angela.",5.5466875
+dia24_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia24_utt4.flac,joy,joy,positive,Chandler,"Okay, absolutely!",1.2586875
+dia24_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia24_utt7.flac,anger,anger,negative,Joey,"Cookie, now you can punch him!",1.536
+dia25_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia25_utt0.flac,anger,anger,negative,Phoebe,"All right, that's it, I quit.",1.4506875
+dia25_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia25_utt2.flac,anger,anger,negative,Phoebe,"Yeah, but this  isn't the face of a person who trusts a person.",3.7546875
+dia25_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia25_utt3.flac,anger,anger,negative,Phoebe,"Ok, this  is the face of a person who, you know, doesn't trust a person.",5.2266875
+dia25_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia25_utt4.flac,sadness,sadness,negative,Monica,"I'm sorry. I'm sorry, Phoebe. It's just a little shorter than what we had discussed.",5.5893125
+dia25_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia25_utt5.flac,anger,anger,negative,Phoebe,Would you relax? I know what I am doing. This is how he wears it.,6.3146875
+dia26_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt3.flac,neutral,neutral,neutral,Rachel,You were with Julie?,3.712
+dia26_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt4.flac,neutral,neutral,neutral,Monica,"Look, when it started I was just trying to be nice to her because she was my brother's girlfriend.",5.6746875
+dia26_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt5.flac,neutral,neutral,neutral,Monica,"And then, one thing led to another and, before I knew it, we were...shopping.",6.272
+dia26_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt7.flac,sadness,sadness,negative,Monica,"Honey, wait. We only did it once. It didn't mean anything to me.",5.76
+dia26_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt8.flac,anger,anger,negative,Rachel,"Yeah, right.  Sure!",1.8133125
+dia26_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt9.flac,sadness,sadness,negative,Monica,"Really, Rachel, I was thinking of you the whole time.",2.88
+dia26_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt10.flac,sadness,sadness,negative,Monica,"Look, I'm sorry, all right.",3.008
+dia26_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt11.flac,sadness,sadness,negative,Monica,I never meant for you to find out!,1.28
+dia26_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt12.flac,anger,anger,negative,Rachel,"Oh, please, you wanted to get caught.",3.712
+dia26_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt13.flac,anger,anger,negative,Monica,That is not true!,1.2586875
+dia26_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt14.flac,anger,anger,negative,Rachel,"Oh, so you just sort of happened to leave it in here?",2.432
+dia26_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt15.flac,anger,anger,negative,Monica,Did it ever occur to you that I might just be that stupid?,3.712
+dia26_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia26_utt16.flac,sadness,sadness,negative,Rachel,"Ok, Monica. I just have to know one thing. Did you go with her to",8.1493125
+dia27_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia27_utt1.flac,neutral,neutral,neutral,Phoebe,I cant say.,1.3866875
+dia27_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia27_utt4.flac,neutral,neutral,neutral,Phoebe,I cant say because hes famous.,3.264
+dia27_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia27_utt6.flac,anger,anger,negative,Monica,"Phoebe, come on, you have to tell us.",2.1333125
+dia27_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia27_utt7.flac,neutral,neutral,neutral,Phoebe,"Okay, okay. Its James Brolin. James Brolin is the father of my baby.",7.552
+dia28_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt0.flac,neutral,neutral,neutral,Ross,In,2.1333125
+dia28_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt1.flac,sadness,sadness,negative,Phoebe,"Oh, this life! Oh okay no, Chandler's is worse.",2.88
+dia28_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt2.flac,joy,joy,positive,Joey,"Man, it must be so cool remembering stuff like that! I don't have any past life memories.",5.2266875
+dia28_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt3.flac,neutral,neutral,neutral,Phoebe,Of course you don't sweetie. You're brand new.,2.8373125
+dia28_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt4.flac,neutral,neutral,neutral,Rachel,I know Monica's worst Thanksgiving.,2.048
+dia28_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt5.flac,sadness,sadness,negative,Monica,"Oh, let's not tell this story.",1.6
+dia28_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia28_utt7.flac,joy,joy,positive,Phoebe,"Oh no, I know! I know! It's the one where Joey got Monica's turkey stuck on his head!",5.5253125
+dia29_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt0.flac,anger,anger,negative,Monica,"Wendy, we had a deal!  Yeah, you promised! Wendy! Wendy! Wendy!",4.1386875
+dia29_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt1.flac,neutral,neutral,neutral,Rachel,Who was that?,1.6426875
+dia29_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt2.flac,sadness,sadness,negative,Monica,Wendy bailed. I have no waitress.,3.1786875
+dia29_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt3.flac,sadness,sadness,negative,Rachel,Oh... that's too bad. Bye bye.,4.0106875
+dia29_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt4.flac,neutral,neutral,neutral,Monica,Ten dollars an hour.,1.088
+dia29_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt6.flac,neutral,neutral,neutral,Monica,Twelve dollars an hour.,1.1306875
+dia29_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt7.flac,neutral,neutral,neutral,Rachel,"Mon. I wish I could, but I've made plans to walk around.",3.3493125
+dia29_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt8.flac,anger,anger,negative,Monica,"You know, Rachel, when you ran out of your wedding, I was there for you.",2.5386875
+dia29_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt9.flac,anger,anger,negative,Monica,"I put a roof over your head, and if that means nothing to you...  twenty dollars an hour.",6.5493125
+dia29_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia29_utt10.flac,joy,joy,positive,Rachel,Done.,1.3013125
+dia30_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt3.flac,sadness,sadness,negative,Phoebe,"Dont worry about me, Im a robot! Im just a machine!!",4.8853125
+dia30_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt4.flac,anger,anger,negative,Joey,No youre not! Not to me!,1.984
+dia30_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt7.flac,neutral,neutral,neutral,Phoebe,I am,2.5386875
+dia30_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt8.flac,joy,joy,positive,Joey,"Yeah, youre great! Okay, lets take it from",5.7173125
+dia30_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt9.flac,joy,joy,positive,Phoebe,"No, I mean I was really acting my ass off.",4.1386875
+dia30_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt10.flac,joy,joy,positive,Joey,"Yeah, I thought I was pretty good too.",1.7706875
+dia30_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt11.flac,neutral,neutral,neutral,Phoebe,"Oh yeah, youre solid. Yeah, youre just no me.",2.56
+dia30_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt12.flac,neutral,neutral,neutral,Joey,Yknow what? I think thats enough for now. Yeah. I dont want to be over rehearsed.,4.48
+dia30_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt14.flac,anger,anger,negative,Phoebe,Ill do it without you!,2.048
+dia30_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt15.flac,anger,anger,negative,Phoebe,I dont need you or anybody else!,2.752
+dia30_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt16.flac,anger,anger,negative,Phoebe,Im gonna make it on my own!,2.56
+dia30_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia30_utt17.flac,anger,anger,negative,Phoebe,Youll see!!,2.7306875
+dia31_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt0.flac,sadness,sadness,negative,Kori,I can't believe that Ross is gone. It is just so sad.,3.6053125
+dia31_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt3.flac,neutral,neutral,neutral,Chandler,I'm sure that would mean a lot to him.,3.648
+dia31_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt4.flac,neutral,neutral,neutral,Chandler,"And if heaven has a    door, I'm sure he's pressing his ear up against it and listening intently.",5.76
+dia31_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt5.flac,sadness,sadness,negative,Kori,I thought so many times about calling him and asking him out.    I guess I really missed my chance.,6.0586875
+dia31_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt6.flac,joy,joy,positive,Ross,But you didn't!,2.304
+dia31_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt7.flac,joy,joy,positive,Ross,I'm still alive!!,1.8133125
+dia31_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt8.flac,joy,joy,positive,Ross,"Kori, I know this is a big surprise for you.",2.5173125
+dia31_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt9.flac,joy,joy,positive,Ross,It's a long story but the things    you just said really made my day!,4.1386875
+dia31_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt10.flac,joy,joy,positive,Ross,"I mean, the fact that you are here means more    to me than if this room were filled with people!",5.4186875
+dia31_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt11.flac,anger,anger,negative,Kori,"You sick freak, who does that? I can't believe I had a crush on    you!",4.3093125
+dia31_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia31_utt12.flac,joy,joy,positive,Ross,Did you hear that? Kori Weston had a crush on me!!,5.6746875
+dia32_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt0.flac,neutral,neutral,neutral,Dr. Long,Well do a quick check.,1.4933125
+dia32_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt4.flac,neutral,neutral,neutral,Dr. Long,You must be a little uncomfortable.,1.5146875
+dia32_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt5.flac,neutral,neutral,neutral,Rachel,"Eh, just a tad.",2.6453125
+dia32_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt6.flac,neutral,neutral,neutral,Dr. Long,"Youre about 80 percent effaced, so youre on your way.",2.7946875
+dia32_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt7.flac,neutral,neutral,neutral,Dr. Long,It still could last a little while longer.,2.24
+dia32_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt9.flac,anger,anger,negative,Ross,Do them!!,5.0986875
+dia32_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt10.flac,neutral,neutral,neutral,Dr. Long,"Actually, theyre things you can do. Just some home remedies, but in my experience Ive found that some of them are quite effective.",7.8506875
+dia32_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt11.flac,neutral,neutral,neutral,Rachel,"Well, we are ready to try anything.",2.112
+dia32_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt12.flac,neutral,neutral,neutral,Dr. Long,"Okay, theres an herbal tea you can drink.",2.9653125
+dia32_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia32_utt13.flac,neutral,neutral,neutral,Rachel,Okay.,1.0453125
+dia33_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia33_utt0.flac,sadness,sadness,negative,Chandler,What is wrong with Emma?,2.176
+dia33_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia33_utt1.flac,neutral,neutral,neutral,Monica,"Oh she misunderstood, she thought she was moving to Tulsa.",4.3093125
+dia34_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt0.flac,neutral,neutral,neutral,Carol,Anytime you're ready.,1.3866875
+dia34_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt1.flac,neutral,neutral,neutral,Ross,"Ok, ok, here we go.",4.0533125
+dia34_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt2.flac,neutral,neutral,neutral,Ross,"Ok, where am I talking to, here?",4.0533125
+dia34_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt3.flac,neutral,neutral,neutral,Ross,"I mean, uh, well, there is one way that seems to offer a certain acoustical advantage, but...",4.8
+dia34_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt4.flac,neutral,neutral,neutral,Carol,Just aim for the bump.,1.6426875
+dia34_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt5.flac,neutral,neutral,neutral,Ross,"Ok, ok, ok, ok, here goes.",5.9733125
+dia34_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt8.flac,sadness,sadness,negative,Ross,I feel stupid.,1.1306875
+dia34_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt9.flac,neutral,neutral,neutral,Carol,"So don't do it, it's fine. You don't have to do it just because Susan does it.",4.8
+dia34_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia34_utt10.flac,joy,joy,positive,Ross,"Hello, baby. Hello, hello.",4.672
+dia35_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia35_utt0.flac,neutral,neutral,neutral,Mark,"Oh, hi. Its Mark.",2.1333125
+dia36_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia36_utt4.flac,neutral,neutral,neutral,Ross,"Okay, Im gonna get your coat and then Ill-Ill put you in a cab.",2.4746875
+dia36_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia36_utt5.flac,sadness,sadness,negative,Rachel,"Okay. Oh wait, wait-wait, youre not gonna come with me?",1.8346875
+dia37_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia37_utt0.flac,neutral,neutral,neutral,TV Announcer,"Pete Becker is circling the ring now. It looks like, hes just trying to feel him out. Oh, Bruiser is just...",6.1866875
+dia37_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia37_utt10.flac,neutral,neutral,neutral,Ross,"Of your last two boyfriends, Richard didnt want to have kids, and from the looks of it, now Pete cant.",5.5253125
+dia38_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia38_utt0.flac,anger,anger,negative,Joey,"Dude, you dont have to brag! We got nothing here!!",3.4773125
+dia39_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia39_utt0.flac,neutral,neutral,neutral,Chandler,Should we tell Rachel theres an empty private room right next door to hers?,3.7973125
+dia39_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia39_utt1.flac,joy,joy,positive,Monica,"We could, or we can have sex in it.",3.264
+dia39_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia39_utt2.flac,joy,joy,positive,Chandler,"Well let me think about that, while I remove my pants!",3.0506875
+dia40_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia40_utt1.flac,neutral,neutral,neutral,Joey,"Hey, Im with you. He even asked me if I thought youd go out with him.",7.9786875
+dia40_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia40_utt3.flac,neutral,neutral,neutral,Joey,I said no.,1.6213125
+dia40_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia40_utt6.flac,anger,anger,negative,Rachel,"Okay Joey, first of all Kash Ford is not people. Second of all, what did he say when you told him I was pregnant?",1.8773125
+dia40_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia40_utt7.flac,neutral,neutral,neutral,Joey,I didnt tell him. I didnt know if you were telling people. This is back when I thought Kash was still people.,5.888
+dia40_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia40_utt9.flac,sadness,sadness,negative,Joey,"Rach look, I really dont think thats such a great",1.5786875
+dia40_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia40_utt10.flac,joy,joy,positive,Rachel,"Okay, you go do it! Ill come back to that set! Ill meet more actors! Ill meet em all!",4.7146875
+dia41_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia41_utt0.flac,neutral,neutral,neutral,Rachel,"Ohh, here you are. I was looking for you before. Joshuas gone so you and Emily are free to go.",6.016
+dia41_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia41_utt1.flac,neutral,neutral,neutral,Ross,Thats okay.,1.5146875
+dia41_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia41_utt2.flac,neutral,neutral,neutral,Ross,"Shes still in there enjoying her fake party and uh, its too late to do any of the things I had planned, so",6.8906875
+dia42_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia42_utt0.flac,anger,anger,negative,Ross,Ah! Ah! I forgot my jacket!,2.0053125
+dia42_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia42_utt1.flac,anger,anger,negative,Ross,You tell them to wait!,2.304
+dia42_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia42_utt2.flac,neutral,neutral,neutral,Rachel,Okay. Wait! Wait!,3.264
+dia42_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia42_utt3.flac,neutral,neutral,neutral,Ross,Emily.,2.0053125
+dia42_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia42_utt4.flac,anger,anger,negative,Ross,Oh no-no-no! Oh-no!  No! No! Emily!,6.6773125
+dia43_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia43_utt0.flac,neutral,neutral,neutral,Monica,Hey. Call me when you get there. Okay?,2.0906875
+dia43_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia43_utt1.flac,neutral,neutral,neutral,Rachel,Okay.,1.0026875
+dia44_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt0.flac,sadness,sadness,negative,The Hot Girl,I know. You're the guy who wouldn't chip in for the handyman.,3.4346875
+dia44_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt1.flac,anger,anger,negative,Ross,Nevermind!,1.3013125
+dia44_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt2.flac,neutral,neutral,neutral,The Hot Girl,"No, I-I actually thought it was unfair the way everyone reacted. I mean you had just moved in.",5.888
+dia44_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt3.flac,neutral,neutral,neutral,The Hot Girl,Jen.,1.6426875
+dia44_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt5.flac,joy,joy,positive,Jen,Sure! That would be nice.,1.7706875
+dia44_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt6.flac,neutral,neutral,neutral,Ross,Umm?,1.0453125
+dia44_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt7.flac,joy,joy,positive,Jen,Oh! My number is on there.  Give me a call.,3.0933125
+dia44_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt8.flac,neutral,neutral,neutral,Ross,I will give you a call.,2.0906875
+dia44_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia44_utt11.flac,neutral,neutral,neutral,Jen,I forgot my paper.,2.1333125
+dia45_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia45_utt0.flac,neutral,neutral,neutral,Chandler,"Here we go. Okay, brace yourselves.",3.0933125
+dia45_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia45_utt1.flac,neutral,neutral,neutral,Monica,What?,1.6426875
+dia45_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia45_utt5.flac,neutral,neutral,neutral,Rachel,No. Thank you.,1.216
+dia45_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia45_utt6.flac,neutral,neutral,neutral,Monica,"No, Rachel never pees in public restrooms.",2.7306875
+dia45_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia45_utt8.flac,neutral,neutral,neutral,Phoebe,"No, y'know what dont close it  cause the... keys...are in there.",2.3893125
+dia46_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt0.flac,neutral,neutral,neutral,Rachel,I promise.,1.0453125
+dia46_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt1.flac,neutral,neutral,neutral,Phoebe,"Although, dont feel like you cant visit.",1.92
+dia46_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt2.flac,neutral,neutral,neutral,Joey,"Hey, is, is, is Chandler here?",2.4746875
+dia46_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt3.flac,neutral,neutral,neutral,Ross,"No, no hes not.",1.344
+dia46_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt6.flac,neutral,neutral,neutral,Joey,"Well, I was thinking about that and I, I think the best way would be, to not.",4.48
+dia46_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt7.flac,neutral,neutral,neutral,Rachel,"Joey, you cant keep this to yourself, if you know about this, you have to tell him.",3.456
+dia46_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia46_utt9.flac,neutral,neutral,neutral,Phoebe,"Well, you could wait til I go to the dentist, maybe",2.88
+dia47_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt0.flac,neutral,neutral,neutral,Carol,"Hey, what are you doing here?",2.048
+dia47_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt1.flac,neutral,neutral,neutral,Ross,"Well, oh just ah, I was just wondering, when you and I split up, did you get the tape that was half the last episode of",6.6346875
+dia47_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt2.flac,neutral,neutral,neutral,Carol,"Ah yeah, but now its Susan and me in Mexico and the hostages coming home.",3.6693125
+dia47_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt3.flac,neutral,neutral,neutral,Ross,Wheres Ben?,1.0453125
+dia47_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt4.flac,neutral,neutral,neutral,Carol,Hes sleeping.,1.2586875
+dia47_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt6.flac,joy,joy,positive,Carol,"Umm, yeah, actually, Susans gonna be home any minute, its kinda an anniversary.",5.184
+dia47_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt8.flac,neutral,neutral,neutral,Carol,Its not that kind of anniversary.,1.728
+dia47_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia47_utt10.flac,neutral,neutral,neutral,Carol,Sooo!! Anyway...,2.7093125
+dia48_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia48_utt0.flac,neutral,neutral,neutral,Monica,Where are we gonna find a tiny little hat?,4.8426875
+dia48_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia48_utt1.flac,joy,joy,positive,Rachel,"Oh, oh, oh, Ill get Rainy Day Bear!!",1.6853125
+dia48_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia48_utt2.flac,joy,joy,positive,Monica,"Because hell know what to do?  Oh my God, youre a genius!",4.2666875
+dia48_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia48_utt4.flac,neutral,neutral,neutral,Monica,Give it. Give it.,1.472
+dia48_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia48_utt5.flac,neutral,neutral,neutral,Rachel,Okay.,1.0026875
+dia48_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia48_utt7.flac,sadness,sadness,negative,Rachel,"Oh, its just like a bloodbath in here today.",3.52
+dia49_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt0.flac,anger,anger,negative,Ross,Please. This is so your fault.,3.6266875
+dia49_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt2.flac,anger,anger,negative,Ross,"Look, Carol never threw me out of a room before you came along.",2.9653125
+dia49_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt3.flac,anger,anger,negative,Susan,"Yeah? Well, there's a lot of things Carol never did before I came along.",3.6053125
+dia49_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt6.flac,anger,anger,negative,Phoebe,"Hey, hey, ok, all right, that's it!",4.224
+dia49_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt7.flac,anger,anger,negative,Phoebe,Get in here.,1.5146875
+dia49_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt8.flac,neutral,neutral,neutral,Phoebe,Come on.,1.0026875
+dia49_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt9.flac,anger,anger,negative,Phoebe,"My god, you guys, I don't believe you.",3.7973125
+dia49_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt10.flac,anger,anger,negative,Phoebe,There are children coming into the world in this very building and your negative fighting noises are not the first thing they should be hearing.,6.8906875
+dia49_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt11.flac,anger,anger,negative,Phoebe,"So just stop all the yelling, just stop it!",2.4746875
+dia49_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt12.flac,neutral,neutral,neutral,Ross,"Yeah, Susan.",2.432
+dia49_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt13.flac,anger,anger,negative,Phoebe,"Don't make me do this again, I don't like my voice like this.",3.712
+dia49_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia49_utt14.flac,neutral,neutral,neutral,Phoebe,"Ok, who wants to hear something ironic?",2.432
+dia50_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia50_utt2.flac,anger,anger,negative,The Dry Cleaner,Son of a bitch!,1.0666875
+dia50_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia50_utt3.flac,neutral,neutral,neutral,Phoebe,"Okay, maybe ask this guy.",2.2186875
+dia51_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt0.flac,neutral,neutral,neutral,Joey,"Oh, did I not mention? Carl is a guy I hired to be my identical twin for a medical research project.",8.1066875
+dia51_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt1.flac,joy,joy,positive,Chandler,"Yknow sometimes the good ideas are just right in front of you, arent they?",3.712
+dia51_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt2.flac,neutral,neutral,neutral,Joey,"Okay, I know it sounds crazy, but I think it might work. Yknow? The only problem is, Carls acting is",5.2266875
+dia51_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt3.flac,neutral,neutral,neutral,Monica,The,2.2613125
+dia51_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt4.flac,neutral,neutral,neutral,Joey,"Yeah, hes the reason I didnt get that big",3.7973125
+dia51_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt5.flac,neutral,neutral,neutral,Carl,"Hey, uh can I get a little piece of that cake?",2.6453125
+dia51_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia51_utt6.flac,anger,anger,negative,Joey,Pizza!! We like Pizza!! Get out!!!,2.9653125
+dia52_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia52_utt0.flac,neutral,neutral,neutral,Waitress,"Hey Monica, theres a customer who wants to complement the chef, should I let him in?",3.4346875
+dia52_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia52_utt1.flac,joy,joy,positive,Monica,"Sure, I love this part!",2.3893125
+dia52_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia52_utt2.flac,neutral,neutral,neutral,Waitress,Come on in.,2.432
+dia53_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt0.flac,joy,joy,positive,Joey,"Really? In the moment, I really wanted to kiss you too. In the moment.",6.8906875
+dia53_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt1.flac,neutral,neutral,neutral,Janine,"In the moment, yeah.",1.024
+dia53_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt2.flac,joy,joy,positive,Joey,But only in the moment. So do ya wanna kiss again?,7.6373125
+dia53_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt3.flac,neutral,neutral,neutral,Janine,"Sure, New Years Eve is only two weeks away. Can you wait?",4.5653125
+dia53_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt4.flac,neutral,neutral,neutral,Joey,No.,1.4293125
+dia53_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt5.flac,neutral,neutral,neutral,Janine,Me neither.,1.216
+dia53_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt6.flac,neutral,neutral,neutral,Joey,"3, 2,",1.9413125
+dia53_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt7.flac,joy,joy,positive,Janine,"Joey, you dont have to count down every time we kiss.",2.304
+dia53_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia53_utt8.flac,joy,joy,positive,Joey,"Uh, yeah, okay. Except I sorta felt like I needed a couple of seconds to get ready.",7.9786875
+dia54_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt3.flac,neutral,neutral,neutral,Ross,"Yeah, see.. you took mine. Chandler, what about you?",5.3546875
+dia54_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt4.flac,neutral,neutral,neutral,Chandler,"Uh, if I were omnipotent for a day, I'd.. make myself omnipotent forever.",3.4346875
+dia54_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt6.flac,neutral,neutral,neutral,All,"Hey Joey. Hi. Hey, buddy.",1.472
+dia54_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt7.flac,neutral,neutral,neutral,Monica,"Hey, Joey, what would you do if you were omnipotent?",2.1333125
+dia54_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt8.flac,sadness,sadness,negative,Joey,Probably kill myself!,2.304
+dia54_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt10.flac,sadness,sadness,negative,Joey,"Hey, if Little Joey's dead, then I got no reason to live!",3.6693125
+dia54_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia54_utt12.flac,neutral,neutral,neutral,Joey,You,1.9626875
+dia55_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia55_utt0.flac,sadness,sadness,negative,Kate,Im sorry.,2.688
+dia56_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt0.flac,anger,anger,negative,Stage Manager,"Joey, onstage!",2.2613125
+dia56_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt1.flac,sadness,sadness,negative,Joey,Well can you at least stay to the end of the play?,2.176
+dia56_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt2.flac,sadness,sadness,negative,Joey,"I mean, Ill go to the airport with ya, I-I wanna say good bye.",2.7946875
+dia56_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt3.flac,neutral,neutral,neutral,Lauren,Where are you Vic?,1.92
+dia56_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt4.flac,sadness,sadness,negative,Kate,Flights in an hour. I-I gotta go.,2.176
+dia56_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt5.flac,anger,anger,negative,Lauren,Vic! Vic!,1.472
+dia56_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt6.flac,anger,anger,negative,Joey,In a minute!!,2.0053125
+dia56_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt7.flac,sadness,sadness,negative,Lauren,So this is it? Victor?,2.3893125
+dia56_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt8.flac,sadness,sadness,negative,Joey,"Yeah, I guess it is.",2.9653125
+dia56_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt9.flac,sadness,sadness,negative,Joey,"Listen, I ah, I gotta say good bye, and-and I gotta say it quick cause this is killing me.",6.6773125
+dia56_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt10.flac,sadness,sadness,negative,Joey,"One thing you gotta know, is that I will never forget you.",4.608
+dia56_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt11.flac,sadness,sadness,negative,Joey,"But, youve got things you have to do now, and so do I.",5.184
+dia56_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt13.flac,sadness,sadness,negative,Joey,"But when I return, 200 years from now, youll be long gone.",5.9733125
+dia56_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt14.flac,neutral,neutral,neutral,Joey,But I wont have aged at all.,2.4746875
+dia56_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia56_utt16.flac,sadness,sadness,negative,Lauren,"So long, Vic!",2.304
+dia57_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt0.flac,neutral,neutral,neutral,Rachel,Nooo Way! The most romantic song ever is,4.3946875
+dia57_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt1.flac,neutral,neutral,neutral,Phoebe,"See, I-I think that one that Elton John wrote for, um, that guy on",5.184
+dia57_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt2.flac,neutral,neutral,neutral,Rachel,"What song was that, Pheebs?",1.9626875
+dia57_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt3.flac,joy,joy,positive,Phoebe,Hi Monica!,1.344
+dia57_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt7.flac,neutral,neutral,neutral,Ross,Nope.,1.8346875
+dia57_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt8.flac,neutral,neutral,neutral,Rachel,"No, it's been three nights in a row.",1.92
+dia57_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt9.flac,neutral,neutral,neutral,Ross,"Yeah, she finally stopped crying yesterday, but then she found one of Richard's cigar butts out on the terrace, so.",5.1413125
+dia57_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt10.flac,neutral,neutral,neutral,Phoebe,"Oh, okay that explains it.",4.4373125
+dia57_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt11.flac,neutral,neutral,neutral,Phoebe,"I got a call at two in the morning, but all I could hear was, like, this high squeaky sound, so I thought okay its like a mouse or a opossum.",9.6853125
+dia57_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia57_utt12.flac,joy,joy,positive,Phoebe,But then I realized where would a mouse or a opossum get the money to make the phone call.,7.552
+dia58_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt0.flac,neutral,neutral,neutral,Chandler,"So uh, man, are you gonna go to the play with me tonight?",2.5173125
+dia58_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt2.flac,neutral,neutral,neutral,Chandler,"Yeah, I know but",1.4293125
+dia58_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt5.flac,joy,joy,positive,Joey,Hey Mon! Want some pancakes?,3.4346875
+dia58_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt7.flac,joy,joy,positive,Joey,Yep! Grab a plate.,1.792
+dia58_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt8.flac,neutral,neutral,neutral,Joey,"No-no, stay right there.  Gettin closer.",5.8026875
+dia58_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt9.flac,neutral,neutral,neutral,Chandler,"Okay, okay, but dont worry, because we also have cereals, muffins, waffles,",4.224
+dia58_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt10.flac,neutral,neutral,neutral,Joey,"Listen also were uh, were watching the game here Saturday night, if people want to come over.",3.0933125
+dia58_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia58_utt11.flac,joy,joy,positive,Ross,Oh yeah!,1.088
+dia59_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia59_utt0.flac,neutral,neutral,neutral,Chandler,"Yes, if the foxhole was lined with sandwiches.",2.752
+dia59_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia59_utt1.flac,neutral,neutral,neutral,Joey,"Yeah, hero sandwiches.",2.2186875
+dia59_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia59_utt2.flac,neutral,neutral,neutral,Phoebe,Well you all know that I'm a pacifist so I'm not interested in war in any way.,4.5226875
+dia59_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia59_utt3.flac,neutral,neutral,neutral,Phoebe,"When the revolution comes, I will have to destroy you all.",3.3066875
+dia59_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia59_utt4.flac,neutral,neutral,neutral,Phoebe,Not you Joey.,1.3013125
+dia60_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia60_utt2.flac,anger,anger,negative,Chandler,"Look, you have done enough! Okay? You have to stop this now.",3.4773125
+dia60_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia60_utt3.flac,joy,joy,positive,Monica,"I will! But not tonight. For dinner music, I thought we could listen to that tape you made me.",6.4
+dia60_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia60_utt4.flac,neutral,neutral,neutral,Chandler,"Oh, the mixed tape.",1.792
+dia60_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia60_utt5.flac,joy,joy,positive,Monica,The Way You Look Tonight,2.3893125
+dia60_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia60_utt6.flac,joy,joy,positive,Monica,You are just the sweetest.,2.9226875
+dia61_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia61_utt1.flac,joy,joy,positive,Phoebe,Hey!,1.3866875
+dia61_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia61_utt2.flac,neutral,neutral,neutral,Monica,"Hey, guess what Im doing tonight.",1.6853125
+dia61_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia61_utt3.flac,neutral,neutral,neutral,Phoebe,What?,1.0026875
+dia61_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia61_utt4.flac,neutral,neutral,neutral,Monica,Im checking out the restaurant with Pete.,1.9626875
+dia61_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia61_utt5.flac,joy,joy,positive,Phoebe,"Ohh, Monica, I am so excited for you.",3.52
+dia62_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia62_utt0.flac,neutral,neutral,neutral,Ross,"So honey this uh, this threesome thing umm, I mean how-how are you gonna start to find",8.1493125
+dia62_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia62_utt1.flac,joy,joy,positive,Carol,"Ooh, actually Ive been making a list of all the women I know who might be into doing this!",3.712
+dia62_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia62_utt3.flac,neutral,neutral,neutral,Carol,"Yeah. Ooh, and I know Gail Rosten is in there twice, but she is so",4.2666875
+dia62_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia62_utt4.flac,neutral,neutral,neutral,Ross,"Oh, I know.  Yknow, just-just talking about it is getting me kinda",7.8506875
+dia62_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia62_utt5.flac,neutral,neutral,neutral,Carol,"Oh, me too.",2.1333125
+dia63_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt0.flac,joy,joy,positive,Ross,"and then, we couldve gone from the ceremony to the reception with you in the sidecar!",6.1866875
+dia63_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt1.flac,neutral,neutral,neutral,Rachel,"Ross, it just wouldnt have been feasible.",1.8346875
+dia63_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt2.flac,anger,anger,negative,Ross,But having a dove place the ring on your finger wouldve been no problem?,4.5226875
+dia63_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt3.flac,joy,joy,positive,Rachel,It was really fun being married to you tonight.,1.92
+dia63_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt4.flac,joy,joy,positive,Ross,"Yeah! And! And, it was the easiest 400 bucks Ive ever made.",3.136
+dia63_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt5.flac,sadness,sadness,negative,Rachel,"Okay Ross, can I uh, can I ask you something?",2.7946875
+dia63_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt7.flac,neutral,neutral,neutral,Rachel,"That proposal, at the planetarium",2.2613125
+dia63_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt8.flac,sadness,sadness,negative,Ross,"I know, I know it was stupid.",2.4106875
+dia63_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt10.flac,joy,joy,positive,Rachel,"With the, with the lilies, and-and the song, and the stars!",5.2266875
+dia63_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt11.flac,joy,joy,positive,Rachel,It wasreally wonderful!,3.328
+dia63_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt13.flac,neutral,neutral,neutral,Ross,"No, actually I thought about it when, when we were going out.",3.136
+dia63_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt14.flac,neutral,neutral,neutral,Ross,"Its how I imagined I uh, I would ask you to marry me.",4.7573125
+dia63_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt15.flac,neutral,neutral,neutral,Rachel,"Well, that wouldve been very hard to say no too.",4.5226875
+dia63_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt17.flac,neutral,neutral,neutral,Rachel,Goodnight,1.0026875
+dia63_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt18.flac,neutral,neutral,neutral,Ross,Even if the sidecar had a windscreen so your hair wouldnt get messed up?,4.7573125
+dia63_utt20,dev,D:\csc211-meld\progress_report\data\dev\dia63_utt20.flac,neutral,neutral,neutral,Ross,Thats all Im askin,2.496
+dia64_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia64_utt1.flac,joy,joy,positive,Monica,"Well actually, I-I didnt eat mine. Its still in the bathroom.",3.264
+dia64_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia64_utt2.flac,neutral,neutral,neutral,Joey,"No it isnt, I ate that.",1.0026875
+dia64_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia64_utt3.flac,neutral,neutral,neutral,Mrs. Geller,Well we left ours in Monicas bedroom.,2.0906875
+dia64_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia64_utt4.flac,neutral,neutral,neutral,Joey,"Nope, got it and I got yours  too.",2.304
+dia65_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt0.flac,joy,joy,positive,Rachel,And thats Im so glad theres no problem.,2.2186875
+dia65_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt1.flac,neutral,neutral,neutral,Joanna,"Thats fine, actually Im on the hiring committee, so therell be at least one friendly face.",4.0106875
+dia65_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt2.flac,joy,joy,positive,Rachel,Ohh! Thats great!,1.4293125
+dia65_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt3.flac,neutral,neutral,neutral,Joanna,"You know, Junior Miss is where I started. Oh, I had to sleep with the",6.016
+dia65_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt5.flac,joy,joy,positive,Joanna,No-ho-ho!,2.752
+dia65_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt6.flac,neutral,neutral,neutral,Joanna,Yeah.,1.6
+dia65_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt7.flac,neutral,neutral,neutral,Joanna,"I mean, no-no-no-no-no, dont you worry, Im sure with your qualifications you wont need to sleep with some guy to get that job.",6.2293125
+dia65_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt8.flac,neutral,neutral,neutral,Joanna,"Although, I might need some convincing.",2.1333125
+dia65_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia65_utt10.flac,joy,joy,positive,Joanna,"Kidding! God, I feel wild today!",5.3973125
+dia66_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt1.flac,neutral,neutral,neutral,Rachel,"Yeah but, maybe its not what we think. Maybe its tell Monica Im sorry Idrank the last of the milk.",6.6346875
+dia66_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt2.flac,neutral,neutral,neutral,Phoebe,"Or maybe he-he was writing to tell her that-that hes changed his name, yknow? Tell Monica Im sorry.",8.384
+dia66_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt4.flac,anger,anger,negative,Phoebe,Dont be so negative! Good God! Isnt it possible that Sorry is sitting in there  right now?!,5.3973125
+dia66_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt5.flac,sadness,sadness,negative,Rachel,"Okay. Phoebe, I-I think Ross is right. What are we gonna do?",4.0106875
+dia66_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt6.flac,neutral,neutral,neutral,Ross,"LookOkay, Im just gonnaIm gonna have to go find him and bring him back!",3.52
+dia66_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt8.flac,neutral,neutral,neutral,Ross,"You-you make sure Monica does not find out, okay?",3.1573125
+dia66_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia66_utt11.flac,neutral,neutral,neutral,Ross,"I will, I will find him.",1.8346875
+dia67_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt0.flac,joy,joy,positive,Rachel,Hey!,1.216
+dia67_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt2.flac,neutral,neutral,neutral,Rachel,Do you guys know any cute guys?,2.8373125
+dia67_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt3.flac,joy,joy,positive,Chandler,"Well, of course I do! My good friend Joey over here.",2.9653125
+dia67_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt4.flac,joy,joy,positive,Joey,"Oh, Im sorry. Thank you Chandler.",3.4773125
+dia67_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt5.flac,neutral,neutral,neutral,Rachel,"Anyway, theres this big charity ball this weekend and Ralph Lauren bought a table, so I kinda have to go",5.44
+dia67_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt6.flac,neutral,neutral,neutral,Monica,Whats the charity?,1.1306875
+dia67_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt7.flac,neutral,neutral,neutral,Rachel,"I dont know, something either trees or diseaseRalph mumbles a lot.",8.9173125
+dia67_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt8.flac,neutral,neutral,neutral,Monica,Does Ralph mumble when youre not paying attention?,6.7626875
+dia67_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia67_utt10.flac,neutral,neutral,neutral,Phoebe,"Well, what kind of guy are you looking for?",1.6853125
+dia68_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt0.flac,joy,joy,positive,Rachel,Hey!,1.0453125
+dia68_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt1.flac,neutral,neutral,neutral,Ross,What are you guys doing later?,1.7706875
+dia68_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt2.flac,neutral,neutral,neutral,Phoebe,"Oh, Rachel and I have appointments to get our hair cut.",2.3466875
+dia68_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt4.flac,neutral,neutral,neutral,Phoebe,I want to see what he wants first.,2.2826875
+dia68_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt5.flac,sadness,sadness,negative,Ross,I just found out that Elizabeths dad wants to meet me.,2.7306875
+dia68_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt8.flac,sadness,sadness,negative,Ross,It-it would really help me out if you guys were here to make me look good.,4.928
+dia68_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt9.flac,joy,joy,positive,All,Of course well help! Yeah! Well be here!,3.8826875
+dia68_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt10.flac,joy,joy,positive,Ross,Thanks!,1.5573125
+dia68_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia68_utt11.flac,neutral,neutral,neutral,Monica,We know how tough those parent/teacher conferences can be.,2.8373125
+dia69_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt0.flac,joy,joy,positive,Rachel,"Oh, hi! How are you doing?",2.048
+dia69_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt1.flac,sadness,sadness,negative,Tag,I'm okay. I gotta go down to the police station and look at mug shots.,4.224
+dia69_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt2.flac,neutral,neutral,neutral,Tag,"Thanks for having me over, you guys.",1.3866875
+dia69_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt3.flac,neutral,neutral,neutral,Ross,Tag?,2.7733125
+dia69_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt4.flac,joy,joy,positive,Ross,Y-You're going?,4.1386875
+dia69_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt5.flac,neutral,neutral,neutral,Ross,"Uh we didn't, uh we didn't get the chance to talk.",2.432
+dia69_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt6.flac,neutral,neutral,neutral,Ross,"Uh, so, where did you say you're from again?",2.3893125
+dia69_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt8.flac,neutral,neutral,neutral,Ross,"Ah, what good are you.",1.6853125
+dia69_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt9.flac,neutral,neutral,neutral,Rachel,"Look, um, I think we should talk about what happened on the terrace.",3.8826875
+dia69_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt10.flac,neutral,neutral,neutral,Tag,Okay.,1.3866875
+dia69_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt11.flac,sadness,sadness,negative,Rachel,"Ah, I-I never should have said what I said.",1.7706875
+dia69_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt13.flac,sadness,sadness,negative,Rachel,It just doesn't matter how I feel.,1.3226875
+dia69_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt15.flac,neutral,neutral,neutral,Tag,"Um, I'm not.",2.176
+dia69_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt16.flac,sadness,sadness,negative,Rachel,"Oh, god, I knew it, that I freaked you out.",3.3493125
+dia69_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt17.flac,sadness,sadness,negative,Tag,"No, you didn't. The only thing that freaked me out was you saying that nothing could ever happen between us.",6.464
+dia69_utt19,dev,D:\csc211-meld\progress_report\data\dev\dia69_utt19.flac,sadness,sadness,negative,Tag,"Yeah, so, please don't fire me for doing this.",4.416
+dia70_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia70_utt0.flac,anger,anger,negative,Ross,"Get him! GET HIM! Get him! Get- YESSS! Not laughing now, are ya pal!",6.6346875
+dia70_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia70_utt1.flac,neutral,neutral,neutral,Chandler,"See buddy, that's all you need, a bunch of toothless guys hitting each other with sticks.",3.648
+dia70_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia70_utt2.flac,joy,joy,positive,Ross,Pass it! Pass it!,2.304
+dia70_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia70_utt4.flac,joy,joy,positive,All,Shoot! Shoot! Shoot!,3.392
+dia71_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia71_utt0.flac,joy,joy,positive,Rachel,I am so psyched I kept this chair for myself!,3.712
+dia71_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia71_utt1.flac,neutral,neutral,neutral,Joey,"Yeah, me too.",2.0906875
+dia71_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia71_utt4.flac,joy,joy,positive,Rachel,Yeah! You can hook it up to your TV,2.5173125
+dia71_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia71_utt5.flac,neutral,neutral,neutral,Joey,My chair heals itself.,2.176
+dia72_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt0.flac,anger,anger,negative,Phoebe,"Tiger!  Dragon! Iceberg!!  Joseph, did you even study at all last night?",7.8506875
+dia72_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt1.flac,sadness,sadness,negative,Joey,"Yes! Yes, I did.",1.6
+dia72_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt2.flac,anger,anger,negative,Phoebe,Then do Iceberg!,1.1733125
+dia72_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt4.flac,neutral,neutral,neutral,Phoebe,G,2.1546875
+dia72_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt6.flac,anger,anger,negative,Phoebe,"No, but you're questioning my method!",2.176
+dia72_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt7.flac,anger,anger,negative,Joey,"No, I'm not questioning it, I'm saying it's stupid!  What?!",5.44
+dia72_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt8.flac,neutral,neutral,neutral,Monica,Thank you.,1.472
+dia72_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt9.flac,anger,anger,negative,Phoebe,Y'know none of my other student thought I was stupid.,5.056
+dia72_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt10.flac,anger,anger,negative,Joey,"Your other student, was you!",2.9653125
+dia72_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt11.flac,anger,anger,negative,Phoebe,"Yeah, well, y'know maybe you just need to try a little harder!",4.0106875
+dia72_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt12.flac,anger,anger,negative,Joey,"Look, maybe I need to try a real teacher!",1.7706875
+dia72_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt14.flac,anger,anger,negative,Joey,Here!,2.176
+dia72_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt15.flac,neutral,neutral,neutral,Joey,"Andy Cooper, he teaches guitar and look ooh, there's a nice picture of him with a little kid and",5.3546875
+dia72_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt16.flac,anger,anger,negative,Phoebe,Fine! You go learn from your qualified instructor! But don't come crying to me when everyone's sick and tired of hearing you play,9.6426875
+dia72_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt17.flac,neutral,neutral,neutral,Rachel,"""Baddest man in the whole damn town.""",2.3893125
+dia72_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia72_utt18.flac,anger,anger,negative,Phoebe,"Oh, fine! Take his side!",2.4746875
+dia73_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia73_utt0.flac,anger,anger,negative,Ross,"And shame on you! You should know better, Joey needs to work.  Now come on!",5.8026875
+dia73_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia73_utt1.flac,anger,anger,negative,Joey,Hey!,1.0026875
+dia73_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia73_utt2.flac,anger,anger,negative,Ross,No! Ah-ah-ah-ah-ah! You can have this back when the five pages are done!  Ahh!,4.352
+dia74_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt2.flac,joy,joy,positive,Rachel,"Hi.  Umm, I think theres something that we really need to talk about.",5.4826875
+dia74_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt5.flac,neutral,neutral,neutral,Ross,"Yeah, and to save you from any embarrassment umm, I think maybe I should talk first.",6.0586875
+dia74_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt6.flac,neutral,neutral,neutral,Rachel,Okay.,1.8346875
+dia74_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt13.flac,neutral,neutral,neutral,Ross,Yknow what?,1.6
+dia74_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt14.flac,neutral,neutral,neutral,Ross,"If you want to, we can do it one more time.",3.9253125
+dia74_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt15.flac,neutral,neutral,neutral,Ross,I mean Id-Id be okay with that.,1.92
+dia74_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt16.flac,neutral,neutral,neutral,Ross,"In fact, I have some time right now.",3.7333125
+dia74_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt17.flac,joy,joy,positive,Rachel,"Okay, yknow what? Can I, can I talk now?",2.0266875
+dia74_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia74_utt18.flac,neutral,neutral,neutral,Ross,Oh sure.,2.048
+dia75_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia75_utt0.flac,neutral,neutral,neutral,Rachel,We should defiantly play football more often. Maybe theres a like league we could join or something.,8.064
+dia76_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt0.flac,joy,joy,positive,Chandler,I know!,1.5573125
+dia76_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt4.flac,joy,joy,positive,Chandler,"Okay, you know, you know when your in bed, with a woman.",2.9653125
+dia76_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt5.flac,neutral,neutral,neutral,Ross,Hmph.,1.088
+dia76_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt6.flac,joy,joy,positive,Chandler,"And, ah, you know, your fooling around with her.",3.3493125
+dia76_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt7.flac,joy,joy,positive,Chandler,"And you get all these like, mental images in your brain, you know, like Elle MacPherson, or that girl at the Xerox place....",6.272
+dia76_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt8.flac,joy,joy,positive,Ross,"With the belly-button ring? Oh, muhawa!",2.7306875
+dia76_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt9.flac,anger,anger,negative,Chandler,"I know, And then all of the sudden your Mom pops into your head.",2.6026875
+dia76_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt10.flac,anger,anger,negative,Chandler,"And your like 'Mom, get outta here!'",3.6906875
+dia76_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt11.flac,anger,anger,negative,Chandler,"You know, but of course, like, after that you can't possibly think of anything else, and you can't, you know, stop what your doing.",8.1066875
+dia76_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt12.flac,neutral,neutral,neutral,Chandler,"So it's kinda like, you're, you know.",8.1066875
+dia76_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt15.flac,neutral,neutral,neutral,Chandler,You said...,1.7493125
+dia76_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia76_utt16.flac,neutral,neutral,neutral,Ross,I said ',1.3226875
+dia77_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt2.flac,neutral,neutral,neutral,Phoebe,"I just cant decide who she looks more alike, you or Rachel?",4.928
+dia77_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt3.flac,joy,joy,positive,Ross,"Oh what are you kidding? Shes gorgeous, its all Rachel.",3.7546875
+dia77_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt4.flac,neutral,neutral,neutral,Phoebe,"Im sorry, for the last time, why arent you two together again?",4.608
+dia77_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt6.flac,neutral,neutral,neutral,Phoebe,"I know, because youre not in that place.",2.6026875
+dia77_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt7.flac,neutral,neutral,neutral,Phoebe,"Which would be fine, except you totally are.",3.136
+dia77_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt8.flac,sadness,sadness,negative,Ross,Itsits complicated okay?,3.3493125
+dia77_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt9.flac,neutral,neutral,neutral,Phoebe,"Yeah thats true. Yeah, you love her. You always have. You have a child together. There is no right answer.",6.8053125
+dia77_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt10.flac,sadness,sadness,negative,Ross,"Look, weve been together.",1.1733125
+dia77_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt11.flac,neutral,neutral,neutral,Ross,Okay?,1.6213125
+dia77_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt12.flac,sadness,sadness,negative,Ross,"And then apart, and then together, and then apart, and now we have a baby.",4.5653125
+dia77_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt13.flac,sadness,sadness,negative,Ross,Its just if-if we got together again and it didnt work outI could never do that to Emma.,8.9813125
+dia77_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt14.flac,sadness,sadness,negative,Ross,I mean she-she thinking everything Oh thatsnow me.,5.4826875
+dia77_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt15.flac,neutral,neutral,neutral,Ross,What do they put something in the water in this place?,3.648
+dia77_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt16.flac,sadness,sadness,negative,Ross,"Since Rachel and I were doing really, were doing really well right now.",3.6053125
+dia77_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt17.flac,neutral,neutral,neutral,Phoebe,"I know. I know. I know. I know, and if you try to make it more you might wreck it.",4.0533125
+dia77_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt18.flac,neutral,neutral,neutral,Ross,"Yeah, exactly.",2.2186875
+dia77_utt19,dev,D:\csc211-meld\progress_report\data\dev\dia77_utt19.flac,neutral,neutral,neutral,Phoebe,Right.  Or you might get everything youve wanted since you were fifteen.,3.8826875
+dia78_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt0.flac,joy,joy,positive,Rachel,God. I forgot how much I love driving. I have,2.9653125
+dia78_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt1.flac,neutral,neutral,neutral,Ross,You dont have a,3.968
+dia78_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt2.flac,neutral,neutral,neutral,Rachel,"Oh Ross youre so tense! You just gotta relax, okay? Just need to relax all right? Just need to relax",8.3413125
+dia78_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt3.flac,anger,anger,negative,Ross,What-what are you doing?! Are youOkay thats not funny! Just stop horsing around!,3.84
+dia78_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt4.flac,joy,joy,positive,Rachel,"I am not horsing around, okay? I am Porsching around.",2.2613125
+dia78_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt6.flac,neutral,neutral,neutral,Ross,"Okay, stay calm. Nothing is going to happen to you, you are not in that much trouble.",5.1413125
+dia78_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia78_utt8.flac,anger,anger,negative,Ross,I was talking to myself! Youre going down!,2.7946875
+dia79_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt0.flac,joy,joy,positive,Monica,Hey honey! I missed you today!,2.3893125
+dia79_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt2.flac,neutral,neutral,neutral,Monica,Yeah.  What d'you wanna do tonight?,1.1946875
+dia79_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt3.flac,neutral,neutral,neutral,Chandler,"Oh, well... Maybe we could...",3.6693125
+dia79_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt4.flac,joy,joy,positive,Monica,"Ok, trying to turn me on by making a mess?",3.52
+dia79_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt5.flac,joy,joy,positive,Monica,Know your audience!,1.6
+dia79_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt6.flac,neutral,neutral,neutral,Monica,"Besides, tomorrow we're doing those fertility tests and until then you need    to keep your tadpoles in the tank.",6.464
+dia79_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt7.flac,sadness,sadness,negative,Chandler,We really need to take those tests?,2.1333125
+dia79_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt8.flac,neutral,neutral,neutral,Monica,"Honey, we've been trying to have a baby for over a year.",2.0906875
+dia79_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt9.flac,neutral,neutral,neutral,Monica,I think    it's a good idea to find out if everything's ok. Just a few routine tests.,7.1466875
+dia79_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia79_utt10.flac,sadness,sadness,negative,Chandler,But I don't wanna do it in a cup!,4.0533125
+dia80_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt0.flac,neutral,neutral,neutral,Phoebe,"Oh, hi Max! Hey, do you know everybody?",2.176
+dia80_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt1.flac,neutral,neutral,neutral,Max,No. Have you seen David?,1.8773125
+dia80_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt2.flac,neutral,neutral,neutral,Phoebe,"No, no, he hasn't been around.",1.3013125
+dia80_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt3.flac,neutral,neutral,neutral,Max,"Well, if you see him, tell him to pack his bags. We are going to Minsk.",3.6053125
+dia80_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt5.flac,neutral,neutral,neutral,Max,Minsk. It's in Russia.,2.1333125
+dia80_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt6.flac,neutral,neutral,neutral,Phoebe,I know where Minsk is.,1.9626875
+dia80_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt7.flac,joy,joy,positive,Max,"We got the grant. Three years, all expenses paid.",5.1413125
+dia80_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt8.flac,neutral,neutral,neutral,Phoebe,"So when, when do you leave?",1.2586875
+dia80_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia80_utt9.flac,neutral,neutral,neutral,Max,January first,1.6853125
+dia81_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia81_utt0.flac,joy,joy,positive,Elizabeth,You wanted to see me Professor Geller?,1.5573125
+dia81_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia81_utt1.flac,neutral,neutral,neutral,Ross,"Yes. Yes! Please, come in.",2.7733125
+dia81_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia81_utt2.flac,joy,joy,positive,Ross,Oo-oo!,1.216
+dia82_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt0.flac,joy,joy,positive,Joey,Pretty great! Except I did get a little attitude from the robot.,3.648
+dia82_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt1.flac,anger,anger,negative,Chandler,"Damn those robots, theyre supposed to be our",3.3493125
+dia82_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt2.flac,neutral,neutral,neutral,Joey,"Anyway, it wasnt the robot, it was the guy who controls him.",2.5173125
+dia82_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt3.flac,anger,anger,negative,Joey,"Yeah, he doesnt like me.",3.1573125
+dia82_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt5.flac,anger,anger,negative,Joey,knock over the sandwich right when I was reaching for one!,4.544
+dia82_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt7.flac,neutral,neutral,neutral,Phoebe,"Well, why dont you just get him fired?",1.6853125
+dia82_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt8.flac,anger,anger,negative,Joey,"I may have to, I hate to do it, but Im the star!",2.9226875
+dia82_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt10.flac,neutral,neutral,neutral,Joey,Theres a limit to how many sandwiches I can eat off the floor.,3.3066875
+dia82_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt11.flac,neutral,neutral,neutral,Joey,Excuse me.,2.304
+dia82_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt12.flac,neutral,neutral,neutral,Joey,Joey Tribbiani.,2.304
+dia82_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt13.flac,joy,joy,positive,Estelle,"Joe! Im glad I found ya, I got an audition for ya!",3.712
+dia82_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt15.flac,neutral,neutral,neutral,Estelle,The thing is its kinda on the Q.T.,2.3253125
+dia82_utt16,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt16.flac,neutral,neutral,neutral,Estelle,The actor who has the part doesnt know he might be fired.,3.9253125
+dia82_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt17.flac,neutral,neutral,neutral,Estelle,"Its the lead in a series, Mac and C.H.E.E.S.E.",3.9466875
+dia82_utt18,dev,D:\csc211-meld\progress_report\data\dev\dia82_utt18.flac,anger,anger,negative,Joey,Im the lead in Mac and C.H.E.E.S.E.!!,1.7706875
+dia83_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia83_utt0.flac,anger,anger,negative,Monica,Oh good God! If you want a baby so bad just go steal it!,3.52
+dia83_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia83_utt2.flac,joy,joy,positive,Chandler,Im not crazy about babies. Im crazy about us.,4.352
+dia83_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia83_utt4.flac,neutral,neutral,neutral,Chandler,"Look, weve always talked about having babies someday.",3.7546875
+dia83_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia83_utt5.flac,neutral,neutral,neutral,Chandler,"Im not saying it has to be right now, but Im starting to think that we can handle it.",5.2271875
+dia83_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia83_utt6.flac,neutral,neutral,neutral,Chandler,Were good.,1.0026875
+dia83_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia83_utt7.flac,joy,joy,positive,Chandler,Were really good.,2.688
+dia84_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia84_utt2.flac,neutral,neutral,neutral,Phoebe,"He said, ""Nice to meet you Glenda.""  Well, obviously I couldn't give him my real name?",6.592
+dia84_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia84_utt4.flac,sadness,sadness,negative,Phoebe,"Come on, you saw the way he ran out of here!",1.472
+dia84_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia84_utt5.flac,sadness,sadness,negative,Phoebe,He's gonna stick around and talk to the daughter he abandoned!,2.7946875
+dia84_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia84_utt6.flac,neutral,neutral,neutral,Joey,What did you say to him?,1.728
+dia84_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia84_utt7.flac,neutral,neutral,neutral,Phoebe,"Well, I said, I told him y'know, that I was the executor person of Francis' will and that I needed to talk to him so I'm gonna meet him at the coffee house later.",7.3173125
+dia85_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt0.flac,neutral,neutral,neutral,Rachel,"Oh yeah, sure.",1.8346875
+dia85_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt1.flac,joy,joy,positive,Rachel,"Okay, in about ten seconds youre gonna see him kiss me.",2.6026875
+dia85_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt2.flac,neutral,neutral,neutral,Ross,And in about five seconds youre gonna see why.,4.1386875
+dia85_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt3.flac,neutral,neutral,neutral,Rachel,Ross did I ever tell you about the time that I went backpacking through Western Europe?,5.9733125
+dia85_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt4.flac,joy,joy,positive,Rachel,"Okay, get ready to see some beggin!",3.008
+dia85_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt7.flac,joy,joy,positive,Ross,Now Im so happy.,1.1733125
+dia85_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt9.flac,joy,joy,positive,Monica,You used the Europe story!,1.8773125
+dia85_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt10.flac,anger,anger,negative,Chandler,Thats the magic story you use when you wanna have sex!,3.4773125
+dia85_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt12.flac,neutral,neutral,neutral,Joey,How do,1.1093125
+dia85_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt13.flac,neutral,neutral,neutral,Rachel,I heard it from my friend Irene who heard it from some guy!,3.392
+dia85_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia85_utt15.flac,neutral,neutral,neutral,Rachel,"No. No, she told me his name was Ken Adams.",2.688
+dia86_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia86_utt0.flac,neutral,neutral,neutral,Ross,"How we doing, you guys ready?",1.5573125
+dia86_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia86_utt1.flac,neutral,neutral,neutral,Monica,Mom already called this morning to remind me not to wear my hair up. Did you know my ears are not my best feature?,5.3546875
+dia86_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia86_utt2.flac,neutral,neutral,neutral,Ross,Some days it's all I can think about.,2.2613125
+dia86_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia86_utt3.flac,neutral,neutral,neutral,Phoebe,"Hi, sorry I'm late, I couldn't find my bearings.",3.008
+dia87_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia87_utt1.flac,neutral,neutral,neutral,Ross,But... ehm...,1.3226875
+dia87_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia87_utt2.flac,neutral,neutral,neutral,Ross,"I just have one question for you,    ehm...",1.856
+dia87_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia87_utt3.flac,neutral,neutral,neutral,Ross,"When we exit should we walk, or run, or prance,    or stroll...",5.632
+dia87_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia87_utt4.flac,joy,joy,positive,Charlie,"Stop it, stop it! He talks slow but he might pee fast! Ok,    let's go!!",4.8426875
+dia88_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia88_utt1.flac,neutral,neutral,neutral,Monica,"Well umm, Alexandra has been",2.5386875
+dia88_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia88_utt3.flac,sadness,sadness,negative,Monica,"Phoebe, dont get upset!",1.6426875
+dia88_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia88_utt4.flac,anger,anger,negative,Phoebe,OkayOop! Too late! Im leaving! Come on Chandler lets go!,5.056
+dia88_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia88_utt5.flac,neutral,neutral,neutral,Chandler,"Well, Phoebe I thought IdYeah, what the hell.",3.8186875
+dia89_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt1.flac,anger,anger,negative,Chandler,"Oh, that's good. Maybe he'll hear you and pull the cord.",3.7973125
+dia89_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt3.flac,neutral,neutral,neutral,Monica,Are you sure he didn't break it because it really hurts?,2.432
+dia89_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt4.flac,neutral,neutral,neutral,Doctor,"No, it's just a good bone bruise. And, right here  is the puncture wound from your ring.",7.1893125
+dia89_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt5.flac,sadness,sadness,negative,Ross,"Oh, I'm sorry, I'm really sorry.",2.3893125
+dia89_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt8.flac,joy,joy,positive,Ross,I got my s's back!,3.648
+dia89_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt9.flac,neutral,neutral,neutral,Ross,Which we can celebrate later.,2.6453125
+dia89_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia89_utt10.flac,neutral,neutral,neutral,Ross,Celebrate.,2.0906875
+dia90_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia90_utt0.flac,joy,joy,positive,Rachel,"Ok, Paulo, why don't you just go get dressed, and then you be on your way, ok, bye-bye.",5.6746875
+dia90_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia90_utt1.flac,neutral,neutral,neutral,Monica,"Rachel, how did this happen?",1.6426875
+dia90_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia90_utt3.flac,neutral,neutral,neutral,Phoebe,Where?,1.3866875
+dia90_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia90_utt4.flac,neutral,neutral,neutral,Rachel,At his apartment. Is this juice?,3.0933125
+dia90_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia90_utt5.flac,anger,anger,negative,Joey,"Whoa, whoa. And the fact that you dumped him because he hit on Phoebe?",3.7546875
+dia90_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia90_utt6.flac,sadness,sadness,negative,Rachel,"Oh God, I know I'm a pathetic loser.",3.136
+dia91_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia91_utt1.flac,neutral,neutral,neutral,Ross,It's breast milk.,2.3466875
+dia91_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia91_utt2.flac,neutral,neutral,neutral,Phoebe,So?,1.2586875
+dia91_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia91_utt3.flac,neutral,neutral,neutral,Rachel,"Phoebe, that is juice, squeezed from a person.",4.096
+dia91_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia91_utt4.flac,anger,anger,negative,Joey,What is the big deal?,2.7946875
+dia91_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia91_utt7.flac,neutral,neutral,neutral,Phoebe,You won't even taste it?,1.92
+dia91_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia91_utt9.flac,neutral,neutral,neutral,Phoebe,Not even if you just pretend that it's milk?,2.2186875
+dia92_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia92_utt2.flac,joy,joy,positive,Phoebe,Oh sure!  Noo!,1.5146875
+dia92_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia92_utt8.flac,anger,anger,negative,Rachel,"Oh my God, Phoebe,",1.8773125
+dia92_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia92_utt9.flac,anger,anger,negative,Phoebe,"Wow! Oh my God, well if theyve ripped off our table ours must be much more than one and fifty dollars!",6.3573125
+dia92_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia92_utt11.flac,anger,anger,negative,Ross,"Of course not, it smells like wine, which you spilled! And thanks for wrecking my sheet by the way.",5.184
+dia93_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt0.flac,sadness,sadness,negative,Rachel,How is she?,1.6426875
+dia93_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt1.flac,neutral,neutral,neutral,Phoebe,"It's too soon to tell. She's resting, which is a good sign.",5.6746875
+dia93_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt2.flac,neutral,neutral,neutral,Ross,How's the hair?,2.6026875
+dia93_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt3.flac,sadness,sadness,negative,Phoebe,"I'm not gonna lie to you, Ross, it doesn't look good.",4.5226875
+dia93_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt4.flac,neutral,neutral,neutral,Phoebe,"I put a clip on one side, which seems to have stopped the curling.",3.2213125
+dia93_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt5.flac,neutral,neutral,neutral,Joey,Can we see her?,1.1306875
+dia93_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt6.flac,sadness,sadness,negative,Phoebe,"Your hair looks too good, I think it would upset her. Ross, why don't you come on in.",5.504
+dia93_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia93_utt7.flac,sadness,sadness,negative,Joey,How're you doing?,2.5173125
+dia94_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt0.flac,neutral,neutral,neutral,Chandler,Of course the packaging does appeal to grown-ups and kids alike.,3.392
+dia94_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt1.flac,joy,joy,positive,Carol,"Ross, you're being silly. I've tried it, it's no big deal. Just taste it.",5.632
+dia94_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt3.flac,neutral,neutral,neutral,Phoebe,Come on. It doesn't taste bad.,3.968
+dia94_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt4.flac,neutral,neutral,neutral,Joey,"Yeah, it's kinda sweet, sorta like, uh...",2.9226875
+dia94_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt5.flac,joy,joy,positive,Susan,Cantaloupe juice.,2.1333125
+dia94_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt6.flac,neutral,neutral,neutral,Joey,Exactly.,1.5573125
+dia94_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt8.flac,neutral,neutral,neutral,Susan,Uh huh.,1.3013125
+dia94_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt9.flac,anger,anger,negative,Ross,"Oh, you've tasted it.",1.856
+dia94_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt10.flac,neutral,neutral,neutral,Susan,"You can keep saying it, but it won't stop being true.",2.9653125
+dia94_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia94_utt11.flac,anger,anger,negative,Ross,Gimme the bottle.  Gimme the towel.,1.4293125
+dia95_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt0.flac,anger,anger,negative,Monica,I still don't get why Greg and Jenny would give us a fake number.,3.0506875
+dia95_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt1.flac,neutral,neutral,neutral,Joey,"Yknow, if they knew what they were doing they probably didnt give you real names either.",6.0586875
+dia95_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt2.flac,anger,anger,negative,Monica,"Okay, maybe people give out fake numbers, but they dont give out fake names.",3.84
+dia95_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt3.flac,neutral,neutral,neutral,Joey,"Oh yeah?  Hi, Ken Adams, nice to meet you.",3.7546875
+dia95_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt4.flac,neutral,neutral,neutral,Phoebe,Regina Philange.,2.688
+dia95_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt6.flac,anger,anger,negative,Monica,"I know! Although, you did tell an awful lot of jokes.",3.5626875
+dia95_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt8.flac,anger,anger,negative,Monica,Joke. Joke. Blah! Blah!,2.752
+dia95_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt9.flac,neutral,neutral,neutral,Chandler,Well maybe it was all of your questions.,1.9626875
+dia95_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia95_utt10.flac,neutral,neutral,neutral,Monica,What about my questions?,1.1093125
+dia96_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia96_utt0.flac,neutral,neutral,neutral,Cliff,"No, Im sorry. Its just my foot itches like crazy.",2.9226875
+dia96_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia96_utt1.flac,neutral,neutral,neutral,Phoebe,"Oh, Ill get it.",2.4746875
+dia96_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia96_utt3.flac,joy,joy,positive,Phoebe,"Relax, its not like were forking.",2.6026875
+dia97_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt0.flac,joy,joy,positive,Monica,"Look at it! Ohhh! Wallpapers a little faded, thats okay. Carpets a little loose. Hardwood floors!!",8.896
+dia97_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt2.flac,neutral,neutral,neutral,Chandler,Hello.,2.0053125
+dia97_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt3.flac,joy,joy,positive,Phoebe,Oh! Ooh! Oh Monica! Its so beautiful.,5.0133125
+dia97_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt4.flac,joy,joy,positive,Monica,I know!!!,2.0053125
+dia97_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt5.flac,joy,joy,positive,Phoebe,"So, Im here, ready to play.",1.7066875
+dia97_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt6.flac,neutral,neutral,neutral,Monica,Okay.,1.0026875
+dia97_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt7.flac,joy,joy,positive,Phoebe,"I brought a bunch of stuff for the house, so check it out. Ha-ha.",4.48
+dia97_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt9.flac,joy,joy,positive,Phoebe,"Thats a dog, every house should have a dog.",2.3466875
+dia97_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt11.flac,joy,joy,positive,Phoebe,"Well, maybe its so big because the house was built on radioactive waste.",5.9306875
+dia97_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt13.flac,neutral,neutral,neutral,Phoebe,"No, no, thats the ghost for the attic.",3.52
+dia97_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt15.flac,neutral,neutral,neutral,Phoebe,"Well, nobody wants a ghost. But youve got one, because the house is sitting on an ancient Indian burial ground.",5.888
+dia97_utt17,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt17.flac,neutral,neutral,neutral,Phoebe,"Okay, obviously you dont know much about the U.S. government.",3.84
+dia97_utt20,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt20.flac,joy,joy,positive,Rachel,I need to talk to you!,1.536
+dia97_utt21,dev,D:\csc211-meld\progress_report\data\dev\dia97_utt21.flac,neutral,neutral,neutral,Ross,"Sure, whats up?",1.4933125
+dia98_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia98_utt0.flac,anger,anger,negative,Jeannine,"All right, I just got changed in thirty seconds so you can be alone with him. You'd better go for it.",7.552
+dia98_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia98_utt2.flac,anger,anger,negative,Jeannine,"Well, if you don't, I will.",1.6853125
+dia98_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia98_utt3.flac,joy,joy,positive,Monica,Would you please go?,1.5573125
+dia99_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia99_utt0.flac,joy,joy,positive,Monica,"Hey, guys, guys, did you see my new, china cabinet?!",4.0533125
+dia99_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia99_utt1.flac,neutral,neutral,neutral,Ross and Rachel,Uh-huh.,1.0453125
+dia99_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia99_utt2.flac,joy,joy,positive,Phoebe,"Watch, watch.",1.0453125
+dia99_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia99_utt4.flac,joy,joy,positive,Phoebe,"And, and!",2.1333125
+dia99_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia99_utt7.flac,neutral,neutral,neutral,Rachel,"O-o-o-okay, how did it go? Tell me everything.",2.7946875
+dia99_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia99_utt8.flac,neutral,neutral,neutral,Chandler,"Well, the movie was great, dinner was great, and theres nothing like a cool, crisp New York evening.",6.1866875
+dia100_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia100_utt0.flac,neutral,neutral,neutral,Monica,Okay. Its Emma.,2.56
+dia101_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia101_utt0.flac,sadness,sadness,negative,Rachel,Emma!  See? I dont want it.,8.1493125
+dia102_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia102_utt0.flac,neutral,neutral,neutral,Monica,Take it.,1.6853125
+dia102_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia102_utt1.flac,neutral,neutral,neutral,Rachel,What?,1.472
+dia103_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia103_utt0.flac,neutral,neutral,neutral,Monica,Its clearly an Emma.,2.048
+dia103_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia103_utt1.flac,sadness,sadness,negative,Rachel,"Oh honey, but you love that name.",2.2186875
+dia103_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia103_utt2.flac,joy,joy,positive,Monica,"Yeah, but I love you more.",2.176
+dia103_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia103_utt3.flac,neutral,neutral,neutral,Monica,"Besides yknow, nothing goes with Bing.",2.816
+dia103_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia103_utt4.flac,joy,joy,positive,Monica,So Im screwed.,1.5573125
+dia104_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt0.flac,joy,joy,positive,Chandler,"Oh-oh, I'm a duck! I go, ""Quack, quack!"" Im happy all the time!",3.4773125
+dia104_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt1.flac,sadness,sadness,negative,Chandler,Nice try.,1.1306875
+dia104_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt2.flac,joy,joy,positive,Monica,"Wait, wait, wait!",1.8346875
+dia104_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt5.flac,anger,anger,negative,Chandler,This is not going to work.,1.344
+dia104_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt6.flac,joy,joy,positive,Monica,I bet this will work!,1.8133125
+dia104_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt7.flac,joy,joy,positive,Chandler,You are so great! I love you!,2.688
+dia104_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt14.flac,joy,joy,positive,Monica,You love me!,1.5573125
+dia104_utt15,dev,D:\csc211-meld\progress_report\data\dev\dia104_utt15.flac,anger,anger,negative,Chandler,No I don't! Stop it! Stop it! Stop it! Stop it!,2.9653125
+dia105_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt0.flac,neutral,neutral,neutral,Monica,Hello Greg?,2.944
+dia105_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt2.flac,anger,anger,negative,Monica,"Listen, the number that you gave me 853-5   That is their old number!",7.1466875
+dia105_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt3.flac,anger,anger,negative,Monica,Jennys been giving it out since they moved!,3.0506875
+dia105_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt4.flac,joy,joy,positive,Chandler,Jenny! That is so Jenny!,3.968
+dia105_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt5.flac,neutral,neutral,neutral,Monica,"Hey listen umm, how would you like to get together?",3.9253125
+dia105_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt6.flac,neutral,neutral,neutral,Monica,Say next Saturday?,1.9413125
+dia105_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt7.flac,neutral,neutral,neutral,Monica,"Okay, how about Sunday?",2.2186875
+dia105_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt8.flac,joy,joy,positive,Monica,"Okay umm, the week after that?",1.0666875
+dia105_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt9.flac,joy,joy,positive,Monica,The week after that?,1.6853125
+dia105_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt10.flac,anger,anger,negative,Monica,Yknow what Greg?,1.472
+dia105_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia105_utt11.flac,anger,anger,negative,Monica,"We are good, interesting, funny people with",4.3093125
+dia106_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia106_utt0.flac,neutral,neutral,neutral,Joey,Hey Chandler! Yknow that girl you went to college with who-who became a movie director?,4.0106875
+dia106_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia106_utt1.flac,neutral,neutral,neutral,Chandler,"Oh yeah, Dana Keystone. She was in my Movement class.",3.392
+dia106_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia106_utt2.flac,neutral,neutral,neutral,Phoebe,Whats a Movement class?,1.6426875
+dia106_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia106_utt3.flac,neutral,neutral,neutral,Monica,Its Chandlers way of pretending he didnt take mime.,3.392
+dia106_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia106_utt4.flac,joy,joy,positive,Joey,"Oh well listen, anyway shes directing the new Al Pacino movie. You gotta get me an audition!",7.424
+dia106_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia106_utt5.flac,neutral,neutral,neutral,Chandler,"Oh, I dont know man. I havent talked to her in like ten years.",3.4773125
+dia107_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia107_utt0.flac,neutral,neutral,neutral,Phoebe,I am.,1.5786875
+dia107_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia107_utt1.flac,neutral,neutral,neutral,Rachel,"Joey, what are you talking about? Youre a terrific actor.",2.88
+dia108_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt3.flac,anger,anger,negative,Phoebe,Ow!,1.0026875
+dia108_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt6.flac,anger,anger,negative,Phoebe,Ow!,1.5786875
+dia108_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt8.flac,sadness,sadness,negative,Phoebe,"Oh, I was kinda hoping that was it.",2.0053125
+dia108_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt9.flac,neutral,neutral,neutral,Ross,"Hey, where are Monica and Rachel anyway?",2.2613125
+dia108_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt10.flac,joy,joy,positive,Frank,"Yeah, I love you. Okay, bye!  Hi!",3.0506875
+dia108_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt11.flac,joy,joy,positive,Rachel,Hi!,1.088
+dia108_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt13.flac,neutral,neutral,neutral,Rachel,"Oh, honey, dont worry. She's gonna make it on time.",1.728
+dia108_utt14,dev,D:\csc211-meld\progress_report\data\dev\dia108_utt14.flac,neutral,neutral,neutral,Frank,Yeah.,1.4293125
+dia109_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt0.flac,neutral,neutral,neutral,Monica,I guess I set up the video camera to try and entice Joey.,4.2666875
+dia109_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt1.flac,joy,joy,positive,Joey,But sadly I could not be enticed.,2.9653125
+dia109_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt3.flac,sadness,sadness,negative,Monica,I'm Monica. I'm disgusting. I stalk guys and keep their underpants.,8.5973125
+dia109_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt4.flac,anger,anger,negative,Joey,"Well, I think we've all learned something about who's disgusting and who's not.",5.2693125
+dia109_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt5.flac,neutral,neutral,neutral,Joey,Eh?,1.4293125
+dia109_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt6.flac,neutral,neutral,neutral,Joey,"All right, now, I'm going to get back to my bucket.",4.096
+dia109_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia109_utt7.flac,neutral,neutral,neutral,Joey,"I'm only eating the skin, so the chicken's up for grabs.",3.2213125
+dia110_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt0.flac,neutral,neutral,neutral,Phoebe,"Ohh, okay, they gave you the old time pricing.",2.4533125
+dia110_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt1.flac,neutral,neutral,neutral,Rachel,Yeah.,1.2373125
+dia110_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt2.flac,neutral,neutral,neutral,Phoebe,"Well, what period is it from?",1.7706875
+dia110_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt3.flac,neutral,neutral,neutral,Rachel,"Uh, its from yore. Like the days of yore. Yknow?",4.0533125
+dia110_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt4.flac,neutral,neutral,neutral,Phoebe,"Yes, yes I do.",2.176
+dia110_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt5.flac,joy,joy,positive,Phoebe,"God, oh its just perfect!",3.3066875
+dia110_utt6,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt6.flac,joy,joy,positive,Phoebe,I bet it has a great story behind it too.,2.2186875
+dia110_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt8.flac,joy,joy,positive,Rachel,"Yes! That I know, this is from White Plains.",2.88
+dia110_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia110_utt9.flac,joy,joy,positive,Phoebe,"White Plains. Oh, it sounds like such a magical place.",4.4373125
+dia111_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia111_utt0.flac,anger,anger,negative,Chandler,"So, you still dont think Im boyfriend material?",4.7146875
+dia111_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia111_utt1.flac,neutral,neutral,neutral,Monica,Huh?,1.0453125
+dia111_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia111_utt2.flac,neutral,neutral,neutral,Chandler,I saw you checking me out during the game last night.,3.3493125
+dia112_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia112_utt0.flac,anger,anger,negative,Phoebe,"I, umm, shut up!",2.2186875
+dia112_utt1,dev,D:\csc211-meld\progress_report\data\dev\dia112_utt1.flac,sadness,sadness,negative,Phoebe,Good-bye Phoebe and Ursula. Ill miss you. P.S. Your Mom lives in Montauk. You just wrote this!,8.064
+dia112_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia112_utt2.flac,neutral,neutral,neutral,Ursula,"Well, its pretty much the gist. Well, except for the poem. You read the poem, right?",7.36
+dia112_utt3,dev,D:\csc211-meld\progress_report\data\dev\dia112_utt3.flac,sadness,sadness,negative,Phoebe,Noooo!!,1.6853125
+dia112_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia112_utt4.flac,neutral,neutral,neutral,Ursula,"All right, hang on!",1.8346875
+dia113_utt0,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt0.flac,neutral,neutral,neutral,Monica,"Rachel, its going to happen. Chandler is gonna move in here.",6.4
+dia113_utt2,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt2.flac,neutral,neutral,neutral,Monica,"No-no, wait!",2.112
+dia113_utt4,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt4.flac,neutral,neutral,neutral,Monica,"This isnt something that we just, we just impulsively decided in-in Vegas, this is something we both really want.",6.5493125
+dia113_utt5,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt5.flac,neutral,neutral,neutral,Monica,And it,2.56
+dia113_utt7,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt7.flac,neutral,neutral,neutral,Monica,"Yeah, sweetie.",1.6853125
+dia113_utt8,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt8.flac,sadness,sadness,negative,Rachel,"I mean were not, were not gonna live together anymore?",3.9253125
+dia113_utt9,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt9.flac,sadness,sadness,negative,Monica,No.,1.088
+dia113_utt10,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt10.flac,sadness,sadness,negative,Rachel,What? Oh my God! Im gonna miss you so much!,2.752
+dia113_utt11,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt11.flac,sadness,sadness,negative,Monica,Im gonna miss you!,1.792
+dia113_utt12,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt12.flac,sadness,sadness,negative,Rachel,I mean its the end of an era!,1.8346875
+dia113_utt13,dev,D:\csc211-meld\progress_report\data\dev\dia113_utt13.flac,sadness,sadness,negative,Monica,I know!,1.5146875

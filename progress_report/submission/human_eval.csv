@@ -1,0 +1,12 @@
+Example ID,Human Prediction,Notes
+dia45_utt6,joy,"heard as clip_001, confidence 2"
+dia175_utt17,anger,"heard as clip_002, confidence 2"
+dia120_utt16,neutral,"heard as clip_003, confidence 1"
+dia140_utt8,sadness,"heard as clip_004, confidence 2"
+dia252_utt3,anger,"heard as clip_005, confidence 2"
+dia160_utt3,anger,"heard as clip_006, confidence 3"
+dia184_utt3,sadness,"heard as clip_007, confidence 2"
+dia248_utt0,neutral,"heard as clip_008, confidence 1"
+dia136_utt0,joy,"heard as clip_009, confidence 2"
+dia100_utt19,anger,"heard as clip_010, confidence 3"
+dia167_utt5,joy,"heard as clip_011, confidence 3"
