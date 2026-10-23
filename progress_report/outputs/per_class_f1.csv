@@ -8,3 +8,5 @@ Deep learning: wav2vec2 frozen,0.422,0.242,0.339,0.273
 Deep learning: wav2vec2 fine-tuned,0.516,0.263,0.51,0.419
 Deep learning: WavLM-large frozen,0.549,0.404,0.504,0.4
 Deep learning: WavLM-large fine-tuned,0.571,0.525,0.53,0.551
+Deep learning: Whisper-large-v3 frozen,0.51,0.424,0.55,0.444
+Deep learning: Whisper-large-v3 fine-tuned,0.593,0.533,0.459,0.317

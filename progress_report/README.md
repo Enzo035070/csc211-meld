@@ -83,6 +83,7 @@ The CUDA 12.8 build is needed for the RTX 5070 Ti. TensorFlow is not used, becau
 | 7 | `python dl_predict.py` | The chosen CNN's single pass over test audio | ~1 min |
 | 8 | `python dl_pretrained.py` | wav2vec2-base used as-is + logistic regression, tuned on dev, then test once | ~3 min |
 | 9 | `python dl_finetune.py` | wav2vec2-base fine-tuned on train, early-stopped on dev, then test once | ~8 min |
+| 10 | `python dl_whisper.py frozen` / `finetune` | The largest model, Whisper large-v3's encoder, frozen and fine-tuned | ~4 min / ~30 min |
 | 4 | `python evaluate.py` | Re-run to add the deep learning rows to every output | seconds |
 
 ### `dl_features.py` (step 5)
@@ -135,6 +136,20 @@ The CUDA 12.8 build is needed for the RTX 5070 Ti. TensorFlow is not used, becau
 | 4 | As attempt 3, but each group holds clips of similar length | **0.483** | **0.440** |
 
 The cause was padding. In a random group, a typical 2–3 s clip sat next to an 8 s clip and was padded to 64–80% silence; on training clips, that changed what wav2vec2 made of a clip (similarity to the same clip processed alone fell to 0.30–0.87). Attempts 1 and 2 only changed learning rates. Attempt 3's first epoch, with wav2vec2 frozen, still did worse than the frozen model of step 8, which processes one clip at a time and so never pads; that pointed to the padding. Each attempt was changed only on training and dev evidence, and the final model is the one with the best dev score. Earlier attempts are kept as `dl_runs/finetune_attempt{1,2,3}/` and `outputs/finetuned_attempt{1,2,3}_*`.
+
+### `dl_whisper.py` (step 10, the largest model)
+
+The encoder of OpenAI's Whisper large-v3 (635M parameters), trained to transcribe speech from millions of hours of web audio and never on emotions. Run `python dl_whisper.py frozen` (encoder as-is + logistic regression) and `python dl_whisper.py finetune` (up to 10 epochs, an hour or more).
+
+- **`load_encoder()`**: loads Whisper large-v3 and keeps only its encoder. Whisper reads 30 s windows; every MELD clip here is at most 10 s, so the window is cut to 10 s by keeping the first 500 of the encoder's 1,500 position entries.
+- **`real_frames(wave)`**, **`masked_mean(hidden, n_frames)`**: the encoder gives 50 frames per second of audio. Clips are padded with silence to 10 s, and the summary averages only the frames of real audio, so padding cannot dilute short clips (the problem behind fine-tuning attempts 1 to 3).
+- **`WhisperEmotion`**: the encoder plus the same two new layers as the other fine-tuned models (a 256-unit projection, then 4 outputs).
+- **`batches(...)`**: groups of 16 clips as 10 s log-mel spectrograms (Whisper's own input format), with each clip's number of real frames. 16 was the fastest per clip that fits: about 12.4 GB of the 16 GB GPU (24 overflowed into system memory).
+- **`embed(...)`**, **`predict(...)`**: one 1,280-number summary per clip (frozen mode), or class probabilities (fine-tuned mode).
+- **`run_frozen(...)`**: same recipe as step 8: logistic regression with balanced class weights, C chosen on dev, then test once.
+- **`run_finetune(...)`**: same recipe as step 9: epoch 1 trains only the new layers (0.001), then the encoder is unfrozen at 0.00001; its two convolution layers stay frozen; class-weighted loss; up to 10 epochs, stopping after 3 without dev improvement. To fit 16 GB it computes in bfloat16 (16-bit numbers) and uses gradient checkpointing. Each epoch's row is saved to `history.csv` as it finishes. The weights themselves are loaded in 32-bit: the checkpoint is stored in 16-bit, and training 16-bit weights gave a NaN loss.
+
+**What happened:** frozen, Whisper is the best frozen model (test macro-F1 0.464 on 1,983 clips). Fine-tuned, it overfit: once the encoder was unfrozen in epoch 2, training loss fell from 1.17 to 0.59 by epoch 4 while dev macro-F1 slipped (0.521 at epoch 1, then 0.512, 0.515, 0.503), so early stopping kept epoch 1 (test 0.476). With 630M trainable weights and 7,301 training clips, the largest model did not beat fine-tuned WavLM-large (0.518).
 
 ### New outputs
 

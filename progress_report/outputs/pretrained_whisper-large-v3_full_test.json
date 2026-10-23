@@ -1,0 +1,17 @@
+{
+  "model": "openai/whisper-large-v3",
+  "n_clips": 1983,
+  "macro_f1": 0.4641,
+  "accuracy": 0.5179,
+  "per_class_f1": {
+    "anger": 0.4603,
+    "joy": 0.4196,
+    "neutral": 0.6262,
+    "sadness": 0.3504
+  },
+  "chosen_C": 0.01,
+  "timing_seconds_on_eval": {
+    "embedding_and_classifier": 4.672,
+    "n_clips": 200
+  }
+}
