@@ -1,0 +1,28 @@
+{
+  "model": "0.6 x WavLM-large fine-tuned + 0.4 x Whisper large-v3 fine-tuned",
+  "n_clips": 1983,
+  "macro_f1": 0.5393,
+  "accuracy": 0.6112,
+  "per_class_f1": {
+    "anger": 0.5471,
+    "joy": 0.494,
+    "neutral": 0.7131,
+    "sadness": 0.4029
+  },
+  "dev": {
+    "w_wavlm": 0.6,
+    "best_val_macro_f1": 0.604,
+    "dev_agreement_between_models": 0.6902
+  },
+  "runs": {
+    "wavlm-large": [
+      "finetune_wavlm-large",
+      "finetune_wavlm-large_seed212"
+    ],
+    "whisper-large-v3": [
+      "finetune_whisper-large-v3",
+      "finetune_whisper-large-v3_seed212",
+      "finetune_whisper-large-v3_seed213"
+    ]
+  }
+}

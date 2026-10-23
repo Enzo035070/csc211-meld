@@ -1,29 +1,30 @@
 {
   "model": "openai/whisper-large-v3",
   "n_clips": 1983,
-  "macro_f1": 0.4762,
-  "accuracy": 0.5361,
+  "macro_f1": 0.5217,
+  "accuracy": 0.5703,
   "per_class_f1": {
-    "anger": 0.5305,
-    "joy": 0.438,
-    "neutral": 0.623,
-    "sadness": 0.3133
+    "anger": 0.524,
+    "joy": 0.5057,
+    "neutral": 0.6615,
+    "sadness": 0.3955
   },
   "dev": {
-    "best_epoch": 1,
-    "best_val_macro_f1": 0.5212,
-    "val_accuracy_at_best": 0.5516
+    "best_epoch": 3,
+    "best_val_macro_f1": 0.5517,
+    "val_accuracy_at_best": 0.5793
   },
-  "epochs_run": 4,
-  "train_seconds": 1742.2,
+  "epochs_run": 6,
+  "train_seconds": 1106.5,
   "learning_rates": {
     "pretrained_layers": 1e-05,
     "new_layers": 0.001
   },
   "frozen_epochs": 1,
+  "trained_encoder_layers": "top 8 of 32",
   "batch": 16,
   "timing_seconds_on_eval": {
-    "loading_and_model": 3.68,
+    "loading_and_model": 3.298,
     "n_clips": 200
   }
 }

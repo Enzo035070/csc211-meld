@@ -137,9 +137,18 @@ The CUDA 12.8 build is needed for the RTX 5070 Ti. TensorFlow is not used, becau
 
 The cause was padding. In a random group, a typical 2–3 s clip sat next to an 8 s clip and was padded to 64–80% silence; on training clips, that changed what wav2vec2 made of a clip (similarity to the same clip processed alone fell to 0.30–0.87). Attempts 1 and 2 only changed learning rates. Attempt 3's first epoch, with wav2vec2 frozen, still did worse than the frozen model of step 8, which processes one clip at a time and so never pads; that pointed to the padding. Each attempt was changed only on training and dev evidence, and the final model is the one with the best dev score. Earlier attempts are kept as `dl_runs/finetune_attempt{1,2,3}/` and `outputs/finetuned_attempt{1,2,3}_*`.
 
+**WavLM-large took two attempts** (`python dl_finetune.py wavlm-large`).
+
+| Attempt | Change | Why | Best dev macro-F1 (epoch) | Test macro-F1 | Training time |
+|---|---|---|---|---|---|
+| 1 | wav2vec2's attempt 4 recipe: up to 6 epochs, stop after 2 without dev improvement | | 0.544 (6) | 0.518 | 26 min |
+| 2 | Up to 15 epochs, stop after 3 without improvement | Attempt 1's best epoch was the last one allowed, so the epoch cap ended it, not early stopping; dev had also dipped once (epoch 4) before rising again | **0.562** (7) | 0.512 | 41 min |
+
+Attempt 2 is kept because its dev score is higher (its epochs 1–6 repeat attempt 1 exactly: same seed and data order). Its test score is 0.006 lower, well inside the noise of a 1,983-clip test set; going back to attempt 1 for that reason would be choosing a model by its test score. After epoch 7, dev fell for 3 epochs while training loss kept falling (0.94 to 0.78), so WavLM-large also starts to overfit. The longer training also made it lean towards neutral: on the full test set its accuracy rose (0.573 to 0.591) while macro-F1 dipped, and on the 200 balanced eval clips its macro-F1 fell from 0.544 to 0.478. Attempt 1: `dl_runs/finetune_wavlm-large_attempt1/`, `outputs/finetuned_wavlm-large_attempt1_*`. The run folder also saves the kept epoch's dev probabilities and the test probabilities (`dev_probs.npy`, `test_probs.npy`) for step 11, and `python dl_finetune.py wavlm-large 212` repeats the recipe with another seed (`_seed212` in the names).
+
 ### `dl_whisper.py` (step 10, the largest model)
 
-The encoder of OpenAI's Whisper large-v3 (635M parameters), trained to transcribe speech from millions of hours of web audio and never on emotions. Run `python dl_whisper.py frozen` (encoder as-is + logistic regression) and `python dl_whisper.py finetune` (up to 10 epochs, an hour or more).
+The encoder of OpenAI's Whisper large-v3 (635M parameters), trained to transcribe speech from millions of hours of web audio and never on emotions. Run `python dl_whisper.py frozen` (encoder as-is + logistic regression) and `python dl_whisper.py finetune` (up to 10 epochs, about 20 minutes).
 
 - **`load_encoder()`**: loads Whisper large-v3 and keeps only its encoder. Whisper reads 30 s windows; every MELD clip here is at most 10 s, so the window is cut to 10 s by keeping the first 500 of the encoder's 1,500 position entries.
 - **`real_frames(wave)`**, **`masked_mean(hidden, n_frames)`**: the encoder gives 50 frames per second of audio. Clips are padded with silence to 10 s, and the summary averages only the frames of real audio, so padding cannot dilute short clips (the problem behind fine-tuning attempts 1 to 3).
@@ -147,9 +156,63 @@ The encoder of OpenAI's Whisper large-v3 (635M parameters), trained to transcrib
 - **`batches(...)`**: groups of 16 clips as 10 s log-mel spectrograms (Whisper's own input format), with each clip's number of real frames. 16 was the fastest per clip that fits: about 12.4 GB of the 16 GB GPU (24 overflowed into system memory).
 - **`embed(...)`**, **`predict(...)`**: one 1,280-number summary per clip (frozen mode), or class probabilities (fine-tuned mode).
 - **`run_frozen(...)`**: same recipe as step 8: logistic regression with balanced class weights, C chosen on dev, then test once.
-- **`run_finetune(...)`**: same recipe as step 9: epoch 1 trains only the new layers (0.001), then the encoder is unfrozen at 0.00001; its two convolution layers stay frozen; class-weighted loss; up to 10 epochs, stopping after 3 without dev improvement. To fit 16 GB it computes in bfloat16 (16-bit numbers) and uses gradient checkpointing. Each epoch's row is saved to `history.csv` as it finishes. The weights themselves are loaded in 32-bit: the checkpoint is stored in 16-bit, and training 16-bit weights gave a NaN loss.
+- **`run_finetune(...)`**: same recipe as step 9: epoch 1 trains only the new layers (0.001), then the top 8 of the encoder's 32 layers are unfrozen at 0.00001 (its convolution layers and lower 24 layers stay frozen); class-weighted loss; up to 10 epochs, stopping after 3 without dev improvement. To fit 16 GB it computes in bfloat16 (16-bit numbers) and uses gradient checkpointing. Each epoch's row is saved to `history.csv` as it finishes. The weights themselves are loaded in 32-bit: the checkpoint is stored in 16-bit, and training 16-bit weights gave a NaN loss. `python dl_whisper.py finetune 212` repeats the recipe with another seed.
+- **`spec_augment(...)`**: attempt 3 only (`SPEC_AUGMENT = True`): in each training spectrogram, 2 frequency bands of up to 15 of the 128 mel bins and 2 stretches of up to 10% of the clip's real length are set to 0.
 
-**What happened:** frozen, Whisper is the best frozen model (test macro-F1 0.464 on 1,983 clips). Fine-tuned, it overfit: once the encoder was unfrozen in epoch 2, training loss fell from 1.17 to 0.59 by epoch 4 while dev macro-F1 slipped (0.521 at epoch 1, then 0.512, 0.515, 0.503), so early stopping kept epoch 1 (test 0.476). With 630M trainable weights and 7,301 training clips, the largest model did not beat fine-tuned WavLM-large (0.518).
+**Frozen**, Whisper is the best frozen model (test macro-F1 0.464 on 1,983 clips). **Fine-tuning took three attempts:**
+
+| Attempt | Change | Why | Best dev macro-F1 (epoch) | Test macro-F1 | Training time |
+|---|---|---|---|---|---|
+| 1 | All 32 encoder layers fine-tuned (step 9's recipe) | | 0.521 (1) | 0.476 | 29 min |
+| 2 | Only the top 8 layers fine-tuned (158M trainable weights instead of 630M) | Attempt 1 overfit: once the encoder was unfrozen, training loss fell from 1.17 to 0.59 while dev never beat epoch 1, when only the new layers trained. Fewer trainable weights leave less room to memorise 7,301 clips | **0.552** (3) | **0.522** | 18 min |
+| 3 | As attempt 2, plus SpecAugment | Attempt 2 still overfit: training loss fell to 0.19 by epoch 6 while dev peaked at epoch 3. Blanking random parts of each training spectrogram means no epoch shows the model exactly the same clip twice | 0.552 (3) | 0.518 | 17 min |
+
+Attempt 3 slowed the overfitting (training loss 0.67 at epoch 6 instead of 0.19) but tied attempt 2 on dev (0.5516 against 0.5517), so attempt 2 is kept and SpecAugment is switched off in the script. Earlier attempts: `dl_runs/finetune_whisper-large-v3_attempt{1,3}/`, `outputs/finetuned_whisper-large-v3_attempt{1,3}_*`.
+
+### `dl_ensemble.py` (step 11, combining the two best models)
+
+WavLM-large and Whisper were pretrained in very different ways (WavLM by predicting hidden parts of unlabelled speech, Whisper by transcribing labelled speech), so they may make different mistakes. Run `python dl_ensemble.py` after both are fine-tuned.
+
+- **`probs(key, split)`**: the kept attempt's probabilities for dev or test, from `dev_probs.npy` / `test_probs.npy` in its run folder, or recomputed from `best.pt` (`recompute(...)`) for runs that did not save them.
+- **`run_dirs(key)`**: the kept run of a model plus its extra-seed runs (`dl_runs/..._seedN`), or only the kept run with `python dl_ensemble.py single`.
+- **`main()`**: tries w = 0, 0.1, ..., 1 in w × WavLM + (1 − w) × Whisper on dev (w = 0 or 1 means one model alone), keeps the best dev macro-F1, then reads test once: `ensemble_full_test.json`, `ensemble_predictions.csv` (the 200 eval clips) and `ensemble_tuning.csv`.
+
+**Extra seeds.** The kept recipe of each model was run again with other random seeds (`python dl_whisper.py finetune 212`, `213`; `python dl_finetune.py wavlm-large 212`):
+
+| Run | Best dev macro-F1 (epoch) | Test macro-F1 |
+|---|---|---|
+| Whisper, seed 211 (kept attempt 2) | 0.552 (3) | 0.522 |
+| Whisper, seed 212 | 0.551 (4) | 0.503 |
+| Whisper, seed 213 | 0.551 (3) | 0.516 |
+| WavLM-large, seed 211 (kept attempt 2) | 0.562 (7) | 0.512 |
+| WavLM-large, seed 212 | 0.562 (7) | 0.518 |
+
+The dev scores barely move, but the test scores of the same recipe spread over 0.02, so a single run's test score is only accurate to about ±0.01–0.02.
+
+**Combining took two attempts.**
+
+| Attempt | Change | Why | Best dev macro-F1 (w) | Test macro-F1 |
+|---|---|---|---|---|
+| 1 | One run of each model, weight chosen on dev | The two models agreed on only 66% of dev clips, so their mistakes differ | 0.590 (0.5) | 0.545 |
+| 2 | Each model first averaged over its seed runs (WavLM 2, Whisper 3) | One run depends on its random seed (table above); averaging evens that out | **0.604** (0.6) | 0.539 |
+
+Attempt 2 is kept because its dev score is higher. As with WavLM's attempt 2, its test score is slightly lower (0.006, within the noise above), and going back for that reason would be choosing by test. Attempt 1: `outputs/ensemble_attempt1_*`.
+
+### `make_figures.py` (step 12, every figure)
+
+Run last: `python make_figures.py`. It reads only files the other steps wrote (no audio, no GPU) and writes PNGs into `figures/`:
+
+| Figure | What it shows |
+|---|---|
+| `training_curves/<run>.png` | Loss and dev macro-F1 per epoch for every training run (CNN runs and every fine-tuning attempt); the grey band marks epochs that trained only the new layers |
+| `finetuning_attempts.png` | Dev macro-F1 per epoch for every fine-tuning attempt, one panel per model; the large dot is the epoch kept |
+| `cnn_tuning.png`, `frozen_tuning.png` | The dev choices: CNN width (mean ± sd of 3 seeds) and the logistic-regression C of each frozen model |
+| `results_full_test.png` | Macro-F1 of every approach on all 1,983 test clips |
+| `results_eval_set.png` | Macro-F1 with 95% bootstrap intervals on the 200 balanced eval clips (from `results_table.md`) |
+| `per_class_f1_full_test.png` | F1 for each emotion and approach on all test clips |
+| `confusion_matrices/*.png` | One confusion matrix per approach (counts and row %): human on the clips labelled, the rules on all test clips and on the eval clips, each deep learning model on the eval clips |
+| `size_vs_score.png`, `training_time.png` | Parameters and training time against test macro-F1 |
+| `label_distribution.png` | The mix of emotions in each split and in the eval set |
 
 ### New outputs
 
@@ -158,7 +221,9 @@ The encoder of OpenAI's Whisper large-v3 (635M parameters), trained to transcrib
 | `dl_tuning.csv`, `dl_tuning.png`, `dl_choice.json` | The 9 CNN runs and which one was chosen |
 | `training_curve.png` | Loss and dev macro-F1 per epoch for the chosen CNN |
 | `dl_predictions.csv`, `dl_full_test.json` | CNN predictions on the 200 eval clips; scores on all 1,983 test clips and timing |
-| `pretrained_*.csv/json`, `finetuned_*.csv/json` | The same for the two wav2vec2 models |
+| `pretrained_*.csv/json`, `finetuned_*.csv/json` | The same for the frozen and fine-tuned models (`_wavlm-large`, `_whisper-large-v3` in the name for the larger ones; `_attemptN` for attempts that were not kept) |
+| `ensemble_*.csv/json` | The combined WavLM + Whisper model |
+| `figures/` | Every figure (see `make_figures.py`) |
 
 ## Progress report outline
 

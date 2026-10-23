@@ -1,0 +1,32 @@
+{
+  "model": "openai/whisper-large-v3",
+  "n_clips": 1983,
+  "macro_f1": 0.5158,
+  "accuracy": 0.5749,
+  "per_class_f1": {
+    "anger": 0.5114,
+    "joy": 0.482,
+    "neutral": 0.6785,
+    "sadness": 0.3914
+  },
+  "dev": {
+    "best_epoch": 3,
+    "best_val_macro_f1": 0.5507,
+    "val_accuracy_at_best": 0.5844
+  },
+  "epochs_run": 6,
+  "train_seconds": 1105.1,
+  "learning_rates": {
+    "pretrained_layers": 1e-05,
+    "new_layers": 0.001
+  },
+  "frozen_epochs": 1,
+  "trained_encoder_layers": "top 8 of 32",
+  "spec_augment": null,
+  "seed": 213,
+  "batch": 16,
+  "timing_seconds_on_eval": {
+    "loading_and_model": 3.542,
+    "n_clips": 200
+  }
+}

@@ -79,7 +79,8 @@ def main():
                             ("Deep learning: Whisper-large-v3 frozen", "pretrained_whisper-large-v3_predictions.csv",
                              "pretrained_whisper-large-v3_pred"),
                             ("Deep learning: Whisper-large-v3 fine-tuned", "finetuned_whisper-large-v3_predictions.csv",
-                             "finetuned_whisper-large-v3_pred")]:
+                             "finetuned_whisper-large-v3_pred"),
+                            ("Deep learning: WavLM + Whisper combined", "ensemble_predictions.csv", "ensemble_pred")]:
         if (C.OUT_DIR / file).exists():
             df = df.merge(pd.read_csv(C.OUT_DIR / file)[["item", col]], on="item", how="left")
             approaches[name] = col

@@ -19,10 +19,12 @@ from download_data import FILES, RAW_DIR
 
 DATA_DIR = RAW_DIR.parent
 SPLITS = ["train", "dev", "test"]  # dev is the validation split
-# Label ids follow the order on the dataset card.
+# label ids follow the order on the dataset card
 EMOTIONS = ["neutral", "joy", "sadness", "anger", "fear", "disgust", "surprise"]
-MANIFEST_COLUMNS = ["split", "clip_id", "path", "emotion", "label", "sentiment",
-                    "speaker", "dialogue_id", "utterance_id", "duration_s", "text"]
+MANIFEST_COLUMNS = [
+    "split", "clip_id", "path", "emotion", "label", "sentiment", "speaker",
+    "dialogue_id", "utterance_id", "duration_s", "text"
+]
 
 
 def sha256(path):
@@ -41,9 +43,11 @@ def check_raw(raw_dir, files):
         if not path.exists():
             problems.append(f"missing: {path}")
         elif path.stat().st_size != size:
-            problems.append(f"wrong size: {path} is {path.stat().st_size:,} bytes, expected {size:,}")
+            problems.append(f"wrong size: {path} is {path.stat().st_size:,} bytes, "
+                            f"expected {size:,}")
     if problems:
-        sys.exit("Raw files are not ready:\n  " + "\n  ".join(problems) + "\nRun download_data.py.")
+        sys.exit("Raw files are not ready:\n  " + "\n  ".join(problems) +
+                 "\nRun download_data.py.")
 
 
 def extract(data_dir, split, files):
@@ -56,15 +60,17 @@ def extract(data_dir, split, files):
     print(f"{split}: checking archive ...", flush=True)
     expected = files[f"archive/{split}.tar.gz"][1]
     if expected and sha256(archive) != expected:
-        sys.exit(f"{archive} is corrupted (checksum mismatch). Delete it and run download_data.py.")
+        sys.exit(f"{archive} is corrupted (checksum mismatch). "
+                 "Delete it and run download_data.py.")
     print(f"{split}: extracting ...", flush=True)
     out_dir.mkdir(parents=True, exist_ok=True)
     with tarfile.open(archive) as tar:
         for member in tar:
             name = Path(member.name).name
-            if not member.isfile() or not name.endswith(".flac") or name.startswith("._"):
+            if (not member.isfile() or not name.endswith(".flac")
+                    or name.startswith("._")):
                 continue
-            # Written by basename, so nothing in the archive can land outside out_dir.
+            # written by basename so nothing in the archive can land outside out_dir
             with tar.extractfile(member) as src, open(out_dir / name, "wb") as dst:
                 shutil.copyfileobj(src, dst)
     done_marker.touch()
@@ -76,23 +82,22 @@ def flac_info(path):
         head = f.read(42)
     if len(head) < 42 or head[:4] != b"fLaC" or head[4] & 0x7F != 0:
         raise ValueError(f"not a FLAC file: {path}")
-    # Bytes 18-25: 20 bits sample rate, 3 bits channels-1, 5 bits depth-1, 36 bits sample count.
+    # bytes 18 to 25 pack the sample rate and channels and bit depth and sample count
     packed = int.from_bytes(head[18:26], "big")
     return packed >> 44, ((packed >> 41) & 0x7) + 1, packed & ((1 << 36) - 1)
 
 
 def fix_text(text):
-    # The CSVs are UTF-8 but carry cp1252 punctuation (curly quotes, dashes, ellipses)
-    # as raw C1 control characters; map those back to the characters they stand for.
+    # the CSVs carry cp1252 punctuation as raw C1 control characters so map them back
     fixed = "".join(
         c.encode("latin-1").decode("cp1252", "replace") if "\x80" <= c <= "\x9f" else c
-        for c in text
-    )
+        for c in text)
     return fixed.replace("\xa0", " ").strip()
 
 
 def index_split(data_dir, split):
-    """Match CSV rows to extracted audio. Returns (csv_rows, rows, no_audio, no_label, odd_format)."""
+    """Match CSV rows to extracted audio.
+    Returns (csv_rows, rows, no_audio, no_label, odd_format)."""
     audio_dir = data_dir / "audio" / split
     unclaimed = {p.stem for p in audio_dir.glob("*.flac")}
     csv_rows, rows, no_audio, odd_format = 0, [], [], []
@@ -105,7 +110,8 @@ def index_split(data_dir, split):
                 continue
             unclaimed.discard(clip_id)
             try:
-                sample_rate, channels, samples = flac_info(audio_dir / f"{clip_id}.flac")
+                sample_rate, channels, samples = flac_info(
+                    audio_dir / f"{clip_id}.flac")
             except ValueError:
                 odd_format.append(f"{clip_id} (unreadable)")
                 continue
@@ -139,24 +145,28 @@ def report(by_split):
     counts = {s: Counter(r["emotion"] for r in rows) for s, rows in by_split.items()}
     for emotion in EMOTIONS:
         cells = "".join(
-            f"{counts[s][emotion]:>8} {100 * counts[s][emotion] / max(len(by_split[s]), 1):5.1f}%"
-            for s in SPLITS
-        )
+            f"{counts[s][emotion]:>8} "
+            f"{100 * counts[s][emotion] / max(len(by_split[s]), 1):5.1f}%"
+            for s in SPLITS)
         print(f"{emotion:<10}{cells}")
     print(f"{'total':<10}" + "".join(f"{len(by_split[s]):>8}       " for s in SPLITS))
 
     print("\nClip length in seconds")
-    print(f"{'':<8}{'hours':>7}{'median':>8}{'p95':>7}{'max':>8}{'<0.5s':>7}{'>15s':>6}")
+    print(f"{'':<8}{'hours':>7}{'median':>8}{'p95':>7}"
+          f"{'max':>8}{'<0.5s':>7}{'>15s':>6}")
     for split in SPLITS:
         d = sorted(r["duration_s"] for r in by_split[split])
         if not d:
             continue
-        print(f"{split:<8}{sum(d) / 3600:>7.2f}{d[len(d) // 2]:>8.2f}{d[int(len(d) * 0.95)]:>7.2f}"
-              f"{d[-1]:>8.1f}{sum(x < 0.5 for x in d):>7}{sum(x > 15 for x in d):>6}")
+        print(f"{split:<8}{sum(d) / 3600:>7.2f}{d[len(d) // 2]:>8.2f}"
+              f"{d[int(len(d) * 0.95)]:>7.2f}{d[-1]:>8.1f}"
+              f"{sum(x < 0.5 for x in d):>7}{sum(x > 15 for x in d):>6}")
 
     everything = [r for rows in by_split.values() for r in rows]
     longest = sorted(everything, key=lambda r: -r["duration_s"])[:5]
-    print("\nLongest clips: " + ", ".join(f"{r['split']}/{r['clip_id']} {r['duration_s']:.1f}s" for r in longest))
+    print("\nLongest clips: " +
+          ", ".join(f"{r['split']}/{r['clip_id']} {r['duration_s']:.1f}s"
+                    for r in longest))
 
 
 def main(data_dir=DATA_DIR, files=FILES):

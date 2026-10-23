@@ -1,28 +1,30 @@
 {
   "model": "microsoft/wavlm-large",
   "n_clips": 1983,
-  "macro_f1": 0.5175,
-  "accuracy": 0.5734,
+  "macro_f1": 0.5123,
+  "accuracy": 0.591,
   "per_class_f1": {
-    "anger": 0.5351,
-    "joy": 0.4792,
-    "neutral": 0.6697,
-    "sadness": 0.386
+    "anger": 0.5342,
+    "joy": 0.4639,
+    "neutral": 0.6974,
+    "sadness": 0.3536
   },
   "dev": {
-    "best_epoch": 6,
-    "best_val_macro_f1": 0.544,
-    "val_accuracy_at_best": 0.573
+    "best_epoch": 7,
+    "best_val_macro_f1": 0.5616,
+    "val_accuracy_at_best": 0.6071
   },
-  "epochs_run": 6,
-  "train_seconds": 1559.4,
+  "epochs_run": 10,
+  "max_epochs": 15,
+  "patience": 3,
+  "train_seconds": 2448.5,
   "learning_rates": {
     "pretrained_layers": 1e-05,
     "new_layers": 0.001
   },
   "frozen_epochs": 1,
   "timing_seconds_on_eval": {
-    "loading_and_model": 2.542,
+    "loading_and_model": 2.302,
     "n_clips": 200
   }
 }
