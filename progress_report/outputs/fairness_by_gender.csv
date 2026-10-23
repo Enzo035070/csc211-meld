@@ -1,6 +1,6 @@
 Approach,Gender,N,Macro-F1
-Human annotator A,F,7,0.742
-Human annotator A,M,3,0.417
+Human annotator A,F,26,0.567
+Human annotator A,M,25,0.435
 Symbolic: acoustic rules,F,79,0.276
 Symbolic: acoustic rules,M,88,0.282
 Symbolic: lexicon rules,F,79,0.26
@@ -11,3 +11,7 @@ Deep learning: wav2vec2 frozen,F,79,0.38
 Deep learning: wav2vec2 frozen,M,88,0.313
 Deep learning: wav2vec2 fine-tuned,F,79,0.391
 Deep learning: wav2vec2 fine-tuned,M,88,0.441
+Deep learning: WavLM-large frozen,F,79,0.424
+Deep learning: WavLM-large frozen,M,88,0.521
+Deep learning: WavLM-large fine-tuned,F,79,0.488
+Deep learning: WavLM-large fine-tuned,M,88,0.57

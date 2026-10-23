@@ -1,8 +1,10 @@
 ,anger,joy,neutral,sadness
 Majority class (always 'neutral'),0.0,0.0,0.4,0.0
-Human annotator A,0.667,0.8,0.667,0.8
+Human annotator A,0.605,0.429,0.5,0.522
 Symbolic: acoustic rules,0.42,0.192,0.321,0.289
 Symbolic: lexicon rules,0.167,0.452,0.448,0.2
 Deep learning: audio CNN,0.274,0.209,0.417,0.219
 Deep learning: wav2vec2 frozen,0.422,0.242,0.339,0.273
 Deep learning: wav2vec2 fine-tuned,0.516,0.263,0.51,0.419
+Deep learning: WavLM-large frozen,0.549,0.404,0.504,0.4
+Deep learning: WavLM-large fine-tuned,0.571,0.525,0.53,0.551
