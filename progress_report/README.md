@@ -82,7 +82,7 @@ The CUDA 12.8 build is needed for the RTX 5070 Ti. TensorFlow is not used, becau
 | 6 | `python dl_train.py` | Memorisation check, then 9 CNN runs (3 widths × 3 seeds), picks the width on dev | ~17 min |
 | 7 | `python dl_predict.py` | The chosen CNN's single pass over test audio | ~1 min |
 | 8 | `python dl_pretrained.py` | wav2vec2-base used as-is + logistic regression, tuned on dev, then test once | ~3 min |
-| 9 | `python dl_finetune.py` | wav2vec2-base fine-tuned on train, early-stopped on dev, then test once | ~3 min per epoch |
+| 9 | `python dl_finetune.py` | wav2vec2-base fine-tuned on train, early-stopped on dev, then test once | ~8 min |
 | 4 | `python evaluate.py` | Re-run to add the deep learning rows to every output | seconds |
 
 ### `dl_features.py` (step 5)
@@ -120,10 +120,21 @@ The CUDA 12.8 build is needed for the RTX 5070 Ti. TensorFlow is not used, becau
 
 ### `dl_finetune.py` (step 9)
 
-- **`batches(waves, order, extractor)`**: groups of 8 clips, zero-padded to the longest clip in the group.
-- **`predict(model, waves, extractor)`**, **`scores(truth, pred)`**: probabilities, then macro-F1 and accuracy.
-- **`main()`**: wav2vec2-base with a new classification layer on top. Its first block (the part reading the raw waveform) stays frozen; everything above it is trained on train with class-weighted cross-entropy and no augmentation, for up to 6 epochs, stopping after 2 without dev improvement and keeping the best epoch. Then it reads test once: `finetuned_predictions.csv` and `finetuned_full_test.json`.
-- **Two learning rates (Adam):** 0.00003 for the pretrained wav2vec2 layers, which already hold useful weights and should only be nudged, and 0.001 for the two new layers on top, which start from random numbers. Attempt 1 used 0.00003 for everything and never learned: training loss stayed at 1.38 (the level of guessing evenly among four emotions) for 3 epochs, dev macro-F1 fell from 0.20 to 0.17, and it predicted almost everything as neutral. Its files are kept as `dl_runs/finetune_attempt1/` and `outputs/finetuned_attempt1_*`.
+- **`length_groups(waves, rng)`**: sorts clips by length and cuts them into groups of 8, so the clips in a group are about the same length and need almost no padding. During training the order of the groups is shuffled every epoch.
+- **`batches(waves, groups, extractor)`**: one group at a time, zero-padded to the longest clip in the group.
+- **`predict(model, waves, extractor)`**, **`scores(truth, pred)`**: probabilities in the original clip order, then macro-F1 and accuracy.
+- **`main()`**: wav2vec2-base with a new classification layer on top. Its first block (the part reading the raw waveform) stays frozen. Epoch 1 trains only the two new layers (learning rate 0.001, wav2vec2 frozen); from epoch 2 wav2vec2's layers are unfrozen at 0.00001. Class-weighted cross-entropy, no augmentation, up to 6 epochs, stopping after 2 without dev improvement and keeping the best epoch. Then it reads test once: `finetuned_predictions.csv` and `finetuned_full_test.json`.
+
+**Fine-tuning took four attempts.** Attempts 1 to 3 never learned: training loss stayed at about 1.38, the level of guessing evenly among four emotions, and the model predicted mostly neutral.
+
+| Attempt | Change | Best dev macro-F1 | Test macro-F1 (1,983 clips) |
+|---|---|---|---|
+| 1 | One learning rate (0.00003) for everything, random groups of 8 | 0.199 | 0.204 |
+| 2 | New layers at 0.001 | 0.235 | 0.237 |
+| 3 | New layers first (wav2vec2 frozen for epoch 1), then wav2vec2 at 0.00001 | 0.301 | 0.303 |
+| 4 | As attempt 3, but each group holds clips of similar length | **0.483** | **0.440** |
+
+The cause was padding. In a random group, a typical 2–3 s clip sat next to an 8 s clip and was padded to 64–80% silence; on training clips, that changed what wav2vec2 made of a clip (similarity to the same clip processed alone fell to 0.30–0.87). Attempts 1 and 2 only changed learning rates. Attempt 3's first epoch, with wav2vec2 frozen, still did worse than the frozen model of step 8, which processes one clip at a time and so never pads; that pointed to the padding. Each attempt was changed only on training and dev evidence, and the final model is the one with the best dev score. Earlier attempts are kept as `dl_runs/finetune_attempt{1,2,3}/` and `outputs/finetuned_attempt{1,2,3}_*`.
 
 ### New outputs
 

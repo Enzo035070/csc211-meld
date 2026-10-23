@@ -1,201 +1,201 @@
 item,label,Speaker,Utterance,human_A_pred,acoustic_pred,lexicon_pred,dl_pred,pretrained_pred,finetuned_pred,acoustic_why,lexicon_why,n_correct
-clip_014,anger,Ross,"Look, honey, I have tried to make nice, it doesnt work.",,sadness,joy,neutral,sadness,joy,arousal -0.71 < -0.5,compound +0.42 >= 0.3,0
+clip_014,anger,Ross,"Look, honey, I have tried to make nice, it doesnt work.",,sadness,joy,neutral,sadness,sadness,arousal -0.71 < -0.5,compound +0.42 >= 0.3,0
 clip_015,joy,Phoebe,"So um, so what's up, you came to see me yesterday.",,sadness,neutral,sadness,neutral,neutral,arousal -0.72 < -0.5,|compound| 0.00 < 0.3,0
-clip_010,sadness,Phoebe,"Leslie, now would be a",anger,neutral,neutral,anger,anger,joy,"arousal -0.03 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_012,joy,Joey,That's right baby.,,neutral,neutral,neutral,neutral,neutral,"arousal -0.12 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_016,joy,Chandler,"Y'know, I feel like I've lost her..  Ba-!",,neutral,neutral,neutral,neutral,neutral,"arousal -0.14 in [-0.5, 0.1]",|compound| 0.13 < 0.3,0
+clip_010,sadness,Phoebe,"Leslie, now would be a",anger,neutral,neutral,anger,anger,anger,"arousal -0.03 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_027,anger,Ross,No!,,neutral,neutral,neutral,neutral,sadness,"arousal -0.23 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_028,sadness,Rachel,"Oh come on, what am I gonna do, its been hours and it  won’t stop crying.",,neutral,anger,joy,joy,joy,"arousal -0.01 in [-0.5, 0.1]",compound -0.65 <= -0.3; anger cue,0
 clip_023,anger,Ross,Fine!,,joy,neutral,neutral,neutral,neutral,arousal +0.43 > 0.1; brightness z -0.79 < -0.25,|compound| 0.27 < 0.3,0
-clip_025,joy,Dana,Of course!,,neutral,neutral,neutral,sadness,neutral,"arousal -0.05 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
-clip_027,anger,Ross,No!,,neutral,neutral,neutral,neutral,joy,"arousal -0.23 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
-clip_028,sadness,Rachel,"Oh come on, what am I gonna do, its been hours and it  won’t stop crying.",,neutral,anger,joy,joy,anger,"arousal -0.01 in [-0.5, 0.1]",compound -0.65 <= -0.3; anger cue,0
-clip_062,sadness,Phoebe,"Well, alright, we already tried feeding her, changing her,  burping her, oh try this one!",,anger,joy,joy,anger,anger,arousal +0.24 > 0.1; brightness z +1.50 >= -0.25,compound +0.53 >= 0.3,0
-clip_049,joy,Monica,"Yknow Im just gonnaI, I am gonna make this up to you!",,neutral,neutral,neutral,neutral,anger,"arousal -0.30 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_025,joy,Dana,Of course!,,neutral,neutral,neutral,sadness,sadness,"arousal -0.05 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
 clip_051,anger,Chandler,"Just make contact, smile!",,neutral,joy,neutral,neutral,neutral,"arousal -0.31 in [-0.5, 0.1]",compound +0.42 >= 0.3,0
 clip_052,sadness,Rachel,I can't believe you would say that!,,anger,neutral,anger,anger,anger,arousal +0.20 > 0.1; brightness z +1.52 >= -0.25,|compound| 0.00 < 0.3,0
-clip_056,joy,Monica,Phoebe!,,neutral,neutral,neutral,anger,neutral,"arousal -0.40 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_057,joy,Monica,"Okay, I-I d'know, you-you just- you have a quality.",,sadness,neutral,neutral,sadness,neutral,arousal -0.63 < -0.5,|compound| 0.23 < 0.3,0
 clip_041,anger,Monica,Because your all gonna make up fake specials and make me cook them like you did the other night?,,neutral,neutral,neutral,neutral,neutral,"arousal -0.37 in [-0.5, 0.1]",|compound| 0.15 < 0.3,0
-clip_042,joy,Phoebe,Uh-huh! Why do you think it takes me so long to answer the door?,,anger,neutral,anger,anger,anger,arousal +0.21 > 0.1; brightness z +1.42 >= -0.25,|compound| 0.00 < 0.3,0
+clip_042,joy,Phoebe,Uh-huh! Why do you think it takes me so long to answer the door?,,anger,neutral,anger,anger,neutral,arousal +0.21 > 0.1; brightness z +1.42 >= -0.25,|compound| 0.00 < 0.3,0
+clip_047,joy,Joey,Much!,,neutral,neutral,neutral,neutral,neutral,"arousal -0.23 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
 clip_037,sadness,Mrs. Bing,Really stupid.,,neutral,anger,neutral,joy,joy,"arousal -0.49 in [-0.5, 0.1]",compound -0.57 <= -0.3; anger cue,0
-clip_038,anger,Joey,"Oh, you said it Mike.  Aw! There's got to be a better way!",,sadness,joy,sadness,joy,neutral,arousal -0.95 < -0.5,compound +0.54 >= 0.3,0
-clip_059,sadness,Janice,"On no! No! Its not good-bye, Im not leaving until you get on that plane.",,anger,neutral,neutral,anger,joy,arousal +0.54 > 0.1; brightness z +0.77 >= -0.25,|compound| 0.00 < 0.3,0
-clip_061,sadness,Ross,"Uhh, yes I did but there isn't. Okay, here we go.",,joy,neutral,neutral,neutral,joy,arousal +0.26 > 0.1; brightness z -1.19 < -0.25,|compound| 0.04 < 0.3,0
-clip_123,sadness,Chandler,"Oh yeah! Yeah! Dont worry about me, Ill be fine!",,anger,joy,neutral,joy,neutral,arousal +0.50 > 0.1; brightness z -0.17 >= -0.25,compound +0.82 >= 0.3,0
-clip_114,sadness,Rachel,"Well, honey that was pretty obvious.",,anger,joy,neutral,joy,joy,arousal +0.40 > 0.1; brightness z +1.08 >= -0.25,compound +0.65 >= 0.3,0
-clip_126,anger,Monica,"Oh my god, I am losing my mind.",,neutral,neutral,neutral,joy,neutral,"arousal +0.08 in [-0.5, 0.1]",|compound| 0.13 < 0.3,0
-clip_096,sadness,Joey,"It's ah, step-ity, step and jazz hands.",,neutral,neutral,neutral,neutral,neutral,"arousal -0.38 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
-clip_091,anger,Chandler,Hang on buddy!,,neutral,neutral,neutral,joy,joy,"arousal -0.24 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
-clip_090,sadness,Phoebe,"Oh, how did it go?",,anger,neutral,neutral,neutral,joy,arousal +0.17 > 0.1; brightness z +0.44 >= -0.25,|compound| 0.00 < 0.3,0
-clip_084,sadness,Phoebe,"Okay, Im sorry.",,neutral,neutral,joy,neutral,neutral,"arousal -0.24 in [-0.5, 0.1]",|compound| 0.15 < 0.3,0
-clip_088,anger,Monica,This woman's living my life.,,sadness,neutral,neutral,sadness,neutral,arousal -0.96 < -0.5,|compound| 0.00 < 0.3,0
+clip_049,joy,Monica,"Yknow Im just gonnaI, I am gonna make this up to you!",,neutral,neutral,neutral,neutral,sadness,"arousal -0.30 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_062,sadness,Phoebe,"Well, alright, we already tried feeding her, changing her,  burping her, oh try this one!",,anger,joy,joy,anger,joy,arousal +0.24 > 0.1; brightness z +1.50 >= -0.25,compound +0.53 >= 0.3,0
+clip_061,sadness,Ross,"Uhh, yes I did but there isn't. Okay, here we go.",,joy,neutral,neutral,neutral,neutral,arousal +0.26 > 0.1; brightness z -1.19 < -0.25,|compound| 0.04 < 0.3,0
+clip_114,sadness,Rachel,"Well, honey that was pretty obvious.",,anger,joy,neutral,joy,neutral,arousal +0.40 > 0.1; brightness z +1.08 >= -0.25,compound +0.65 >= 0.3,0
+clip_098,joy,Phoebe Sr,"Take it easy--if you want, theres cookies on the counter, or, or--sangria!  I can make sangria!",,neutral,neutral,anger,anger,anger,"arousal -0.20 in [-0.5, 0.1]",|compound| 0.22 < 0.3,0
+clip_095,joy,Ross,Hi!,,sadness,neutral,neutral,neutral,neutral,arousal -1.40 < -0.5,|compound| 0.00 < 0.3,0
+clip_091,anger,Chandler,Hang on buddy!,,neutral,neutral,neutral,joy,sadness,"arousal -0.24 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_090,sadness,Phoebe,"Oh, how did it go?",,anger,neutral,neutral,neutral,neutral,arousal +0.17 > 0.1; brightness z +0.44 >= -0.25,|compound| 0.00 < 0.3,0
 clip_087,joy,The Casting Director,"Joey, this is the awkward part.",,neutral,neutral,neutral,sadness,neutral,"arousal -0.37 in [-0.5, 0.1]",|compound| 0.15 < 0.3,0
+clip_088,anger,Monica,This woman's living my life.,,sadness,neutral,neutral,sadness,sadness,arousal -0.96 < -0.5,|compound| 0.00 < 0.3,0
 clip_085,sadness,Rachel,"Ross, please, I found the magazines!",,neutral,joy,anger,anger,joy,"arousal -0.47 in [-0.5, 0.1]",compound +0.38 >= 0.3,0
+clip_096,sadness,Joey,"It's ah, step-ity, step and jazz hands.",,neutral,neutral,neutral,neutral,neutral,"arousal -0.38 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
 clip_094,anger,Tag,So when do you imagine you gave them to me? In the morning or in the afternoon?,,sadness,neutral,neutral,neutral,neutral,arousal -0.57 < -0.5,|compound| 0.00 < 0.3,0
 clip_074,sadness,Ross,"I mean, no, youre right.",,neutral,neutral,neutral,neutral,neutral,"arousal -0.48 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
 clip_073,sadness,Ross,"Oh, come on!",,anger,neutral,anger,anger,anger,arousal +0.20 > 0.1; brightness z +0.38 >= -0.25,|compound| 0.00 < 0.3,0
 clip_066,sadness,Chandler,I can't remember the last time I got a girl to take care of my monkey.,,joy,joy,neutral,joy,neutral,arousal +0.79 > 0.1; brightness z -0.72 < -0.25,compound +0.49 >= 0.3,0
-clip_098,joy,Phoebe Sr,"Take it easy--if you want, theres cookies on the counter, or, or--sangria!  I can make sangria!",,neutral,neutral,anger,anger,anger,"arousal -0.20 in [-0.5, 0.1]",|compound| 0.22 < 0.3,0
-clip_101,anger,Ross,"Okay, good bye!",,neutral,joy,neutral,joy,joy,"arousal +0.08 in [-0.5, 0.1]",compound +0.62 >= 0.3,0
-clip_154,sadness,Phoebe,I didnt mean to scare you.,,neutral,joy,joy,neutral,neutral,"arousal -0.24 in [-0.5, 0.1]",compound +0.39 >= 0.3,0
-clip_183,sadness,Chandler,No. No! No! No!,,neutral,neutral,neutral,neutral,joy,"arousal +0.01 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
-clip_186,anger,Monica,"Come on, I'll only use my left hand, huh?",,neutral,joy,neutral,neutral,joy,"arousal -0.48 in [-0.5, 0.1]",compound +0.49 >= 0.3,0
-clip_180,sadness,Chandler,Because uhwe-wewe split up. Monica and I split up. Hold me.,,neutral,neutral,joy,neutral,neutral,"arousal +0.06 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_123,sadness,Chandler,"Oh yeah! Yeah! Dont worry about me, Ill be fine!",,anger,joy,neutral,joy,neutral,arousal +0.50 > 0.1; brightness z -0.17 >= -0.25,compound +0.82 >= 0.3,0
+clip_126,anger,Monica,"Oh my god, I am losing my mind.",,neutral,neutral,neutral,joy,neutral,"arousal +0.08 in [-0.5, 0.1]",|compound| 0.13 < 0.3,0
 clip_182,sadness,Joey,"And to go from that to this, I just Plus, Id have to wait on all my friends.",,anger,joy,joy,neutral,neutral,arousal +0.32 > 0.1; brightness z -0.09 >= -0.25,compound +0.48 >= 0.3,0
-clip_187,sadness,Phoebe,"Okay, umm, it's this tragic love story between Cathy and Heathcliff and umm, it takes place on like these really creepy mores in England.",,neutral,joy,joy,joy,neutral,"arousal -0.35 in [-0.5, 0.1]",compound +0.62 >= 0.3,0
-clip_166,sadness,Ross,Hi!,,neutral,neutral,neutral,joy,joy,"arousal -0.42 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_149,neutral,Chandler,"Nice to meet you, Chandler Bing",,sadness,joy,anger,anger,anger,arousal -0.61 < -0.5,compound +0.42 >= 0.3,0
 clip_146,sadness,Chandler,"Because youre still seeing him and uh, hes a good guy.",,neutral,joy,neutral,neutral,neutral,"arousal -0.15 in [-0.5, 0.1]",compound +0.44 >= 0.3,0
-clip_131,sadness,Joey,I cant believe Im going to lose this job!,,joy,anger,neutral,anger,joy,arousal +0.18 > 0.1; brightness z -0.92 < -0.25,compound -0.46 <= -0.3; anger cue,0
-clip_149,neutral,Chandler,"Nice to meet you, Chandler Bing",,sadness,joy,anger,anger,joy,arousal -0.61 < -0.5,compound +0.42 >= 0.3,0
+clip_144,joy,Chandler,"You pick up the pieces, and then you usher in the age of Ross!",,neutral,neutral,sadness,anger,anger,"arousal -0.26 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_186,anger,Monica,"Come on, I'll only use my left hand, huh?",,neutral,joy,neutral,neutral,neutral,"arousal -0.48 in [-0.5, 0.1]",compound +0.49 >= 0.3,0
+clip_180,sadness,Chandler,Because uhwe-wewe split up. Monica and I split up. Hold me.,,neutral,neutral,joy,neutral,neutral,"arousal +0.06 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_166,sadness,Ross,Hi!,,neutral,neutral,neutral,joy,neutral,"arousal -0.42 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
+clip_187,sadness,Phoebe,"Okay, umm, it's this tragic love story between Cathy and Heathcliff and umm, it takes place on like these really creepy mores in England.",,neutral,joy,joy,joy,neutral,"arousal -0.35 in [-0.5, 0.1]",compound +0.62 >= 0.3,0
 clip_137,joy,Leslie,"Down at the heel, holes in the toes.",,anger,neutral,neutral,anger,anger,arousal +0.42 > 0.1; brightness z -0.03 >= -0.25,|compound| 0.00 < 0.3,0
-clip_144,joy,Chandler,"You pick up the pieces, and then you usher in the age of Ross!",,neutral,neutral,sadness,anger,sadness,"arousal -0.26 in [-0.5, 0.1]",|compound| 0.00 < 0.3,0
-clip_129,sadness,Rachel,Oh  oh no just stopped to throw up a little bit.,,neutral,neutral,anger,joy,joy,"arousal -0.47 in [-0.5, 0.1]",|compound| 0.14 < 0.3,0
-clip_033,anger,Joey,What makes you think that I'm just gonna sleep with her and then blow her off?,,neutral,neutral,neutral,anger,joy,"arousal -0.11 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_058,anger,Phoebe,"Yeah, but they didn't ask me!",,anger,neutral,joy,joy,joy,arousal +0.87 > 0.1; brightness z +0.03 >= -0.25,|compound| 0.22 < 0.3,1
-clip_036,sadness,Phoebe,"Well Im sorry, I thought you said it was okay.",,neutral,joy,neutral,sadness,joy,"arousal +0.06 in [-0.5, 0.1]",compound +0.40 >= 0.3,1
-clip_031,anger,Janice,"What, you can do it in the parking lot of a Taco Bell, but you    can't do it at a doctor's office?",,anger,neutral,joy,sadness,neutral,arousal +0.55 > 0.1; brightness z -0.12 >= -0.25,|compound| 0.00 < 0.3,1
-clip_078,sadness,Mrs. Bing,And I don't even know how it happened.,,sadness,neutral,neutral,neutral,neutral,arousal -1.53 < -0.5,|compound| 0.00 < 0.3,1
-clip_065,anger,Lydia,"Hey, Knick fan, am I interested in your views on fatherhood? Uh, no.",,neutral,joy,neutral,anger,sadness,"arousal +0.07 in [-0.5, 0.1]",compound +0.61 >= 0.3,1
-clip_070,anger,Monica,Stuart!,,anger,neutral,neutral,sadness,joy,arousal +0.92 > 0.1; brightness z +0.77 >= -0.25,|compound| 0.00 < 0.3,1
-clip_102,anger,Chandler,I'm not a dropper!,,neutral,neutral,neutral,anger,joy,"arousal +0.05 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_100,joy,Ross,"Ohh, it was the best!",,neutral,joy,neutral,anger,neutral,"arousal -0.01 in [-0.5, 0.1]",compound +0.67 >= 0.3,1
-clip_120,sadness,Rachel,"Yknow, I wish I could get him to open up a little bit, share some feelings.",,neutral,joy,neutral,sadness,joy,"arousal -0.26 in [-0.5, 0.1]",compound +0.56 >= 0.3,1
-clip_111,joy,Joey,One hundred percent natural!,,neutral,joy,neutral,neutral,neutral,"arousal -0.45 in [-0.5, 0.1]",compound +0.42 >= 0.3,1
-clip_107,sadness,Ross,She says Marcel's humping thing's not a phase. Apparently he's reached sexual maturity.,,neutral,neutral,neutral,sadness,neutral,"arousal -0.14 in [-0.5, 0.1]",|compound| 0.10 < 0.3,1
-clip_127,neutral,Monica,I totally forgot about tonight and the fact that were supposed to,,anger,neutral,anger,anger,anger,arousal +0.11 > 0.1; brightness z +0.63 >= -0.25,|compound| 0.00 < 0.3,1
-clip_105,anger,Monica,"Why, mom?",,neutral,neutral,neutral,anger,joy,"arousal -0.27 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_109,joy,Rachel,Okay please tell me that this is just one of your jokes that you do that I dont get.,,sadness,joy,neutral,sadness,sadness,arousal -0.59 < -0.5,compound +0.64 >= 0.3,1
-clip_095,joy,Ross,Hi!,,sadness,neutral,neutral,neutral,joy,arousal -1.40 < -0.5,|compound| 0.00 < 0.3,1
+clip_129,sadness,Rachel,Oh  oh no just stopped to throw up a little bit.,,neutral,neutral,anger,joy,neutral,"arousal -0.47 in [-0.5, 0.1]",|compound| 0.14 < 0.3,0
 clip_082,neutral,The Stripper,Did anybody call for security?,,sadness,joy,sadness,joy,neutral,arousal -0.72 < -0.5,compound +0.34 >= 0.3,1
-clip_093,joy,The Fan,"Can-can I get your autograph, Im your biggest fan.",,neutral,joy,neutral,anger,neutral,"arousal -0.22 in [-0.5, 0.1]",compound +0.32 >= 0.3,1
 clip_079,sadness,Phoebe,I broke it.,,neutral,sadness,neutral,joy,neutral,"arousal -0.10 in [-0.5, 0.1]",compound -0.42 <= -0.3; no anger cue,1
-clip_195,anger,Joey,"Well, I'm totally over it Chandler. Friends forever! Don't come out here!",,anger,joy,joy,joy,neutral,arousal +0.18 > 0.1; brightness z -0.06 >= -0.25,compound +0.70 >= 0.3,1
-clip_196,anger,Rachel,"No, I dont see it!",,anger,neutral,joy,joy,joy,arousal +0.37 > 0.1; brightness z -0.00 >= -0.25,|compound| 0.00 < 0.3,1
-clip_200,anger,Joey,Why should I help you?!,,joy,joy,neutral,anger,joy,arousal +0.45 > 0.1; brightness z -0.45 < -0.25,compound +0.46 >= 0.3,1
-clip_155,joy,Ross and Chandler,Come on! Joe!,,sadness,neutral,neutral,anger,joy,arousal -0.82 < -0.5,|compound| 0.00 < 0.3,1
-clip_132,neutral,Paul,Whats the matter honey? Did you see a little mouse?,,anger,neutral,joy,anger,anger,arousal +0.54 > 0.1; brightness z -0.21 >= -0.25,|compound| 0.12 < 0.3,1
-clip_145,sadness,Chandler,"So, I guess this is over.",,sadness,neutral,neutral,neutral,joy,arousal -0.75 < -0.5,|compound| 0.00 < 0.3,1
-clip_179,anger,Phoebe,The universe said I was going to meet a nice guy and thats what they gave me?,,anger,joy,joy,neutral,joy,arousal +0.53 > 0.1; brightness z +0.06 >= -0.25,compound +0.42 >= 0.3,1
-clip_184,sadness,Phoebe Sr,"Oh, poor Lily.",,neutral,sadness,neutral,neutral,joy,"arousal -0.15 in [-0.5, 0.1]",compound -0.48 <= -0.3; no anger cue,1
-clip_191,neutral,Phoebe,You guys feel safe.,,anger,joy,neutral,joy,joy,arousal +0.20 > 0.1; brightness z +2.21 >= -0.25,compound +0.44 >= 0.3,1
-clip_192,anger,Ross,Monkey into man?,,neutral,neutral,neutral,anger,joy,"arousal -0.39 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_189,anger,Phoebe,You completely stole my answer!,,neutral,neutral,joy,anger,joy,"arousal +0.06 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_130,anger,Joey,No way!,,neutral,anger,neutral,joy,joy,"arousal -0.32 in [-0.5, 0.1]",compound -0.36 <= -0.3; anger cue,1
-clip_171,joy,Chandler,"We were playing Gin? Y'know if we were a couple, we could play this game naked.",,neutral,joy,sadness,sadness,neutral,"arousal -0.44 in [-0.5, 0.1]",compound +0.49 >= 0.3,1
-clip_169,sadness,Rachel,Im gonna give you my weeks notice.,,neutral,neutral,neutral,sadness,joy,"arousal -0.49 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_138,sadness,Phoebe,"No, you cant let this stop you from getting massages!",,anger,anger,anger,sadness,anger,arousal +0.33 > 0.1; brightness z +0.58 >= -0.25,compound -0.42 <= -0.3; anger cue,1
-clip_142,joy,Ross,Sweetie thats it.,,anger,joy,neutral,neutral,neutral,arousal +0.22 > 0.1; brightness z +0.28 >= -0.25,compound +0.49 >= 0.3,1
-clip_139,anger,Phoebe,Hey!,,anger,neutral,joy,joy,joy,arousal +0.51 > 0.1; brightness z +1.72 >= -0.25,|compound| 0.00 < 0.3,1
-clip_045,sadness,Janice,"Yeah, um, Im, Im leaving now.",,sadness,neutral,neutral,neutral,neutral,arousal -0.50 < -0.5,|compound| 0.30 < 0.3,1
-clip_057,joy,Monica,"Okay, I-I d'know, you-you just- you have a quality.",,sadness,neutral,neutral,sadness,joy,arousal -0.63 < -0.5,|compound| 0.23 < 0.3,1
-clip_029,joy,Joey,Yeah! Okay!  Hey! Hi!,,sadness,joy,sadness,sadness,neutral,arousal -0.60 < -0.5,compound +0.64 >= 0.3,1
-clip_047,joy,Joey,Much!,,neutral,neutral,neutral,neutral,joy,"arousal -0.23 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_002,anger,Tag,"No, I would see you looking embarrassed because they are",anger,neutral,sadness,sadness,neutral,neutral,"arousal -0.22 in [-0.5, 0.1]",compound -0.36 <= -0.3; no anger cue,1
-clip_012,joy,Joey,That's right baby.,,neutral,neutral,neutral,neutral,joy,"arousal -0.12 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_030,sadness,Janice,"Honey, honey, people are looking.",,sadness,neutral,neutral,neutral,joy,arousal -0.75 < -0.5,|compound| 0.00 < 0.3,1
+clip_059,sadness,Janice,"On no! No! Its not good-bye, Im not leaving until you get on that plane.",,anger,neutral,neutral,anger,sadness,arousal +0.54 > 0.1; brightness z +0.77 >= -0.25,|compound| 0.00 < 0.3,1
+clip_038,anger,Joey,"Oh, you said it Mike.  Aw! There's got to be a better way!",,sadness,joy,sadness,joy,anger,arousal -0.95 < -0.5,compound +0.54 >= 0.3,1
+clip_070,anger,Monica,Stuart!,,anger,neutral,neutral,sadness,neutral,arousal +0.92 > 0.1; brightness z +0.77 >= -0.25,|compound| 0.00 < 0.3,1
+clip_030,sadness,Janice,"Honey, honey, people are looking.",,sadness,neutral,neutral,neutral,neutral,arousal -0.75 < -0.5,|compound| 0.00 < 0.3,1
 clip_017,joy,Ross,Good! A verbal contract is binding in the state of New York!,,anger,joy,anger,anger,anger,arousal +0.29 > 0.1; brightness z +0.56 >= -0.25,compound +0.54 >= 0.3,1
-clip_026,neutral,Phoebe,Thats easy! You just have to think of him as a-as a jar of pickles that wont open.,,neutral,joy,sadness,anger,sadness,"arousal -0.02 in [-0.5, 0.1]",compound +0.49 >= 0.3,1
-clip_011,joy,Rachel,"Oh-oh-oh, symbolism! And uh, the-the uh, wildness of the mores, which",joy,neutral,neutral,sadness,anger,anger,"arousal -0.11 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
-clip_003,anger,Chandler,"I dont have anything against the beautiful guest room, especially since everybody we know lives about 30 seconds away!",neutral,anger,joy,joy,neutral,neutral,arousal +0.17 > 0.1; brightness z +0.02 >= -0.25,compound +0.64 >= 0.3,1
-clip_004,sadness,Joey,"Come on Ross be realistic, y'know? If I did write something, what are the chances I could get those guys to star in it?",sadness,neutral,neutral,joy,anger,neutral,"arousal +0.07 in [-0.5, 0.1]",|compound| 0.29 < 0.3,1
-clip_199,joy,Ross,Awww.,,sadness,neutral,neutral,joy,neutral,arousal -0.63 < -0.5,|compound| 0.00 < 0.3,1
-clip_193,sadness,Ross,Im sorry your husband cheated on you.,,neutral,sadness,neutral,neutral,joy,"arousal -0.01 in [-0.5, 0.1]",compound -0.56 <= -0.3; no anger cue,1
+clip_029,joy,Joey,Yeah! Okay!  Hey! Hi!,,sadness,joy,sadness,sadness,neutral,arousal -0.60 < -0.5,compound +0.64 >= 0.3,1
+clip_058,anger,Phoebe,"Yeah, but they didn't ask me!",,anger,neutral,joy,joy,joy,arousal +0.87 > 0.1; brightness z +0.03 >= -0.25,|compound| 0.22 < 0.3,1
+clip_056,joy,Monica,Phoebe!,,neutral,neutral,neutral,anger,joy,"arousal -0.40 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
+clip_103,joy,Rachel,"Oh, that sounds great.",,sadness,joy,neutral,sadness,neutral,arousal -0.56 < -0.5,compound +0.62 >= 0.3,1
+clip_101,anger,Ross,"Okay, good bye!",,neutral,joy,neutral,joy,anger,"arousal +0.08 in [-0.5, 0.1]",compound +0.62 >= 0.3,1
+clip_127,neutral,Monica,I totally forgot about tonight and the fact that were supposed to,,anger,neutral,anger,anger,anger,arousal +0.11 > 0.1; brightness z +0.63 >= -0.25,|compound| 0.00 < 0.3,1
+clip_111,joy,Joey,One hundred percent natural!,,neutral,joy,neutral,neutral,neutral,"arousal -0.45 in [-0.5, 0.1]",compound +0.42 >= 0.3,1
+clip_076,joy,Rachel,You're so pretty.,,anger,joy,neutral,sadness,neutral,arousal +0.69 > 0.1; brightness z +0.10 >= -0.25,compound +0.54 >= 0.3,1
+clip_078,sadness,Mrs. Bing,And I don't even know how it happened.,,sadness,neutral,neutral,neutral,neutral,arousal -1.53 < -0.5,|compound| 0.00 < 0.3,1
+clip_109,joy,Rachel,Okay please tell me that this is just one of your jokes that you do that I dont get.,,sadness,joy,neutral,sadness,neutral,arousal -0.59 < -0.5,compound +0.64 >= 0.3,1
+clip_100,joy,Ross,"Ohh, it was the best!",,neutral,joy,neutral,anger,sadness,"arousal -0.01 in [-0.5, 0.1]",compound +0.67 >= 0.3,1
+clip_093,joy,The Fan,"Can-can I get your autograph, Im your biggest fan.",,neutral,joy,neutral,anger,neutral,"arousal -0.22 in [-0.5, 0.1]",compound +0.32 >= 0.3,1
+clip_084,sadness,Phoebe,"Okay, Im sorry.",,neutral,neutral,joy,neutral,sadness,"arousal -0.24 in [-0.5, 0.1]",|compound| 0.15 < 0.3,1
 clip_194,anger,Ross,"Yeah, but you're making me look bad!",,neutral,anger,joy,joy,joy,"arousal +0.06 in [-0.5, 0.1]",compound -0.66 <= -0.3; anger cue,1
-clip_016,joy,Chandler,"Y'know, I feel like I've lost her..  Ba-!",,neutral,neutral,neutral,neutral,joy,"arousal -0.14 in [-0.5, 0.1]",|compound| 0.13 < 0.3,1
-clip_118,neutral,Joey,I was just looking over next weeks script.,,sadness,neutral,neutral,sadness,joy,arousal -0.65 < -0.5,|compound| 0.00 < 0.3,2
-clip_081,neutral,Phoebe,Alright. I looked all over the building and I couldn't find the kitty anywhere.,,anger,neutral,neutral,sadness,anger,arousal +0.41 > 0.1; brightness z +0.11 >= -0.25,|compound| 0.25 < 0.3,2
-clip_076,joy,Rachel,You're so pretty.,,anger,joy,neutral,sadness,joy,arousal +0.69 > 0.1; brightness z +0.10 >= -0.25,compound +0.54 >= 0.3,2
-clip_069,neutral,Rachel,Its got all of these layers.,,neutral,neutral,anger,anger,joy,"arousal -0.47 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
-clip_068,anger,Rachel,Come on Joey!!!,,neutral,neutral,anger,anger,joy,"arousal +0.05 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
-clip_080,anger,Janice,A little birdie told me something about you wanting to rip your arm off and throw it at me.,,sadness,neutral,joy,anger,anger,arousal -0.69 < -0.5,|compound| 0.00 < 0.3,2
-clip_103,joy,Rachel,"Oh, that sounds great.",,sadness,joy,neutral,sadness,joy,arousal -0.56 < -0.5,compound +0.62 >= 0.3,2
+clip_196,anger,Rachel,"No, I dont see it!",,anger,neutral,joy,joy,joy,arousal +0.37 > 0.1; brightness z -0.00 >= -0.25,|compound| 0.00 < 0.3,1
+clip_199,joy,Ross,Awww.,,sadness,neutral,neutral,joy,sadness,arousal -0.63 < -0.5,|compound| 0.00 < 0.3,1
+clip_197,joy,Joey,Hey!,,joy,neutral,neutral,neutral,neutral,arousal +0.70 > 0.1; brightness z -0.50 < -0.25,|compound| 0.00 < 0.3,1
+clip_200,anger,Joey,Why should I help you?!,,joy,joy,neutral,anger,neutral,arousal +0.45 > 0.1; brightness z -0.45 < -0.25,compound +0.46 >= 0.3,1
+clip_132,neutral,Paul,Whats the matter honey? Did you see a little mouse?,,anger,neutral,joy,anger,joy,arousal +0.54 > 0.1; brightness z -0.21 >= -0.25,|compound| 0.12 < 0.3,1
+clip_154,sadness,Phoebe,I didnt mean to scare you.,,neutral,joy,joy,neutral,sadness,"arousal -0.24 in [-0.5, 0.1]",compound +0.39 >= 0.3,1
+clip_153,joy,Joey,Oh yeah!,,neutral,joy,neutral,sadness,neutral,"arousal +0.08 in [-0.5, 0.1]",compound +0.36 >= 0.3,1
+clip_177,joy,Joey,Thank you!,,neutral,joy,neutral,neutral,neutral,"arousal -0.01 in [-0.5, 0.1]",compound +0.42 >= 0.3,1
+clip_179,anger,Phoebe,The universe said I was going to meet a nice guy and thats what they gave me?,,anger,joy,joy,neutral,neutral,arousal +0.53 > 0.1; brightness z +0.06 >= -0.25,compound +0.42 >= 0.3,1
+clip_191,neutral,Phoebe,You guys feel safe.,,anger,joy,neutral,joy,joy,arousal +0.20 > 0.1; brightness z +2.21 >= -0.25,compound +0.44 >= 0.3,1
+clip_183,sadness,Chandler,No. No! No! No!,,neutral,neutral,neutral,neutral,sadness,"arousal +0.01 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
+clip_155,joy,Ross and Chandler,Come on! Joe!,,sadness,neutral,neutral,anger,joy,arousal -0.82 < -0.5,|compound| 0.00 < 0.3,1
+clip_171,joy,Chandler,"We were playing Gin? Y'know if we were a couple, we could play this game naked.",,neutral,joy,sadness,sadness,neutral,"arousal -0.44 in [-0.5, 0.1]",compound +0.49 >= 0.3,1
+clip_170,joy,Duncan,I love you Phoebe.,,sadness,joy,neutral,neutral,neutral,arousal -0.87 < -0.5,compound +0.64 >= 0.3,1
+clip_169,sadness,Rachel,Im gonna give you my weeks notice.,,neutral,neutral,neutral,sadness,neutral,"arousal -0.49 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
+clip_130,anger,Joey,No way!,,neutral,anger,neutral,joy,joy,"arousal -0.32 in [-0.5, 0.1]",compound -0.36 <= -0.3; anger cue,1
+clip_136,joy,Chandler,There you go!,,joy,neutral,neutral,neutral,neutral,arousal +0.17 > 0.1; brightness z -1.22 < -0.25,|compound| 0.00 < 0.3,1
+clip_139,anger,Phoebe,Hey!,,anger,neutral,joy,joy,joy,arousal +0.51 > 0.1; brightness z +1.72 >= -0.25,|compound| 0.00 < 0.3,1
+clip_142,joy,Ross,Sweetie thats it.,,anger,joy,neutral,neutral,neutral,arousal +0.22 > 0.1; brightness z +0.28 >= -0.25,compound +0.49 >= 0.3,1
+clip_138,sadness,Phoebe,"No, you cant let this stop you from getting massages!",,anger,anger,anger,sadness,anger,arousal +0.33 > 0.1; brightness z +0.58 >= -0.25,compound -0.42 <= -0.3; anger cue,1
+clip_131,sadness,Joey,I cant believe Im going to lose this job!,,joy,anger,neutral,anger,sadness,arousal +0.18 > 0.1; brightness z -0.92 < -0.25,compound -0.46 <= -0.3; anger cue,1
+clip_034,joy,Chandler,Because I'm very happy for him!  And,,neutral,joy,neutral,anger,anger,"arousal -0.46 in [-0.5, 0.1]",compound +0.65 >= 0.3,1
+clip_045,sadness,Janice,"Yeah, um, Im, Im leaving now.",,sadness,neutral,neutral,neutral,neutral,arousal -0.50 < -0.5,|compound| 0.30 < 0.3,1
+clip_046,joy,Rachel,"Hi! Oh, Im so glad you called.",,sadness,joy,neutral,sadness,sadness,arousal -1.17 < -0.5,compound +0.63 >= 0.3,1
+clip_002,anger,Tag,"No, I would see you looking embarrassed because they are",anger,neutral,sadness,sadness,neutral,sadness,"arousal -0.22 in [-0.5, 0.1]",compound -0.36 <= -0.3; no anger cue,1
+clip_004,sadness,Joey,"Come on Ross be realistic, y'know? If I did write something, what are the chances I could get those guys to star in it?",sadness,neutral,neutral,joy,anger,anger,"arousal +0.07 in [-0.5, 0.1]",|compound| 0.29 < 0.3,1
+clip_003,anger,Chandler,"I dont have anything against the beautiful guest room, especially since everybody we know lives about 30 seconds away!",neutral,anger,joy,joy,neutral,neutral,arousal +0.17 > 0.1; brightness z +0.02 >= -0.25,compound +0.64 >= 0.3,1
+clip_011,joy,Rachel,"Oh-oh-oh, symbolism! And uh, the-the uh, wildness of the mores, which",joy,neutral,neutral,sadness,anger,anger,"arousal -0.11 in [-0.5, 0.1]",|compound| 0.00 < 0.3,1
+clip_181,neutral,Ross,So its really a question of,,joy,neutral,joy,sadness,neutral,arousal +0.48 > 0.1; brightness z -0.35 < -0.25,|compound| 0.00 < 0.3,2
+clip_184,sadness,Phoebe Sr,"Oh, poor Lily.",,neutral,sadness,neutral,neutral,sadness,"arousal -0.15 in [-0.5, 0.1]",compound -0.48 <= -0.3; no anger cue,2
+clip_189,anger,Phoebe,You completely stole my answer!,,neutral,neutral,joy,anger,anger,"arousal +0.06 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
 clip_117,anger,Janice,"Because you know, you could make little puppets out of them, and you could use them in your theater of cruelty.",,neutral,sadness,sadness,anger,anger,"arousal +0.06 in [-0.5, 0.1]",compound -0.60 <= -0.3; no anger cue,2
-clip_039,anger,Monica,What do you have against the beautiful guest room?,,anger,joy,anger,sadness,joy,arousal +0.41 > 0.1; brightness z +0.08 >= -0.25,compound +0.60 >= 0.3,2
-clip_046,joy,Rachel,"Hi! Oh, Im so glad you called.",,sadness,joy,neutral,sadness,joy,arousal -1.17 < -0.5,compound +0.63 >= 0.3,2
+clip_080,anger,Janice,A little birdie told me something about you wanting to rip your arm off and throw it at me.,,sadness,neutral,joy,anger,anger,arousal -0.69 < -0.5,|compound| 0.00 < 0.3,2
+clip_115,joy,Ross,They published my paper.,,joy,neutral,neutral,joy,neutral,arousal +0.11 > 0.1; brightness z -0.32 < -0.25,|compound| 0.00 < 0.3,2
+clip_120,sadness,Rachel,"Yknow, I wish I could get him to open up a little bit, share some feelings.",,neutral,joy,neutral,sadness,sadness,"arousal -0.26 in [-0.5, 0.1]",compound +0.56 >= 0.3,2
+clip_107,sadness,Ross,She says Marcel's humping thing's not a phase. Apparently he's reached sexual maturity.,,neutral,neutral,neutral,sadness,sadness,"arousal -0.14 in [-0.5, 0.1]",|compound| 0.10 < 0.3,2
 clip_106,joy,Ross,"Oh no, yeah no, that parts great!",,joy,joy,neutral,anger,anger,arousal +0.22 > 0.1; brightness z -1.39 < -0.25,compound +0.76 >= 0.3,2
 clip_083,anger,The Dry Cleaner,"You, get out of my shop!",,anger,neutral,joy,joy,anger,arousal +0.64 > 0.1; brightness z +0.36 >= -0.25,|compound| 0.00 < 0.3,2
+clip_092,neutral,Monica,"No, but he told me, he thinks your a fox.",,joy,neutral,neutral,anger,anger,arousal +0.18 > 0.1; brightness z -0.70 < -0.25,|compound| 0.00 < 0.3,2
+clip_065,anger,Lydia,"Hey, Knick fan, am I interested in your views on fatherhood? Uh, no.",,neutral,joy,neutral,anger,anger,"arousal +0.07 in [-0.5, 0.1]",compound +0.61 >= 0.3,2
+clip_105,anger,Monica,"Why, mom?",,neutral,neutral,neutral,anger,anger,"arousal -0.27 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
+clip_102,anger,Chandler,I'm not a dropper!,,neutral,neutral,neutral,anger,anger,"arousal +0.05 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
+clip_036,sadness,Phoebe,"Well Im sorry, I thought you said it was okay.",,neutral,joy,neutral,sadness,sadness,"arousal +0.06 in [-0.5, 0.1]",compound +0.40 >= 0.3,2
 clip_086,anger,Monica,We said six!,,anger,neutral,anger,joy,joy,arousal +0.35 > 0.1; brightness z +2.57 >= -0.25,|compound| 0.00 < 0.3,2
-clip_032,neutral,Ross,You like it right?,,joy,joy,neutral,neutral,joy,arousal +0.60 > 0.1; brightness z -1.06 < -0.25,compound +0.36 >= 0.3,2
-clip_019,anger,Monica,I cant find garbage bags!,,anger,neutral,joy,anger,joy,arousal +0.88 > 0.1; brightness z -0.20 >= -0.25,|compound| 0.00 < 0.3,2
-clip_018,joy,Chandler,"Oh yes! Bye Bye Birdie, starring Joseph Stalin. Joseph Stalin is the Fiddler on the Roof.",,neutral,joy,joy,anger,anger,"arousal +0.02 in [-0.5, 0.1]",compound +0.46 >= 0.3,2
-clip_024,neutral,Phoebe,"All right, I havent lived here in a while, so I have to ask you something.",,neutral,neutral,anger,sadness,joy,"arousal -0.16 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
-clip_022,sadness,Monica,Because shes not gonna get to keep the babies.,,sadness,neutral,neutral,sadness,neutral,arousal -0.82 < -0.5,|compound| 0.00 < 0.3,2
-clip_007,sadness,Phoebe,Oo God!,sadness,neutral,joy,joy,sadness,joy,"arousal -0.01 in [-0.5, 0.1]",compound +0.34 >= 0.3,2
-clip_005,anger,Ross,"But this break-up was not all my fault, and she, she says here,  If you accept full responsibility...  Full responsibility!",anger,neutral,joy,sadness,anger,sadness,"arousal -0.34 in [-0.5, 0.1]",compound +0.76 >= 0.3,2
+clip_069,neutral,Rachel,Its got all of these layers.,,neutral,neutral,anger,anger,joy,"arousal -0.47 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
+clip_067,neutral,Ross,I know.,,sadness,neutral,neutral,joy,sadness,arousal -1.30 < -0.5,|compound| 0.00 < 0.3,2
+clip_081,neutral,Phoebe,Alright. I looked all over the building and I couldn't find the kitty anywhere.,,anger,neutral,neutral,sadness,sadness,arousal +0.41 > 0.1; brightness z +0.11 >= -0.25,|compound| 0.25 < 0.3,2
+clip_033,anger,Joey,What makes you think that I'm just gonna sleep with her and then blow her off?,,neutral,neutral,neutral,anger,anger,"arousal -0.11 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
+clip_039,anger,Monica,What do you have against the beautiful guest room?,,anger,joy,anger,sadness,neutral,arousal +0.41 > 0.1; brightness z +0.08 >= -0.25,compound +0.60 >= 0.3,2
+clip_019,anger,Monica,I cant find garbage bags!,,anger,neutral,joy,anger,sadness,arousal +0.88 > 0.1; brightness z -0.20 >= -0.25,|compound| 0.00 < 0.3,2
 clip_020,joy,Bob,"I just found out this is Chandlers office! Come on Toby, give me a hand!",,anger,joy,joy,anger,anger,arousal +0.69 > 0.1; brightness z +0.71 >= -0.25,compound +0.58 >= 0.3,2
-clip_048,neutral,Rachel,"Oh, my-my new assistant was very happy that I hired my new assistant.",,neutral,joy,sadness,sadness,neutral,"arousal -0.38 in [-0.5, 0.1]",compound +0.61 >= 0.3,2
-clip_043,anger,Monica,You cant marry him!,,anger,neutral,joy,anger,joy,arousal +0.70 > 0.1; brightness z +1.17 >= -0.25,|compound| 0.00 < 0.3,2
-clip_034,joy,Chandler,Because I'm very happy for him!  And,,neutral,joy,neutral,anger,joy,"arousal -0.46 in [-0.5, 0.1]",compound +0.65 >= 0.3,2
-clip_067,neutral,Ross,I know.,,sadness,neutral,neutral,joy,joy,arousal -1.30 < -0.5,|compound| 0.00 < 0.3,2
-clip_060,joy,Joey,"816, thank you!",,anger,joy,neutral,neutral,joy,arousal +1.38 > 0.1; brightness z +0.33 >= -0.25,compound +0.42 >= 0.3,2
-clip_040,neutral,Ross,"It's really a uh-uh three person game, y'know?",,joy,neutral,neutral,joy,joy,arousal +0.42 > 0.1; brightness z -0.93 < -0.25,|compound| 0.00 < 0.3,2
+clip_007,sadness,Phoebe,Oo God!,sadness,neutral,joy,joy,sadness,joy,"arousal -0.01 in [-0.5, 0.1]",compound +0.34 >= 0.3,2
+clip_026,neutral,Phoebe,Thats easy! You just have to think of him as a-as a jar of pickles that wont open.,,neutral,joy,sadness,anger,neutral,"arousal -0.02 in [-0.5, 0.1]",compound +0.49 >= 0.3,2
+clip_031,anger,Janice,"What, you can do it in the parking lot of a Taco Bell, but you    can't do it at a doctor's office?",,anger,neutral,joy,sadness,anger,arousal +0.55 > 0.1; brightness z -0.12 >= -0.25,|compound| 0.00 < 0.3,2
 clip_050,neutral,Ross,Yeah.,,sadness,neutral,sadness,sadness,neutral,arousal -0.76 < -0.5,|compound| 0.30 < 0.3,2
-clip_064,joy,Joey,Ben! Ben! Ben!,,anger,neutral,joy,neutral,joy,arousal +0.54 > 0.1; brightness z +0.23 >= -0.25,|compound| 0.00 < 0.3,2
-clip_160,sadness,Monica,Again. Yknow what? I think we all did.,,sadness,neutral,sadness,neutral,neutral,arousal -0.90 < -0.5,|compound| 0.00 < 0.3,2
-clip_165,joy,Rachel,Okay!,,anger,neutral,joy,joy,anger,arousal +1.03 > 0.1; brightness z +0.75 >= -0.25,|compound| 0.29 < 0.3,2
-clip_167,anger,Joey,That part was perfect for me! I can't believe I didn't get it!,,anger,joy,neutral,anger,neutral,arousal +0.28 > 0.1; brightness z -0.13 >= -0.25,compound +0.65 >= 0.3,2
-clip_181,neutral,Ross,So its really a question of,,joy,neutral,joy,sadness,neutral,arousal +0.48 > 0.1; brightness z -0.35 < -0.25,|compound| 0.00 < 0.3,2
-clip_185,neutral,Joey,"Well, I've never been through the tunnel myself, 'cause as I understand it, you're not allowed to go through with more than one girl in the car, right.",,sadness,neutral,sadness,sadness,neutral,arousal -0.65 < -0.5,|compound| 0.27 < 0.3,2
-clip_175,neutral,Ross,"What, you didnt get it? The doctor is a monkey.",,neutral,neutral,joy,joy,anger,"arousal +0.02 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
-clip_172,neutral,Phoebe,"Umm, thank you for meeting with me.",,sadness,joy,neutral,neutral,joy,arousal -0.83 < -0.5,compound +0.36 >= 0.3,2
+clip_035,joy,Joey,Westminster Abbey!,,joy,neutral,neutral,joy,neutral,arousal +0.54 > 0.1; brightness z -1.52 < -0.25,|compound| 0.00 < 0.3,2
+clip_168,anger,Joey,I didn’t look at it. Stupid baby’s head was blocking most of  it.,,anger,anger,neutral,sadness,sadness,arousal +0.45 > 0.1; brightness z -0.03 >= -0.25,compound -0.72 <= -0.3; anger cue,2
 clip_162,neutral,Gunther,"Well, if you want, you can work here.",,joy,joy,neutral,anger,neutral,arousal +0.71 > 0.1; brightness z -1.82 < -0.25,compound +0.34 >= 0.3,2
-clip_156,neutral,Rachel,And Joey....,,sadness,neutral,neutral,joy,joy,arousal -0.51 < -0.5,|compound| 0.00 < 0.3,2
-clip_148,anger,Rachel,I cant believe it! He still hasnt called.,,anger,neutral,neutral,anger,joy,arousal +0.28 > 0.1; brightness z +1.87 >= -0.25,|compound| 0.00 < 0.3,2
-clip_177,joy,Joey,Thank you!,,neutral,joy,neutral,neutral,joy,"arousal -0.01 in [-0.5, 0.1]",compound +0.42 >= 0.3,2
-clip_152,sadness,Chandler,"So I moved everything around and then I forgot where it, where it went back and I'm sorry, I'm very sorry, I'm sorry, I'm sorry.",,neutral,sadness,sadness,neutral,neutral,"arousal -0.05 in [-0.5, 0.1]",compound -0.41 <= -0.3; no anger cue,2
-clip_168,anger,Joey,I didn’t look at it. Stupid baby’s head was blocking most of  it.,,anger,anger,neutral,sadness,neutral,arousal +0.45 > 0.1; brightness z -0.03 >= -0.25,compound -0.72 <= -0.3; anger cue,2
-clip_170,joy,Duncan,I love you Phoebe.,,sadness,joy,neutral,neutral,joy,arousal -0.87 < -0.5,compound +0.64 >= 0.3,2
-clip_135,sadness,Ross,But you-you understand how-how hard it is to forget about this.,,neutral,sadness,sadness,anger,neutral,"arousal -0.19 in [-0.5, 0.1]",compound -0.45 <= -0.3; no anger cue,2
-clip_136,joy,Chandler,There you go!,,joy,neutral,neutral,neutral,joy,arousal +0.17 > 0.1; brightness z -1.22 < -0.25,|compound| 0.00 < 0.3,2
+clip_175,neutral,Ross,"What, you didnt get it? The doctor is a monkey.",,neutral,neutral,joy,joy,joy,"arousal +0.02 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
+clip_185,neutral,Joey,"Well, I've never been through the tunnel myself, 'cause as I understand it, you're not allowed to go through with more than one girl in the car, right.",,sadness,neutral,sadness,sadness,neutral,arousal -0.65 < -0.5,|compound| 0.27 < 0.3,2
+clip_060,joy,Joey,"816, thank you!",,anger,joy,neutral,neutral,joy,arousal +1.38 > 0.1; brightness z +0.33 >= -0.25,compound +0.42 >= 0.3,2
+clip_064,joy,Joey,Ben! Ben! Ben!,,anger,neutral,joy,neutral,joy,arousal +0.54 > 0.1; brightness z +0.23 >= -0.25,|compound| 0.00 < 0.3,2
+clip_048,neutral,Rachel,"Oh, my-my new assistant was very happy that I hired my new assistant.",,neutral,joy,sadness,sadness,neutral,"arousal -0.38 in [-0.5, 0.1]",compound +0.61 >= 0.3,2
+clip_195,anger,Joey,"Well, I'm totally over it Chandler. Friends forever! Don't come out here!",,anger,joy,joy,joy,anger,arousal +0.18 > 0.1; brightness z -0.06 >= -0.25,compound +0.70 >= 0.3,2
+clip_135,sadness,Ross,But you-you understand how-how hard it is to forget about this.,,neutral,sadness,sadness,anger,anger,"arousal -0.19 in [-0.5, 0.1]",compound -0.45 <= -0.3; no anger cue,2
+clip_193,sadness,Ross,Im sorry your husband cheated on you.,,neutral,sadness,neutral,neutral,sadness,"arousal -0.01 in [-0.5, 0.1]",compound -0.56 <= -0.3; no anger cue,2
+clip_145,sadness,Chandler,"So, I guess this is over.",,sadness,neutral,neutral,neutral,sadness,arousal -0.75 < -0.5,|compound| 0.00 < 0.3,2
 clip_159,sadness,Joey,"Good luck, and uh, take care, huh?",,sadness,joy,sadness,neutral,neutral,arousal -0.71 < -0.5,compound +0.84 >= 0.3,2
-clip_197,joy,Joey,Hey!,,joy,neutral,neutral,neutral,joy,arousal +0.70 > 0.1; brightness z -0.50 < -0.25,|compound| 0.00 < 0.3,2
+clip_160,sadness,Monica,Again. Yknow what? I think we all did.,,sadness,neutral,sadness,neutral,neutral,arousal -0.90 < -0.5,|compound| 0.00 < 0.3,2
+clip_148,anger,Rachel,I cant believe it! He still hasnt called.,,anger,neutral,neutral,anger,sadness,arousal +0.28 > 0.1; brightness z +1.87 >= -0.25,|compound| 0.00 < 0.3,2
+clip_192,anger,Ross,Monkey into man?,,neutral,neutral,neutral,anger,anger,"arousal -0.39 in [-0.5, 0.1]",|compound| 0.00 < 0.3,2
 clip_151,sadness,Joey,"Uh, it's 2:30 in the morning!",,sadness,neutral,neutral,sadness,joy,arousal -0.69 < -0.5,|compound| 0.00 < 0.3,2
-clip_153,joy,Joey,Oh yeah!,,neutral,joy,neutral,sadness,joy,"arousal +0.08 in [-0.5, 0.1]",compound +0.36 >= 0.3,2
-clip_013,joy,Chandler,All right! Lets do it!,,joy,neutral,joy,joy,neutral,arousal +1.64 > 0.1; brightness z -0.26 < -0.25,|compound| 0.00 < 0.3,3
-clip_006,anger,Monica,I mean what?,anger,neutral,neutral,anger,anger,joy,"arousal -0.21 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
-clip_044,neutral,Chandler,"Yeah, about 300 guys I went to high school with.",,joy,neutral,neutral,neutral,joy,arousal +0.10 > 0.1; brightness z -0.47 < -0.25,|compound| 0.30 < 0.3,3
-clip_035,joy,Joey,Westminster Abbey!,,joy,neutral,neutral,joy,joy,arousal +0.54 > 0.1; brightness z -1.52 < -0.25,|compound| 0.00 < 0.3,3
+clip_134,neutral,Mr. Kaplan,"Well, Ive got a project for you thats a lot more related to fashion.",,sadness,neutral,neutral,anger,anger,arousal -0.70 < -0.5,|compound| 0.27 < 0.3,2
+clip_040,neutral,Ross,"It's really a uh-uh three person game, y'know?",,joy,neutral,neutral,joy,neutral,arousal +0.42 > 0.1; brightness z -0.93 < -0.25,|compound| 0.00 < 0.3,3
 clip_055,neutral,Monica,Hey.,,anger,neutral,neutral,joy,neutral,arousal +0.45 > 0.1; brightness z +0.15 >= -0.25,|compound| 0.00 < 0.3,3
 clip_063,neutral,Chandler,Y'know what if we went away for a whole weekend?,,joy,neutral,neutral,anger,neutral,arousal +0.30 > 0.1; brightness z -2.35 < -0.25,|compound| 0.00 < 0.3,3
-clip_104,joy,Joey,"Hey, funny you should call.",,neutral,joy,neutral,joy,joy,"arousal -0.10 in [-0.5, 0.1]",compound +0.44 >= 0.3,3
-clip_110,neutral,Monica,"Yeah, well, is that",,sadness,joy,neutral,neutral,neutral,arousal -0.67 < -0.5,compound +0.51 >= 0.3,3
-clip_122,neutral,Elizabeth,"Oh no-no believe me, Im leaving as soon as possible!",,neutral,neutral,neutral,sadness,joy,"arousal -0.33 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
-clip_119,anger,Rachel,You want me to just quit my job so that you can feel like youve got a girlfriend?,,sadness,joy,anger,anger,anger,arousal -0.51 < -0.5,compound +0.42 >= 0.3,3
-clip_113,joy,Phoebe,"Rach, look!  Oh, hi! Where is my strong Ross Skywalker to come rescue me.  There he is.",,anger,joy,joy,joy,anger,arousal +0.28 > 0.1; brightness z +0.51 >= -0.25,compound +0.80 >= 0.3,3
-clip_125,joy,Monica,Are you kidding? This is where they get out stains! Okay? This is like,,anger,joy,joy,joy,anger,arousal +0.24 > 0.1; brightness z +0.56 >= -0.25,compound +0.67 >= 0.3,3
-clip_092,neutral,Monica,"No, but he told me, he thinks your a fox.",,joy,neutral,neutral,anger,neutral,arousal +0.18 > 0.1; brightness z -0.70 < -0.25,|compound| 0.00 < 0.3,3
-clip_075,sadness,Ross,Do you really want to throw that all away over a room?,,sadness,neutral,neutral,sadness,sadness,arousal -0.89 < -0.5,|compound| 0.15 < 0.3,3
-clip_071,joy,Host,"Welcome everybody, welcome to Amazing Discoveries!",,anger,joy,neutral,joy,joy,arousal +0.26 > 0.1; brightness z +0.99 >= -0.25,compound +0.88 >= 0.3,3
-clip_072,sadness,Janice,"Oh, my Bing-a-ling. Ill wait for you. Do you even know how long youre going to be gone?",,sadness,neutral,sadness,sadness,neutral,arousal -0.62 < -0.5,|compound| 0.00 < 0.3,3
+clip_005,anger,Ross,"But this break-up was not all my fault, and she, she says here,  If you accept full responsibility...  Full responsibility!",anger,neutral,joy,sadness,anger,anger,"arousal -0.34 in [-0.5, 0.1]",compound +0.76 >= 0.3,3
+clip_009,joy,Rachel,Oh my God! That is so good!,joy,sadness,joy,neutral,joy,neutral,arousal -0.73 < -0.5,compound +0.75 >= 0.3,3
+clip_043,anger,Monica,You cant marry him!,,anger,neutral,joy,anger,anger,arousal +0.70 > 0.1; brightness z +1.17 >= -0.25,|compound| 0.00 < 0.3,3
+clip_018,joy,Chandler,"Oh yes! Bye Bye Birdie, starring Joseph Stalin. Joseph Stalin is the Fiddler on the Roof.",,neutral,joy,joy,anger,joy,"arousal +0.02 in [-0.5, 0.1]",compound +0.46 >= 0.3,3
 clip_089,neutral,Mona,"Oh, I gotta get to work. So call me later?",,joy,neutral,joy,neutral,neutral,arousal +1.08 > 0.1; brightness z -0.41 < -0.25,|compound| 0.00 < 0.3,3
-clip_176,neutral,Molly,"Hey! Guys, this is Tabatha .  I'll see you tomorrow.",,neutral,neutral,sadness,joy,neutral,"arousal -0.48 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
-clip_134,neutral,Mr. Kaplan,"Well, Ive got a project for you thats a lot more related to fashion.",,sadness,neutral,neutral,anger,neutral,arousal -0.70 < -0.5,|compound| 0.27 < 0.3,3
-clip_158,neutral,Rachel,"Well, you would know.",,neutral,neutral,neutral,sadness,joy,"arousal -0.46 in [-0.5, 0.1]",|compound| 0.27 < 0.3,3
-clip_198,neutral,The Teacher,"All right, let's move on.",,neutral,neutral,neutral,anger,joy,"arousal +0.02 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
-clip_157,neutral,Jade,It was just so awkward and bumpy.,,neutral,neutral,neutral,sadness,joy,"arousal +0.06 in [-0.5, 0.1]",|compound| 0.28 < 0.3,3
-clip_147,neutral,Chandler,I understand: who would cancel an actual date to go to a fake bachelor party?,,neutral,sadness,joy,neutral,neutral,"arousal +0.03 in [-0.5, 0.1]",compound -0.34 <= -0.3; no anger cue,3
-clip_164,sadness,Rachel,Oh my God! We are throwing the most depressing baby shower ever!,,sadness,anger,sadness,anger,sadness,arousal -0.74 < -0.5,compound -0.34 <= -0.3; anger cue,3
-clip_116,anger,Rachel,Fine! Im sorry for your loss!,,anger,anger,neutral,anger,joy,arousal +0.22 > 0.1; brightness z +1.63 >= -0.25,compound -0.34 <= -0.3; anger cue,3
-clip_115,joy,Ross,They published my paper.,,joy,neutral,neutral,joy,joy,arousal +0.11 > 0.1; brightness z -0.32 < -0.25,|compound| 0.00 < 0.3,3
+clip_068,anger,Rachel,Come on Joey!!!,,neutral,neutral,anger,anger,anger,"arousal +0.05 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
+clip_075,sadness,Ross,Do you really want to throw that all away over a room?,,sadness,neutral,neutral,sadness,sadness,arousal -0.89 < -0.5,|compound| 0.15 < 0.3,3
+clip_119,anger,Rachel,You want me to just quit my job so that you can feel like youve got a girlfriend?,,sadness,joy,anger,anger,anger,arousal -0.51 < -0.5,compound +0.42 >= 0.3,3
+clip_032,neutral,Ross,You like it right?,,joy,joy,neutral,neutral,neutral,arousal +0.60 > 0.1; brightness z -1.06 < -0.25,compound +0.36 >= 0.3,3
+clip_024,neutral,Phoebe,"All right, I havent lived here in a while, so I have to ask you something.",,neutral,neutral,anger,sadness,neutral,"arousal -0.16 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
+clip_022,sadness,Monica,Because shes not gonna get to keep the babies.,,sadness,neutral,neutral,sadness,sadness,arousal -0.82 < -0.5,|compound| 0.00 < 0.3,3
+clip_071,joy,Host,"Welcome everybody, welcome to Amazing Discoveries!",,anger,joy,neutral,joy,joy,arousal +0.26 > 0.1; brightness z +0.99 >= -0.25,compound +0.88 >= 0.3,3
+clip_116,anger,Rachel,Fine! Im sorry for your loss!,,anger,anger,neutral,anger,sadness,arousal +0.22 > 0.1; brightness z +1.63 >= -0.25,compound -0.34 <= -0.3; anger cue,3
+clip_118,neutral,Joey,I was just looking over next weeks script.,,sadness,neutral,neutral,sadness,neutral,arousal -0.65 < -0.5,|compound| 0.00 < 0.3,3
+clip_110,neutral,Monica,"Yeah, well, is that",,sadness,joy,neutral,neutral,neutral,arousal -0.67 < -0.5,compound +0.51 >= 0.3,3
+clip_122,neutral,Elizabeth,"Oh no-no believe me, Im leaving as soon as possible!",,neutral,neutral,neutral,sadness,sadness,"arousal -0.33 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
+clip_125,joy,Monica,Are you kidding? This is where they get out stains! Okay? This is like,,anger,joy,joy,joy,neutral,arousal +0.24 > 0.1; brightness z +0.56 >= -0.25,compound +0.67 >= 0.3,3
+clip_104,joy,Joey,"Hey, funny you should call.",,neutral,joy,neutral,joy,joy,"arousal -0.10 in [-0.5, 0.1]",compound +0.44 >= 0.3,3
 clip_124,joy,Joey,"Excellent! Excellent! And uh, finally, are you into any weird stuff yknow, sexually?",,joy,joy,joy,neutral,neutral,arousal +0.75 > 0.1; brightness z -0.52 < -0.25,compound +0.81 >= 0.3,3
-clip_128,neutral,Chandler,You're definitely scaring here.,,joy,neutral,neutral,neutral,joy,arousal +0.59 > 0.1; brightness z -0.30 < -0.25,|compound| 0.05 < 0.3,3
-clip_190,anger,Rachel,I mean sex does not have to be a big deal!,,anger,neutral,anger,anger,anger,arousal +0.31 > 0.1; brightness z +2.65 >= -0.25,|compound| 0.00 < 0.3,4
-clip_188,neutral,Phoebe,Would,,neutral,neutral,neutral,neutral,joy,"arousal -0.49 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
-clip_121,neutral,Joey,Im an actor. Im kinda getting my picture up there on the wall.,,joy,neutral,neutral,neutral,neutral,arousal +0.63 > 0.1; brightness z -1.66 < -0.25,|compound| 0.00 < 0.3,4
-clip_099,neutral,Rachel,And Ross.,,neutral,neutral,neutral,anger,neutral,"arousal -0.37 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
-clip_097,neutral,Phoebe,Okay. No. But thanks.,,neutral,joy,neutral,neutral,neutral,"arousal -0.40 in [-0.5, 0.1]",compound +0.65 >= 0.3,4
-clip_077,neutral,Joey,Its the producers over at Mac and C.H.E.E.S.E.,,anger,neutral,neutral,neutral,neutral,arousal +0.28 > 0.1; brightness z +1.08 >= -0.25,|compound| 0.00 < 0.3,4
-clip_108,neutral,Phoebe,How about you?,,anger,neutral,neutral,neutral,neutral,arousal +0.59 > 0.1; brightness z +0.18 >= -0.25,|compound| 0.00 < 0.3,4
-clip_112,neutral,Tag,You wanna go down to the office right now?,,neutral,neutral,neutral,anger,neutral,"arousal -0.34 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
+clip_152,sadness,Chandler,"So I moved everything around and then I forgot where it, where it went back and I'm sorry, I'm very sorry, I'm sorry, I'm sorry.",,neutral,sadness,sadness,neutral,sadness,"arousal -0.05 in [-0.5, 0.1]",compound -0.41 <= -0.3; no anger cue,3
+clip_165,joy,Rachel,Okay!,,anger,neutral,joy,joy,joy,arousal +1.03 > 0.1; brightness z +0.75 >= -0.25,|compound| 0.29 < 0.3,3
+clip_176,neutral,Molly,"Hey! Guys, this is Tabatha .  I'll see you tomorrow.",,neutral,neutral,sadness,joy,neutral,"arousal -0.48 in [-0.5, 0.1]",|compound| 0.00 < 0.3,3
+clip_172,neutral,Phoebe,"Umm, thank you for meeting with me.",,sadness,joy,neutral,neutral,neutral,arousal -0.83 < -0.5,compound +0.36 >= 0.3,3
+clip_164,sadness,Rachel,Oh my God! We are throwing the most depressing baby shower ever!,,sadness,anger,sadness,anger,sadness,arousal -0.74 < -0.5,compound -0.34 <= -0.3; anger cue,3
+clip_157,neutral,Jade,It was just so awkward and bumpy.,,neutral,neutral,neutral,sadness,sadness,"arousal +0.06 in [-0.5, 0.1]",|compound| 0.28 < 0.3,3
+clip_156,neutral,Rachel,And Joey....,,sadness,neutral,neutral,joy,neutral,arousal -0.51 < -0.5,|compound| 0.00 < 0.3,3
+clip_158,neutral,Rachel,"Well, you would know.",,neutral,neutral,neutral,sadness,anger,"arousal -0.46 in [-0.5, 0.1]",|compound| 0.27 < 0.3,3
+clip_133,joy,Phoebe,Whoa!  I kinda liked it.,,anger,joy,joy,joy,neutral,arousal +0.16 > 0.1; brightness z +1.17 >= -0.25,compound +0.42 >= 0.3,3
+clip_167,anger,Joey,That part was perfect for me! I can't believe I didn't get it!,,anger,joy,neutral,anger,anger,arousal +0.28 > 0.1; brightness z -0.13 >= -0.25,compound +0.65 >= 0.3,3
+clip_147,neutral,Chandler,I understand: who would cancel an actual date to go to a fake bachelor party?,,neutral,sadness,joy,neutral,neutral,"arousal +0.03 in [-0.5, 0.1]",compound -0.34 <= -0.3; no anger cue,3
+clip_174,anger,Monica,"You shouldnt be arguing over who gets credit, you should be arguing over who gets blamed for inflicting this horrible joke upon the world!",,neutral,anger,anger,anger,anger,"arousal +0.00 in [-0.5, 0.1]",compound -0.64 <= -0.3; anger cue,4
 clip_054,neutral,Chandler,"Little baby girl Chandler, where I have heard that before?",,joy,neutral,neutral,neutral,neutral,arousal +0.34 > 0.1; brightness z -1.03 < -0.25,|compound| 0.00 < 0.3,4
-clip_021,neutral,Chandler,You do?,,neutral,neutral,neutral,neutral,joy,"arousal -0.28 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
-clip_009,joy,Rachel,Oh my God! That is so good!,joy,sadness,joy,neutral,joy,joy,arousal -0.73 < -0.5,compound +0.75 >= 0.3,4
+clip_099,neutral,Rachel,And Ross.,,neutral,neutral,neutral,anger,neutral,"arousal -0.37 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
+clip_108,neutral,Phoebe,How about you?,,anger,neutral,neutral,neutral,neutral,arousal +0.59 > 0.1; brightness z +0.18 >= -0.25,|compound| 0.00 < 0.3,4
+clip_072,sadness,Janice,"Oh, my Bing-a-ling. Ill wait for you. Do you even know how long youre going to be gone?",,sadness,neutral,sadness,sadness,sadness,arousal -0.62 < -0.5,|compound| 0.00 < 0.3,4
 clip_001,anger,Phoebe,"Oh but Mon, if you touch my guitar again Ill have to pound on you for a little bit.",joy,anger,neutral,anger,anger,anger,arousal +0.16 > 0.1; brightness z +0.07 >= -0.25,|compound| 0.00 < 0.3,4
-clip_133,joy,Phoebe,Whoa!  I kinda liked it.,,anger,joy,joy,joy,joy,arousal +0.16 > 0.1; brightness z +1.17 >= -0.25,compound +0.42 >= 0.3,4
+clip_161,neutral,Ross,"Thanks. Yeah, Carol borrowed it for a class, and I have to get it back to the museum.",,neutral,joy,neutral,neutral,neutral,"arousal -0.21 in [-0.5, 0.1]",compound +0.62 >= 0.3,4
+clip_173,anger,Rachel,Its my turn!,,anger,neutral,anger,anger,anger,arousal +0.44 > 0.1; brightness z +1.50 >= -0.25,|compound| 0.00 < 0.3,4
+clip_128,neutral,Chandler,You're definitely scaring here.,,joy,neutral,neutral,neutral,neutral,arousal +0.59 > 0.1; brightness z -0.30 < -0.25,|compound| 0.05 < 0.3,4
+clip_097,neutral,Phoebe,Okay. No. But thanks.,,neutral,joy,neutral,neutral,neutral,"arousal -0.40 in [-0.5, 0.1]",compound +0.65 >= 0.3,4
+clip_121,neutral,Joey,Im an actor. Im kinda getting my picture up there on the wall.,,joy,neutral,neutral,neutral,neutral,arousal +0.63 > 0.1; brightness z -1.66 < -0.25,|compound| 0.00 < 0.3,4
+clip_113,joy,Phoebe,"Rach, look!  Oh, hi! Where is my strong Ross Skywalker to come rescue me.  There he is.",,anger,joy,joy,joy,joy,arousal +0.28 > 0.1; brightness z +0.51 >= -0.25,compound +0.80 >= 0.3,4
+clip_112,neutral,Tag,You wanna go down to the office right now?,,neutral,neutral,neutral,anger,neutral,"arousal -0.34 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
+clip_077,neutral,Joey,Its the producers over at Mac and C.H.E.E.S.E.,,anger,neutral,neutral,neutral,neutral,arousal +0.28 > 0.1; brightness z +1.08 >= -0.25,|compound| 0.00 < 0.3,4
+clip_044,neutral,Chandler,"Yeah, about 300 guys I went to high school with.",,joy,neutral,neutral,neutral,neutral,arousal +0.10 > 0.1; brightness z -0.47 < -0.25,|compound| 0.30 < 0.3,4
+clip_013,joy,Chandler,All right! Lets do it!,,joy,neutral,joy,joy,joy,arousal +1.64 > 0.1; brightness z -0.26 < -0.25,|compound| 0.00 < 0.3,4
+clip_006,anger,Monica,I mean what?,anger,neutral,neutral,anger,anger,anger,"arousal -0.21 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
+clip_190,anger,Rachel,I mean sex does not have to be a big deal!,,anger,neutral,anger,anger,anger,arousal +0.31 > 0.1; brightness z +2.65 >= -0.25,|compound| 0.00 < 0.3,4
 clip_140,neutral,Joey,You know what the Celtics problem is? They let the players run the team.,,neutral,sadness,neutral,neutral,neutral,"arousal -0.17 in [-0.5, 0.1]",compound -0.40 <= -0.3; no anger cue,4
 clip_141,neutral,Rachel,He doesn't speak much English.,,neutral,neutral,neutral,joy,neutral,"arousal -0.11 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
 clip_143,anger,Ross,We know you took so just-just save yourself the time and confess!,,anger,joy,anger,anger,anger,arousal +0.63 > 0.1; brightness z +0.98 >= -0.25,compound +0.58 >= 0.3,4
-clip_161,neutral,Ross,"Thanks. Yeah, Carol borrowed it for a class, and I have to get it back to the museum.",,neutral,joy,neutral,neutral,neutral,"arousal -0.21 in [-0.5, 0.1]",compound +0.62 >= 0.3,4
-clip_163,neutral,Ross,No.,,neutral,neutral,neutral,neutral,joy,"arousal -0.32 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
+clip_198,neutral,The Teacher,"All right, let's move on.",,neutral,neutral,neutral,anger,neutral,"arousal +0.02 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
 clip_178,sadness,Ross,"Well, apparently not, and I cant just stand by and watch two people I care about very much be hurt over something that is so silly.",,sadness,neutral,sadness,sadness,sadness,arousal -0.56 < -0.5,|compound| 0.28 < 0.3,4
-clip_173,anger,Rachel,Its my turn!,,anger,neutral,anger,anger,anger,arousal +0.44 > 0.1; brightness z +1.50 >= -0.25,|compound| 0.00 < 0.3,4
-clip_174,anger,Monica,"You shouldnt be arguing over who gets credit, you should be arguing over who gets blamed for inflicting this horrible joke upon the world!",,neutral,anger,anger,anger,anger,"arousal +0.00 in [-0.5, 0.1]",compound -0.64 <= -0.3; anger cue,4
-clip_150,neutral,Phoebe,"Hey, why dont you guys go get portraits done by a professional photographer.",,neutral,neutral,neutral,neutral,joy,"arousal -0.42 in [-0.5, 0.1]",|compound| 0.00 < 0.3,4
-clip_008,neutral,Rachel,Op.,neutral,neutral,neutral,neutral,neutral,joy,"arousal -0.36 in [-0.5, 0.1]",|compound| 0.00 < 0.3,5
+clip_021,neutral,Chandler,You do?,,neutral,neutral,neutral,neutral,neutral,"arousal -0.28 in [-0.5, 0.1]",|compound| 0.00 < 0.3,5
 clip_053,sadness,Joey,"Look, it’s not that easy. She said she wanted to marry me. I  don’t want to hurt her.",,sadness,sadness,sadness,sadness,sadness,arousal -0.58 < -0.5,compound -0.67 <= -0.3; no anger cue,5
+clip_150,neutral,Phoebe,"Hey, why dont you guys go get portraits done by a professional photographer.",,neutral,neutral,neutral,neutral,neutral,"arousal -0.42 in [-0.5, 0.1]",|compound| 0.00 < 0.3,5
+clip_188,neutral,Phoebe,Would,,neutral,neutral,neutral,neutral,neutral,"arousal -0.49 in [-0.5, 0.1]",|compound| 0.00 < 0.3,5
+clip_163,neutral,Ross,No.,,neutral,neutral,neutral,neutral,neutral,"arousal -0.32 in [-0.5, 0.1]",|compound| 0.00 < 0.3,5
+clip_008,neutral,Rachel,Op.,neutral,neutral,neutral,neutral,neutral,neutral,"arousal -0.36 in [-0.5, 0.1]",|compound| 0.00 < 0.3,6
