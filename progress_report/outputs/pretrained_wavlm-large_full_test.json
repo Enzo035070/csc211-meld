@@ -1,0 +1,17 @@
+{
+  "model": "microsoft/wavlm-large",
+  "n_clips": 1983,
+  "chosen_C": 0.01,
+  "macro_f1": 0.446,
+  "accuracy": 0.4992,
+  "per_class_f1": {
+    "anger": 0.4609,
+    "joy": 0.4069,
+    "neutral": 0.605,
+    "sadness": 0.3112
+  },
+  "timing_seconds_on_eval": {
+    "embedding_and_classifier": 7.326,
+    "n_clips": 200
+  }
+}

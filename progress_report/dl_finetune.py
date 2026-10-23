@@ -1,8 +1,9 @@
-"""Step 9: fine-tune the same pretrained model (wav2vec2-base) on MELD.
+"""Step 9: fine-tune the same pretrained model on MELD.
 
-Run after dl_features.py:  python dl_finetune.py
+Run after dl_features.py:  python dl_finetune.py               (wav2vec2-base)
+                           python dl_finetune.py wavlm-large   (the larger model, same settings)
 
-A small classification layer is put on top of wav2vec2-base. Unlike step 8, training now changes
+A small classification layer is put on top of the pretrained model (described here for wav2vec2-base). Unlike step 8, training now changes
 wav2vec2's own weights as well as the new layer. Its first block, which reads the raw waveform,
 stays frozen (the usual practice; it also saves memory). No augmentation, as in the CNN.
 
@@ -20,6 +21,7 @@ outputs/finetuned_attempt{1,2,3}_*.
   - trains on train with class-weighted cross-entropy, early-stops on dev macro-F1, keeps the best epoch
   - then reads test audio once: the 200 eval clips -> outputs/finetuned_predictions.csv,
     all filtered test clips -> outputs/finetuned_full_test.json
+Other models add their name to these files and to the run folder, e.g. finetuned_wavlm-large_*.
 """
 import json
 import time
@@ -29,17 +31,16 @@ import pandas as pd
 import torch
 from sklearn.metrics import accuracy_score, f1_score
 from torch import nn
-from transformers import Wav2Vec2FeatureExtractor, Wav2Vec2ForSequenceClassification
+from transformers import AutoFeatureExtractor, AutoModelForAudioClassification
 
 import config as C
 from dl_features import SR, load_split
-from dl_pretrained import DEVICE, MODEL_NAME, load_wave
+from dl_pretrained import DEVICE, MODELS, chosen_model, load_wave
 from dl_train import class_weights, set_seed
 
 MAX_EPOCHS, PATIENCE, BATCH = 6, 2, 8
 LR, HEAD_LR = 1e-5, 1e-3    # pretrained layers, new layers
 FROZEN_EPOCHS = 1           # epochs that train only the new layers
-RUN_DIR = C.ROOT / "dl_runs" / "finetune"
 
 
 def length_groups(waves, rng=None):
@@ -53,13 +54,14 @@ def length_groups(waves, rng=None):
 
 
 def batches(waves, groups, extractor):
-    """One group at a time, zero-padded to the longest clip in the group."""
+    """One group at a time, zero-padded to the longest clip in the group, plus the padding mask
+    for models built to use one (WavLM-large); wav2vec2-base is meant to get plain padded audio."""
     for idx in groups:
-        # The attention mask is only used so each clip is normalized over its real length;
-        # wav2vec2-base itself is meant to be given plain zero-padded audio.
+        # The mask is always requested so each clip is normalized over its real length.
         inputs = extractor([waves[j] for j in idx], sampling_rate=SR, padding=True,
                            return_attention_mask=True, return_tensors="pt")
-        yield torch.as_tensor(idx, device=DEVICE), inputs.input_values.to(DEVICE)
+        mask = inputs.attention_mask.to(DEVICE) if extractor.return_attention_mask else None
+        yield torch.as_tensor(idx, device=DEVICE), inputs.input_values.to(DEVICE), mask
 
 
 def predict(model, waves, extractor):
@@ -67,8 +69,8 @@ def predict(model, waves, extractor):
     model.eval()
     probs = np.zeros((len(waves), len(C.LABELS)), dtype=np.float32)
     with torch.no_grad():
-        for idx, x in batches(waves, length_groups(waves), extractor):
-            probs[idx.cpu().numpy()] = torch.softmax(model(x).logits, dim=1).cpu().numpy()
+        for idx, x, mask in batches(waves, length_groups(waves), extractor):
+            probs[idx.cpu().numpy()] = torch.softmax(model(x, attention_mask=mask).logits, dim=1).cpu().numpy()
     return probs
 
 
@@ -78,13 +80,19 @@ def scores(truth, pred):
 
 
 def main():
+    key, tag = chosen_model()
+    run_dir = C.ROOT / "dl_runs" / f"finetune{tag}"
     set_seed(C.SEED)
-    extractor = Wav2Vec2FeatureExtractor.from_pretrained(MODEL_NAME)
-    model = Wav2Vec2ForSequenceClassification.from_pretrained(
-        MODEL_NAME, num_labels=len(C.LABELS), apply_spec_augment=False).to(DEVICE)
+    extractor = AutoFeatureExtractor.from_pretrained(MODELS[key])
+    model = AutoModelForAudioClassification.from_pretrained(
+        MODELS[key], num_labels=len(C.LABELS), apply_spec_augment=False).to(DEVICE)
     model.freeze_feature_encoder()
+    if key == "wavlm-large":
+        # Recompute in-between values during training instead of storing them: same results, less memory,
+        # needed to fit 16 GB of GPU memory. Without it, epoch 2 ran out of memory.
+        model.gradient_checkpointing_enable()
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
-    print(f"{MODEL_NAME}: {sum(p.numel() for p in model.parameters()):,} parameters, {trainable:,} trainable")
+    print(f"{MODELS[key]}: {sum(p.numel() for p in model.parameters()):,} parameters, {trainable:,} trainable")
 
     train, dev = load_split("train"), load_split("dev")
     print(f"Loading {len(train)} train and {len(dev)} dev clips ...")
@@ -92,11 +100,11 @@ def main():
     y_train = torch.tensor(train["y"].to_numpy(), device=DEVICE)
     loss_fn = nn.CrossEntropyLoss(weight=class_weights(y_train))
     new_layers = list(model.projector.parameters()) + list(model.classifier.parameters())
-    pretrained = [p for p in model.wav2vec2.parameters() if p.requires_grad]
+    pretrained = [p for p in model.base_model.parameters() if p.requires_grad]
     opt = torch.optim.Adam([{"params": pretrained, "lr": LR}, {"params": new_layers, "lr": HEAD_LR}])
     rng = np.random.default_rng(C.SEED)
 
-    RUN_DIR.mkdir(parents=True, exist_ok=True)
+    run_dir.mkdir(parents=True, exist_ok=True)
     history, best, since_best = [], None, 0
     run_start = time.perf_counter()
     for epoch in range(1, MAX_EPOCHS + 1):
@@ -105,8 +113,8 @@ def main():
             p.requires_grad = epoch > FROZEN_EPOCHS    # Adam skips weights that get no gradient
         model.train()
         losses = []
-        for idx, x in batches(train_waves, length_groups(train_waves, rng), extractor):
-            loss = loss_fn(model(x).logits, y_train[idx])
+        for idx, x, mask in batches(train_waves, length_groups(train_waves, rng), extractor):
+            loss = loss_fn(model(x, attention_mask=mask).logits, y_train[idx])
             opt.zero_grad()
             loss.backward()
             opt.step()
@@ -118,15 +126,15 @@ def main():
               f"dev accuracy {val_acc:.3f} ({history[-1]['seconds']:.0f} s)")
         if best is None or val_f1 > best["best_val_macro_f1"]:
             best = {"best_epoch": epoch, "best_val_macro_f1": round(val_f1, 4), "val_accuracy_at_best": round(val_acc, 4)}
-            torch.save(model.state_dict(), RUN_DIR / "best.pt")
+            torch.save(model.state_dict(), run_dir / "best.pt")
             since_best = 0
         else:
             since_best += 1
             if since_best >= PATIENCE:
                 break
-    pd.DataFrame(history).to_csv(RUN_DIR / "history.csv", index=False)
+    pd.DataFrame(history).to_csv(run_dir / "history.csv", index=False)
     train_secs = time.perf_counter() - run_start
-    model.load_state_dict(torch.load(RUN_DIR / "best.pt", map_location=DEVICE))
+    model.load_state_dict(torch.load(run_dir / "best.pt", map_location=DEVICE))
 
     # Test audio is read from here on, once.
     evals, test = pd.read_csv(C.OUT_DIR / "eval_set.csv"), load_split("test")
@@ -134,22 +142,22 @@ def main():
     probs = predict(model, [load_wave(p) for p in evals["path"]], extractor)
     eval_secs = time.perf_counter() - start
     out = pd.DataFrame({"item": evals["item"], "clip_id": evals["clip_id"],
-                        "finetuned_pred": [C.LABELS[i] for i in probs.argmax(1)]})
+                        f"finetuned{tag}_pred": [C.LABELS[i] for i in probs.argmax(1)]})
     for j, lab in enumerate(C.LABELS):
         out[f"prob_{lab}"] = probs[:, j].round(4)
-    out.to_csv(C.OUT_DIR / "finetuned_predictions.csv", index=False)
+    out.to_csv(C.OUT_DIR / f"finetuned{tag}_predictions.csv", index=False)
 
     print(f"Scoring all {len(test)} filtered test clips ...")
     pred = predict(model, [load_wave(p) for p in test["path"]], extractor).argmax(1)
     truth = test["y"].to_numpy()
     macro, acc = scores(truth, pred)
     per_class = f1_score(truth, pred, labels=[0, 1, 2, 3], average=None, zero_division=0)
-    full = {"n_clips": len(test), "macro_f1": round(macro, 4), "accuracy": round(acc, 4),
+    full = {"model": MODELS[key], "n_clips": len(test), "macro_f1": round(macro, 4), "accuracy": round(acc, 4),
             "per_class_f1": {lab: round(float(f), 4) for lab, f in zip(C.LABELS, per_class)},
             "dev": best, "epochs_run": len(history), "train_seconds": round(train_secs, 1),
             "learning_rates": {"pretrained_layers": LR, "new_layers": HEAD_LR}, "frozen_epochs": FROZEN_EPOCHS,
             "timing_seconds_on_eval": {"loading_and_model": round(eval_secs, 3), "n_clips": len(evals)}}
-    (C.OUT_DIR / "finetuned_full_test.json").write_text(json.dumps(full, indent=2))
+    (C.OUT_DIR / f"finetuned{tag}_full_test.json").write_text(json.dumps(full, indent=2))
     print(json.dumps(full, indent=2))
 
 

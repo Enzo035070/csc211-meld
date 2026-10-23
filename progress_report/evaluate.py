@@ -71,7 +71,11 @@ def main():
 
     for name, file, col in [("Deep learning: audio CNN", "dl_predictions.csv", "dl_pred"),
                             ("Deep learning: wav2vec2 frozen", "pretrained_predictions.csv", "pretrained_pred"),
-                            ("Deep learning: wav2vec2 fine-tuned", "finetuned_predictions.csv", "finetuned_pred")]:
+                            ("Deep learning: wav2vec2 fine-tuned", "finetuned_predictions.csv", "finetuned_pred"),
+                            ("Deep learning: WavLM-large frozen", "pretrained_wavlm-large_predictions.csv",
+                             "pretrained_wavlm-large_pred"),
+                            ("Deep learning: WavLM-large fine-tuned", "finetuned_wavlm-large_predictions.csv",
+                             "finetuned_wavlm-large_pred")]:
         if (C.OUT_DIR / file).exists():
             df = df.merge(pd.read_csv(C.OUT_DIR / file)[["item", col]], on="item", how="left")
             approaches[name] = col
