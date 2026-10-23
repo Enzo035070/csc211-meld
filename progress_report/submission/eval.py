@@ -7,8 +7,8 @@ Inputs (in this folder): ground_truth.csv, human_eval.csv, symbolic_eval.csv
   - full test set: every clip in ground_truth.csv (the subset is part of it)
 Primary metric: macro-F1 over anger, joy, neutral and sadness, with a 95% bootstrap interval.
 Secondary, on the human subset only: accuracy and F1 for each emotion.
-Also prints the label mix of both sets, an "always neutral" reference, and the algorithm's confusion matrix
-and per-emotion F1 on the full test set.
+Also prints the label mix of both sets, an "always neutral" reference, the human confusion matrix on the
+subset, and the algorithm's confusion matrix and per-emotion F1 on the full test set.
 """
 from pathlib import Path
 
@@ -72,6 +72,9 @@ def main():
     print("\nMacro-F1 shown with a 95% bootstrap interval (2,000 resamples, seed 211).")
     print(f"Label mix, human evaluation subset: {label_mix(subset['Label'])}")
     print(f"Label mix, full test set:           {label_mix(full['Label'])}")
+
+    print("\nHuman baseline on the human evaluation subset (rows: true label, columns: prediction)")
+    print(pd.crosstab(subset["Label"], subset["Human Prediction"]).reindex(index=LABELS, columns=LABELS, fill_value=0).to_string())
 
     print("\nAlgorithmic approach on the full test set (rows: true label, columns: prediction)")
     print(pd.crosstab(full["Label"], full["Algorithmic Prediction"]).reindex(index=LABELS, columns=LABELS, fill_value=0).to_string())
