@@ -1,0 +1,795 @@
+clip_id,text,label,llm_pred
+dia0_utt0,"Oh my God, he's lost it. He's totally lost it.",sadness,anger
+dia1_utt0,"Or we could go to the bank, close our accounts, and cut them off at the source.",neutral,anger
+dia1_utt1,You're a genius.,joy,joy
+dia1_utt2,"Oh, man, but then we won't be back buddies.",sadness,sadness
+dia1_utt3,Now there's two reasons.,neutral,neutral
+dia1_utt4,Hey. Hey.,neutral,neutral
+dia1_utt5,Hey. Hey.,joy,neutral
+dia1_utt6,"Oh, you guys. Remember that cute client I told you about? I bit him.",neutral,anger
+dia1_utt9,And that's not against your oath?,neutral,neutral
+dia1_utt12,"Well, next time you're massaging him, you should try to distract yourself. Yeah, yeah, yeah. Like when I'm doing something exciting and I don't want to get too...",neutral,anger
+dia1_utt13,"Yeah, yeah, yeah. Like when I'm doing something exciting and I don't want to get too excited.",joy,neutral
+dia1_utt14,"Thank you, Joey.",neutral,neutral
+dia1_utt15,"No, no, thank you.",neutral,neutral
+dia2_utt0,"Hey, Estelle, listen. Well, well, well.",neutral,neutral
+dia2_utt4,You're good at that.,joy,neutral
+dia2_utt5,"Oh well, no harm, no foul.",neutral,neutral
+dia3_utt0,"Okay, you guys free tonight?",neutral,neutral
+dia3_utt1,Ciao.,joy,neutral
+dia4_utt0,Yes? Yes? How can I help you?,neutral,neutral
+dia4_utt1,We were just looking around.,neutral,neutral
+dia4_utt3,"What exactly were you looking for, hmm?",neutral,neutral
+dia4_utt4,"Perhaps, uh, perhaps Dr. Chester Stott's musings on the Smilodon Californicus?",neutral,neutral
+dia4_utt5,Bye.,neutral,neutral
+dia4_utt7,"Um, actually, I find Miriam's views far too progressionist.",neutral,neutral
+dia4_utt8,I find Miriam's views far too progressionist.,neutral,neutral
+dia4_utt10,"Professor here, Ross Geller.",neutral,neutral
+dia4_utt14,"Well, I, uh, I skipped fourth grade.",neutral,neutral
+dia5_utt0,You have no right to tell me you ever had feelings for me.,anger,anger
+dia5_utt2,What? I was doing great with Julie before I found out about you.,anger,anger
+dia5_utt3,"Hey, I was doing great before I found out about you. You think it's easy for me to see you with Julie?",anger,anger
+dia5_utt4,"The point is, I...",anger,neutral
+dia5_utt5,I don't need this right now.,anger,anger
+dia5_utt6,Okay? It's too late. I'm with somebody else. I'm happy. This ship has sailed.,anger,sadness
+dia5_utt7,I'm with somebody else. I'm happy. This ship has sailed.,anger,anger
+dia5_utt8,"All right, fine. Go ahead and you do that, all right, Ross?",anger,neutral
+dia5_utt10,I don't need your stupid shit.,anger,anger
+dia5_utt11,Good!,anger,joy
+dia6_utt0,"You know, it's so romantic to send people off on their honeymoon.",joy,neutral
+dia6_utt2,"Maybe you and I should do something. All in good time, my love.",neutral,joy
+dia6_utt3,All in good time.,neutral,neutral
+dia6_utt5,I left my guitar in their apartment.,sadness,neutral
+dia6_utt6,"Well, you can let me in later, right?",neutral,neutral
+dia6_utt7,"No, I don't have a key. That took mine to give to you.",neutral,neutral
+dia7_utt0,"Wow, looks like we got a lot of good stuff.",joy,joy
+dia7_utt1,"Oh, we did. But my mom got us the greatest gift of all.",joy,joy
+dia7_utt2,A Play-Doh barbershop?,neutral,joy
+dia7_utt3,No. She's going to live with us for eight weeks.,neutral,anger
+dia7_utt5,"Yes, she's going to help us take care of the baby.",joy,joy
+dia7_utt7,"I mean, she's a very nice woman, but there's no way we can take eight weeks of...",anger,neutral
+dia7_utt10,"Hey, roomie!",joy,neutral
+dia8_utt0,"Hey, what'd you decide to do about the movie?",neutral,neutral
+dia8_utt1,I don't know.,neutral,neutral
+dia8_utt2,It's not like it's porn.,neutral,anger
+dia8_utt3,"This is a serious, legitimate movie.",neutral,neutral
+dia8_utt4,And the nudity is really important to the story.,neutral,neutral
+dia8_utt5,That's what you say about porn.,neutral,anger
+dia8_utt6,"You're right. Maybe I shouldn't even go on the call, man.",neutral,sadness
+dia8_utt7,"No, no, you should. A lot of major actors do nude scenes. I mean, the chance to star in a movie? Come on.",joy,joy
+dia8_utt8,That's true.,neutral,neutral
+dia8_utt9,And I am only naked in one scene.,neutral,neutral
+dia8_utt10,"Plus, it sounds right.",neutral,neutral
+dia8_utt11,"great. My character's Catholic, and he falls in love with this Jewish girl.",neutral,neutral
+dia8_utt12,We've run away together and get caught in this big rainstorm?,neutral,joy
+dia8_utt13,So we go into this barn and undress each other and hold each other.,neutral,neutral
+dia8_utt14,although it's really sweet and tender.,joy,joy
+dia9_utt0,What's up?,neutral,neutral
+dia9_utt1,Nothing. Monica and I had a stupid fight.,sadness,sadness
+dia9_utt2,"But you're still moving in together, right? Because my ad came out today.",neutral,neutral
+dia9_utt3,"Wanted female roommate, non-smoker, non-ugly.",joy,anger
+dia9_utt4,Nice.,neutral,neutral
+dia9_utt5,"I just figured, you know, after living with you, it'd be an interesting change of pace to have a female roommate.",neutral,neutral
+dia9_utt6,"You know, someone I could learn from, someone who's different than me.",neutral,joy
+dia9_utt7,"And what's more different than me, a guy who's not 19,",neutral,anger
+dia10_utt0,Where are we going next?,neutral,neutral
+dia10_utt1,"This witness won't return my call, so we're going to see if we can surprise him coming home.",neutral,anger
+dia10_utt3,"Come on, man. This is how you're gonna squeeze the perp's shoes a little bit before he lawyers up?",joy,anger
+dia10_utt4,"It's a witness, not a purpose. No one talks like that.",anger,anger
+dia10_utt6,A what? Like you're Mr. Cop?,anger,anger
+dia10_utt7,"Hey, I'm more cop than you two.",anger,anger
+dia10_utt8,How do you figure that? Below.,neutral,neutral
+dia10_utt9,"I'm in the front seat, okay? I'm Gary's partner.",neutral,neutral
+dia11_utt0,I guess so.,neutral,neutral
+dia11_utt1,"There you go. Thank you. Wait, Rich, where's",neutral,neutral
+dia11_utt4,Rachel Karen Green wears the other earring.,anger,anger
+dia11_utt6,"Oh, I know it's in the apartment, but I definitely lost it.",neutral,neutral
+dia11_utt8,I don't want to tell her to wear her own earrings. These are her earrings.,anger,anger
+dia11_utt10,"No, no. You let me Monica's earrings. I'm not allowed to borrow her stuff.",anger,anger
+dia11_utt12,Because I lose her stuff!,anger,anger
+dia12_utt0,Can I see you for a second?,neutral,neutral
+dia12_utt1,Yeah.,neutral,neutral
+dia12_utt2,What's going on? Chandler's gone.,neutral,sadness
+dia12_utt4,"Oh, my God. Why would you play hide-and-seek with someone you know is a flight risk?",sadness,anger
+dia13_utt0,"Okay, you ready to push again?",neutral,neutral
+dia13_utt1,I already had a baby. Leave me alone.,anger,anger
+dia13_utt2,"Okay, okay, come on, you can do it, you can do it.",joy,neutral
+dia13_utt3,Yeah!,joy,joy
+dia13_utt4,Little Leslie's here. We got another one.,joy,joy
+dia13_utt8,"Come on, little Chandler. It's time to be born. Come on, little Chandler.",joy,joy
+dia13_utt9,He's coming. He's coming. He's coming.,joy,anger
+dia13_utt16,"Okay, keep saying it.",joy,neutral
+dia13_utt17,"You're too late. No, no, no, everything's okay. Everybody's healthy.",neutral,neutral
+dia13_utt18,There's 30 fingers and 30 toes.,joy,joy
+dia13_utt20,Yeah.,joy,neutral
+dia13_utt21,We have our baby.,joy,joy
+dia14_utt1,"Hey, buddy.",neutral,neutral
+dia14_utt2,"It's Bob, actually. Hey, you work up here. Can you tell me where this Chandler Beans office is?",neutral,neutral
+dia14_utt3,"Yeah, yeah, it's right right down Yeah, let me ask you why",neutral,anger
+dia14_utt4,"I want to talk to that bastard, see what his problem is.",anger,anger
+dia14_utt5,"Listen, I'm the reason you can get the job up here.",sadness,neutral
+dia14_utt6,"Toby, don't.",sadness,anger
+dia14_utt8,"Toby, I'm not gonna let you cover for him. Anything you say right now will just get me more upset with Chandler.",anger,anger
+dia15_utt0,"I want me to stay, too. Oh, thank you. Oh, Joey, and look at this crib. It's so cute.",joy,joy
+dia15_utt1,I know. I found it on the street.,joy,neutral
+dia15_utt3,It's in such good condition. Yeah.,neutral,neutral
+dia15_utt5,Oh. Smooth.,neutral,neutral
+dia16_utt0,"Well, I went over to Kyle's last night to pick up a few things, and we got to reminiscing.",neutral,neutral
+dia16_utt1,We talked through most of the night and we realized that the reason we're so angry with each other is because there are still feelings there.,sadness,sadness
+dia16_utt3,We're gonna give it another try.,joy,neutral
+dia16_utt4,What about her whining and her constant need for attention?,anger,anger
+dia16_utt5,I'm going to work on that.,neutral,neutral
+dia16_utt6,"Oh, right, because you're so capable of change.",anger,anger
+dia16_utt7,"You know, he hums when he pees.",anger,anger
+dia16_utt8,I do know.,neutral,neutral
+dia16_utt10,We're so sorry.,sadness,sadness
+dia16_utt11,"That's all right. We don't need you. In fact, hey, I'm over at a ready.",anger,anger
+dia16_utt12,"Yeah, and you know what? I don't even give a tiny rat's ass.",anger,anger
+dia16_utt13,"Yeah, we're gonna go.",neutral,neutral
+dia16_utt14,"I'm sorry. Pheebs, you were right about her.",sadness,sadness
+dia16_utt15,"You know, he hums while he does other stuff, too.",neutral,neutral
+dia16_utt16,"Yeah, we're better off without them.",anger,anger
+dia16_utt17,"And you know, even if they break up again, you better not let him in your sad men's club.",anger,anger
+dia16_utt18,"Divorced men's club. Potato, potato.",sadness,joy
+dia17_utt0,Why isn't that valet back with my Porsche?,anger,anger
+dia17_utt1,Maybe because you've got the keys.,anger,anger
+dia17_utt2,That is totally your fault.,anger,anger
+dia17_utt3,My fault? You threatened the judge.,anger,anger
+dia17_utt4,"Well, you ripped the paper out of the court reporter's machine!",anger,anger
+dia18_utt10,"I'm never going to listen to you again, that's for sure.",anger,anger
+dia18_utt11,"And what harm could it do if, you know, you put your name down?",neutral,neutral
+dia18_utt13,"Well, Rachel's not here!",anger,anger
+dia19_utt0,"Come on, come on.",neutral,anger
+dia19_utt1,"Damn it! Damn it, damn it, damn it!",anger,anger
+dia19_utt3,"This is supposed to be like the greatest day of my life, you know?",anger,sadness
+dia19_utt4,"My son is being born, and I should be in there. You don't sit up stuck in a closet with you.",anger,anger
+dia19_utt5,The woman I love is having a baby today. I've been waiting for this just as much as you have.,anger,joy
+dia19_utt6,"Believe me, no one has.",anger,anger
+dia19_utt7,has been waiting for this as much as I have.,anger,neutral
+dia19_utt8,And you know what the funny thing is?,neutral,neutral
+dia19_utt9,"This day is over. You get to go home with the baby, okay?",anger,joy
+dia19_utt11,You get to be the baby's father.,neutral,anger
+dia19_utt12,Everyone knows who you are.,neutral,anger
+dia19_utt13,"Who am I? There's Father's Day, there's Mother's Day.",anger,neutral
+dia19_utt14,There's no lesbian lover day.,sadness,anger
+dia19_utt15,Every day is lesbian lover day.,neutral,anger
+dia19_utt16,This is so great.,joy,joy
+dia19_utt17,You want to explain that?,neutral,anger
+dia19_utt20,It's not even born yet. It's just...,sadness,sadness
+dia19_utt21,It's just the luckiest baby in the whole world.,joy,joy
+dia19_utt22,"I'm sorry, you were fighting.",sadness,sadness
+dia20_utt0,"Okay, it's a typical New York City apartment. Two girls are just hanging out.",neutral,neutral
+dia20_utt1,"Hi, how are you doing, Kelly? I'm doing just fine.",neutral,neutral
+dia20_utt2,"God, Tiffany, you smell so great.",joy,joy
+dia20_utt3,It's my new perfume. Why don't you come closer where you can really appreciate it?,neutral,anger
+dia21_utt0,"All right, I'll give you this. Mr. Peanut is a better dresser.",neutral,joy
+dia21_utt1,"I mean, he's got the monocle, he's got the top hat.",neutral,joy
+dia21_utt2,Did you know he's gay?,neutral,neutral
+dia21_utt3,I just want to clarify this. Are you outing Mr. Peanut?,neutral,anger
+dia21_utt4,"Chandler? Danielle, hi. Hi, everybody. This is Danielle. Danielle, everybody.",neutral,neutral
+dia21_utt5,Bye.,neutral,neutral
+dia22_utt5,women that she left you for another woman that likes women?,neutral,anger
+dia22_utt6,"A little louder, okay? I think there's a man on the 12th floor in a coma who didn't quite hear you.",anger,anger
+dia22_utt7,Then what?,neutral,neutral
+dia22_utt8,My first time with Carol was...,neutral,sadness
+dia22_utt9,What?,neutral,neutral
+dia22_utt10,It was my first.,neutral,sadness
+dia23_utt0,Where is everybody?,neutral,neutral
+dia23_utt1,"Oh, it's already closed. Chris gave me the keys to lock it. What is wrong?",sadness,anger
+dia23_utt2,"I'm married. I think my marriage is, um, is kind of over. Oh, no. Why?",sadness,sadness
+dia23_utt8,"Hey, do you think that Susan person is her lover?",neutral,anger
+dia23_utt10,I'm sorry.,sadness,sadness
+dia23_utt11,Seven years.,sadness,sadness
+dia23_utt12,"I mean, we've been together seven years. She's the only woman who's ever loved me. She's the only woman I've ever...",sadness,sadness
+dia23_utt13,Ross.,sadness,neutral
+dia24_utt0,"I'll do it. No, you won't.",neutral,anger
+dia24_utt2,"Look, he knows he did a terrible thing, and I believe him. He's sorry. But you got one more apology to make.",sadness,anger
+dia24_utt3,"He's sorry, but you got one more apology to make, all right? You got to apologize to Mary Angela.",neutral,anger
+dia24_utt4,"Okay, absolutely.",joy,neutral
+dia24_utt7,"Cookie, now you can punch him.",anger,anger
+dia25_utt0,"Alright, that's it. I quit.",anger,anger
+dia25_utt2,"Yeah, but this isn't the face of a person who trusts a person.",anger,anger
+dia25_utt3,"Okay, this is the face of a person who, you know, doesn't trust a person.",anger,anger
+dia25_utt4,Sorry sorry Phoebe. It's just well just a little shorter than what we had discussed,sadness,anger
+dia25_utt5,Would you relax? I know what I am doing. This is how he wears it.,anger,anger
+dia26_utt3,You were with Julie? Look...,neutral,anger
+dia26_utt4,"When it started, I was just trying to be nice to her because she was my brother's girlfriend.",neutral,neutral
+dia26_utt5,"And then one thing led to another, and before I knew it, we were...",neutral,neutral
+dia26_utt7,"Wait, we only did it once. It didn't mean anything to me.",sadness,sadness
+dia26_utt8,"Yeah, right? Really? Sure.",anger,neutral
+dia26_utt9,"Rachel, I was thinking of you the whole time.",sadness,joy
+dia26_utt10,"Look, I'm sorry, all right?",sadness,sadness
+dia26_utt11,I never meant for you to find me.,sadness,sadness
+dia26_utt12,"Oh, please! Please! You wanted to get caught!",anger,anger
+dia26_utt13,That is not true!,anger,anger
+dia26_utt14,So you just sort of happened to leave it in here?,anger,anger
+dia26_utt15,Did it ever occur to you that I might just be that stupid?,anger,anger
+dia26_utt16,"Okay, Monica, I just have to know one thing. Did you go with her to Bloomingdale's?",sadness,anger
+dia27_utt1,I can't say.,neutral,neutral
+dia27_utt4,"I can't say, because he's famous.",neutral,neutral
+dia27_utt6,"Phoebe, come on, you have to tell us.",anger,neutral
+dia27_utt7,"Okay, okay. It's James Brolin. James Brolin is the father of my baby.",neutral,neutral
+dia28_utt0,"In this life, Phoebe.",neutral,neutral
+dia28_utt1,"Oh, this life. Oh, okay. No, Chandler's is worse.",sadness,neutral
+dia28_utt2,"Man, it must be so cool remembering stuff like that. I don't have any past life memories.",joy,neutral
+dia28_utt3,"Of course you don't, sweetie. You're brand new.",neutral,joy
+dia28_utt4,I know Monica's worst Thanksgiving.,neutral,anger
+dia28_utt5,"Oh, let's not tell the story.",sadness,neutral
+dia28_utt7,"Oh, no, I know, I know. It's the one where Joey got Monica's turkey stuck on his head.",joy,joy
+dia29_utt0,"Wendy, we had a deal. Yeah, you promised.",anger,anger
+dia29_utt1,Who's that?,neutral,neutral
+dia29_utt2,Wendy Bales. I... I have no waitress.,sadness,anger
+dia29_utt3,That's too bad. Bye-bye.,sadness,neutral
+dia29_utt4,$10 an hour.,neutral,neutral
+dia29_utt6,$12 an hour.,neutral,neutral
+dia29_utt7,"Mon, I wish I could, but I've made plans to walk around.",neutral,neutral
+dia29_utt8,"Well, when you ran out on your wedding, I was there for you.",anger,sadness
+dia29_utt9,"I put a roof over your head, and if that means nothing to you, $20 an hour.",anger,anger
+dia29_utt10,Done.,joy,neutral
+dia30_utt3,Don't worry about me. I'm a robot. I'm just a machine.,sadness,neutral
+dia30_utt4,"No, you're not. Not to me.",anger,sadness
+dia30_utt7,I am extremely talented.,neutral,anger
+dia30_utt8,"Yeah, yeah, you're great. Okay, let's take it from... No, I mean, I was really acting my ass off.",joy,joy
+dia30_utt9,"Okay, let's take it from... No, I mean, I was really acting my ass off.",joy,joy
+dia30_utt10,"I thought I was pretty good, too.",joy,neutral
+dia30_utt11,"Oh, yeah, you're solid. Yeah, you're just, you know, me.",neutral,anger
+dia30_utt12,"You know what? I think that's enough for now. Yeah, I don't want to be over rehearsed.",neutral,neutral
+dia30_utt14,I'll do it without you.,anger,anger
+dia30_utt15,I don't need you or anybody else.,anger,anger
+dia30_utt16,I'm gonna make it on my own!,anger,anger
+dia30_utt17,You'll see! You'll all see!,anger,joy
+dia31_utt0,I can't believe that Ross is gone. It is just so sad.,sadness,sadness
+dia31_utt3,I always remembered him. I'm sure that would mean a lot to him.,neutral,sadness
+dia31_utt4,"And if heaven has a door, I'm sure he's pressing his ear up against it and listening intently.",neutral,sadness
+dia31_utt5,I thought so many times about calling him and asking him out. I guess I really missed my chance.,sadness,sadness
+dia31_utt6,"Oh, you did it!",joy,joy
+dia31_utt7,I'm still alive!,joy,joy
+dia31_utt8,"Cory, I know this is a big surprise for you.",joy,neutral
+dia31_utt9,"It's a long story, but the things you just said really made my day.",joy,joy
+dia31_utt10,"I mean, the fact that you're here means more to me than if this room were filled with people.",joy,joy
+dia31_utt11,You sick freak! Who does that? I can't believe I had a crush on you.,anger,anger
+dia31_utt12,Did you hear that? Corey Weston had a crush on me!,joy,joy
+dia32_utt0,We'll do a quick check.,neutral,neutral
+dia32_utt4,You must be getting a little uncomfortable.,neutral,neutral
+dia32_utt5,"Yeah, just a tad.",neutral,neutral
+dia32_utt6,"About 80% effaced, so you're on your way.",neutral,neutral
+dia32_utt7,It still could last a little while longer.,neutral,neutral
+dia32_utt9,"If you're anxious, there are a few ways to help things along. Do them.",anger,neutral
+dia32_utt10,"Actually, there are things that you can do. Just some home remedies. But in my experience, I've found that some of them are very effective.",neutral,neutral
+dia32_utt11,"Well, we are ready to try anything.",neutral,neutral
+dia32_utt12,Okay. There's a novelty.,neutral,neutral
+dia32_utt13,drink.,neutral,neutral
+dia33_utt0,"What is wrong with Emma? Oh, she misunderstood.",sadness,anger
+dia33_utt1,"What is wrong with Emma? Oh, she misunderstood. She thought she was moving to Tulsa.",neutral,sadness
+dia34_utt0,Anytime you're ready.,neutral,neutral
+dia34_utt1,"Okay. Okay, here we go.",neutral,neutral
+dia34_utt2,"Okay, where am I talking to here? I mean, uh...",neutral,neutral
+dia34_utt3,"Well, there is one way that seems to offer a certain acoustical advantage, but...",neutral,neutral
+dia34_utt4,Just aim for the bump.,neutral,neutral
+dia34_utt5,"Okay. Okay. Okay. Okay, here goes.",neutral,neutral
+dia34_utt8,I feel stupid.,sadness,sadness
+dia34_utt9,"All right, so don't do it. It's fine. You don't have to do it just because Susan does it.",neutral,neutral
+dia34_utt10,"Hello, baby. Hello. Hello.",joy,joy
+dia35_utt0,"Oh, hi. It's Mark.",neutral,neutral
+dia36_utt4,"and get your coat and then I'll put you in a cab, okay?",neutral,neutral
+dia36_utt5,"Oh, wait, wait, wait. You're not going to come with me?",sadness,sadness
+dia37_utt0,Run!,neutral,anger
+dia37_utt10,"Your last two boyfriends, Richard didn't want to have kids, and from the looks of it, now Pete can't.",neutral,anger
+dia38_utt0,"Dude, you don't have to brag. We got nothing here.",anger,anger
+dia39_utt0,Should we tell Rachel there's an empty private room right next door to hers?,neutral,neutral
+dia39_utt1,We could. Or we could have sex in it.,joy,neutral
+dia39_utt2,"Oh, when I think about that, while I remove my pants.",joy,anger
+dia40_utt1,"I thought I was a complete idiot. Hey, I'm with you. He even asked me if I thought you'd go out with him. Oh.",neutral,sadness
+dia40_utt3,What did you say? I said no.,neutral,anger
+dia40_utt6,"Okay, Joey?",anger,neutral
+dia40_utt7,I didn't tell them. I didn't know if you were telling people. This is back when I thought cash was still people.,neutral,anger
+dia40_utt9,"Look, I really don't think that's such a good idea.",sadness,neutral
+dia40_utt10,"Okay, you go do it. I'll come back to that set. I will meet more actors. I'll meet them all. Yep.",joy,anger
+dia41_utt0,"Oh, there you are. I was looking for you before. Joshua's gone, so you and Emily are free to go.",neutral,neutral
+dia41_utt1,It's okay.,neutral,neutral
+dia41_utt2,"She's still in there enjoying her fake party, and it's too late to do any of the stuff I had planned, so...",neutral,sadness
+dia42_utt0,"Oh, I forgot my jacket.",anger,neutral
+dia42_utt1,"Well, you tell him to wait. Okay.",anger,neutral
+dia42_utt2,Wait! Wait! Wait!,neutral,anger
+dia42_utt3,Emily.,neutral,neutral
+dia42_utt4,"Oh, no, no, no. No! No! Emily!",anger,anger
+dia43_utt0,"Call me when you get there, okay? Okay.",neutral,neutral
+dia43_utt1,Okay.,neutral,neutral
+dia44_utt0,I know. You're the guy who wouldn't chip into the handyman.,sadness,anger
+dia44_utt1,Nevermind.,anger,neutral
+dia44_utt2,"No, I actually thought it was really unfair the way everyone reacted. I mean, you had just moved in.",neutral,sadness
+dia44_utt3,Jen. Jen.,neutral,anger
+dia44_utt5,"Sure, that would be nice.",joy,neutral
+dia44_utt6,Um...,neutral,neutral
+dia44_utt7,My number's on there. Give me a call.,joy,neutral
+dia44_utt8,I will give you a call.,neutral,neutral
+dia44_utt11,I forgot my paper.,neutral,neutral
+dia45_utt0,"Here we go. Okay, brace yourself. What?",neutral,anger
+dia45_utt1,Can you brace yourself? What?,neutral,anger
+dia45_utt5,"No, thank you.",neutral,neutral
+dia45_utt6,"No, Rachel never pees in public restrooms.",neutral,neutral
+dia45_utt8,"Oh, you know what? Don't close it. The keys are in there.",neutral,neutral
+dia46_utt0,I promise.,neutral,neutral
+dia46_utt1,"Although, don't feel like you can't visit.",neutral,neutral
+dia46_utt2,"Hey, is Chandler here?",neutral,neutral
+dia46_utt3,"No, no, he's not.",neutral,anger
+dia46_utt6,"I was thinking about that, and I think the best way would be to not.",neutral,neutral
+dia46_utt7,"No, you can't keep this to yourself. If you know about this, you have to tell him.",neutral,anger
+dia46_utt9,"Well, you could wait till I go to the dentist. Maybe I'll kill him.",neutral,anger
+dia47_utt0,"Hi, what are you doing here?",neutral,neutral
+dia47_utt1,"I was just wondering, when you and I split up, did you get the tape that was half the last episode of Magic?",neutral,anger
+dia47_utt2,But now it's Susan and me in Mexico and the hostage is coming home.,neutral,neutral
+dia47_utt3,Who's mad?,neutral,anger
+dia47_utt4,He's sleeping.,neutral,neutral
+dia47_utt6,"Yeah, actually, Susan's gonna be here any minute. It's kind of an anniversary. Oh.",joy,sadness
+dia47_utt8,Different kind of anniversary.,neutral,neutral
+dia47_utt10,"So, anyway...",neutral,neutral
+dia48_utt0,A hat! Yes! We need a hat! Where are we gonna find a tiny little hat?,neutral,joy
+dia48_utt1,"Oh, oh, oh, get ready, day bear.",joy,joy
+dia48_utt2,"I guess he'll know what to do. Oh, my God, you're a genius!",joy,joy
+dia48_utt4,"Give it, give it.",neutral,anger
+dia48_utt5,Give it to me.,neutral,anger
+dia48_utt7,"Oh, it's just like a bloodbath in here today.",sadness,anger
+dia49_utt0,"Oh, please. This is so your fault. How? How is this my fault?",anger,anger
+dia49_utt2,Carol never threw me out of a room before you came along. Yeah?,anger,anger
+dia49_utt3,"Well, there's a lot of things Carol never did before I came along.",anger,anger
+dia49_utt6,"I'm threatened by you? That's it, get in here!",anger,anger
+dia49_utt7,"That's it, get in here! Come on!",anger,anger
+dia49_utt8,Come on.,neutral,neutral
+dia49_utt9,"Oh my god, you guys! I don't believe you!",anger,joy
+dia49_utt10,"There are children coming into the world in this very building, and your negative fighting noises are not the first thing they should be hearing.",anger,anger
+dia49_utt11,So just stop all the yelling! Just stop it!,anger,anger
+dia49_utt12,"Yes, Susan.",neutral,neutral
+dia49_utt13,Don't make me do this again. I don't like my voice like this.,anger,anger
+dia49_utt14,"Okay, who wants to hear something ironic?",neutral,neutral
+dia50_utt2,Son of a bitch!,anger,anger
+dia50_utt3,"Okay, maybe ask this guy.",neutral,neutral
+dia51_utt0,"Oh, did I not mention? Carl is a guy I hired to be my identical twin for a medical research project.",neutral,neutral
+dia51_utt1,"You know, sometimes the good ideas are just right in front of you, aren't they?",joy,neutral
+dia51_utt2,"I know it sounds crazy, but I think it might work, you know? But the only problem is, Carl's acting is...",neutral,anger
+dia51_utt3,The only problem?,neutral,neutral
+dia51_utt4,"Yeah, he's the reason I didn't get that big Minute Maid commercial a couple years ago, remember?",neutral,anger
+dia51_utt5,"Hey, can I get a little piece of that cake?",neutral,joy
+dia51_utt6,Pizza! We like pizza! Get out!,anger,anger
+dia52_utt0,"Hey, Monica, there's a customer who wants to compliment the chef. Shall I let him in?",neutral,neutral
+dia52_utt1,"Sure, I love this part.",joy,joy
+dia52_utt2,Come on in. Hi.,neutral,neutral
+dia53_utt0,"Really? In the moment. I really wanted to kiss you, too. In the moment.",joy,joy
+dia53_utt1,In the moment.,neutral,neutral
+dia53_utt2,"But only in the moment, yeah. So, do you, uh... want to kiss again?",joy,joy
+dia53_utt3,Sure. New Year's Eve is only two weeks away. Can you wait?,neutral,anger
+dia53_utt4,No.,neutral,neutral
+dia53_utt5,Me neither.,neutral,neutral
+dia53_utt6,Three.,neutral,neutral
+dia53_utt7,"Joey, you don't have to count down every time we kiss.",joy,anger
+dia53_utt8,Hugged? Okay. Except that I sort of felt like I needed a couple seconds to get ready.,joy,neutral
+dia54_utt3,"Well, see, you took mine. Chandler, what about you?",neutral,anger
+dia54_utt4,"where I'm nipping it for a day, I'd make myself omnipotent forever.",neutral,anger
+dia54_utt6,"Hey, Joey.",neutral,neutral
+dia54_utt7,"Hey, Joey, what would you do if you were omnipotent?",neutral,neutral
+dia54_utt8,Probably kill myself.,sadness,sadness
+dia54_utt10,"Hey, if little Joey's dead, then I got no reason to live.",sadness,sadness
+dia54_utt12,You are?,neutral,neutral
+dia55_utt0,"Joey, I'm so sorry.",sadness,sadness
+dia56_utt0,"I'm sorry. Joey, on stage.",anger,sadness
+dia56_utt1,"Oh, can you at least stay to the end of the play?",sadness,neutral
+dia56_utt2,"I mean, I'll go to the airport with you. I want to say goodbye.",sadness,sadness
+dia56_utt3,"Where are you, Vic?",neutral,neutral
+dia56_utt4,I've got to go.,sadness,neutral
+dia56_utt5,I'm back.,anger,neutral
+dia56_utt6,In a minute!,anger,neutral
+dia56_utt7,"So this is it, Victor?",sadness,neutral
+dia56_utt8,"Yeah, I guess it is.",sadness,neutral
+dia56_utt9,"Listen, I, uh... I gotta say goodbye, and I gotta say it quick, because this is killing me.",sadness,sadness
+dia56_utt10,One thing you gotta know is that I will never forget you.,sadness,sadness
+dia56_utt11,"But you got things you have to do now, and so do I.",sadness,neutral
+dia56_utt13,"But when I return, 200 years from now, you'll be long gone.",sadness,sadness
+dia56_utt14,But I won't have aged at all.,neutral,neutral
+dia56_utt16,"So long, Vic!",sadness,neutral
+dia57_utt0,No way. Most romantic song ever was The Way We Were.,neutral,joy
+dia57_utt1,"See, I think the one that Elton John wrote for that guy on Who's the Boss?",neutral,neutral
+dia57_utt2,"What song was that, Pheebs?",neutral,neutral
+dia57_utt3,"Hi, Monica. Hi, Mom.",joy,neutral
+dia57_utt7,Has she slept at all? Nope.,neutral,neutral
+dia57_utt8,"No, it's been three nights in a row.",neutral,anger
+dia57_utt9,"Yeah, she finally stopped crying yesterday, but then she found one of Richard's cigar butts out on the terrace.",neutral,sadness
+dia57_utt10,"Oh, okay, that explains it. I got a call at 2 in the morning.",neutral,neutral
+dia57_utt11,"Oh, okay, that explains it. I got a call at 2 in the morning, and all I could hear was like this high squeaky sound, so I thought, oh, okay, so it's like a mouse or a possum.",neutral,neutral
+dia57_utt12,"Then I realized, like, okay, where would a mouse or a possum get the money to make the phone call?",joy,anger
+dia58_utt0,"So, uh, man, are you gonna go see the play with me tonight?",neutral,neutral
+dia58_utt2,"Yeah, I know. No, no, no.",neutral,anger
+dia58_utt5,"Hey. Hey, Mom. Want some pancakes? You made pancakes?",joy,joy
+dia58_utt7,Yep. Grab a plate.,joy,neutral
+dia58_utt8,"No, no, stay right there. Getting closer.",neutral,anger
+dia58_utt9,"Okay, okay, but don't worry because we also have cereals, muffins, waffles, and...",neutral,neutral
+dia58_utt10,"Listen, also, we're watching the game here Saturday night if people want to come over.",neutral,neutral
+dia58_utt11,"Oh, yeah.",joy,neutral
+dia59_utt0,if the foxhole was lined with sandwiches.,neutral,neutral
+dia59_utt1,"Yeah, hero sandwiches.",neutral,neutral
+dia59_utt2,"Well, you all know that I am a pacifist, so I am not interested in war in any way.",neutral,neutral
+dia59_utt3,"But you know what? When the revolution comes, I will have to destroy you all.",neutral,anger
+dia59_utt4,Not YouTube.,neutral,anger
+dia60_utt2,"Look, you have done enough, okay? You have to stop this now.",anger,anger
+dia60_utt3,"I will, but not tonight. For dinner music, I thought we could listen to that tape that you made me.",joy,anger
+dia60_utt4,"Oh, the mix tape?",neutral,joy
+dia60_utt5,"Well,",joy,neutral
+dia60_utt6,You are just the sweetest.,joy,joy
+dia61_utt1,Hey!,joy,neutral
+dia61_utt2,That's what I'm doing tonight. What?,neutral,neutral
+dia61_utt3,What?,neutral,neutral
+dia61_utt4,I'm checking out the restaurant with Pete.,neutral,neutral
+dia61_utt5,"Monica, I am so excited for you.",joy,joy
+dia62_utt0,"So, honey, this threesome thing, I mean, how are we even going to start to find out?",neutral,anger
+dia62_utt1,"Actually, I've been making a list of all the women I know who might be into doing this.",joy,anger
+dia62_utt3,"Yeah. Oh, and I know Gil Rosten is in there twice, but she is so...",neutral,anger
+dia62_utt4,"Oh, I know, huh? You know, just talking about it is getting me kind of...",neutral,sadness
+dia62_utt5,"Oh, me too. Yeah? Well, I...",neutral,neutral
+dia63_utt0,And then we could have gone from the ceremony to the reception with you in the sidecar.,joy,joy
+dia63_utt1,It just wouldn't have been feasible.,neutral,neutral
+dia63_utt2,But having a dove place the ring on your finger would have been no problem.,anger,anger
+dia63_utt3,It was really fun being married to you tonight.,joy,joy
+dia63_utt4,And it was the easiest 400 bucks I ever made.,joy,neutral
+dia63_utt5,"Hey, Ross, can I ask you something?",sadness,neutral
+dia63_utt7,That proposal at the planetarium?,neutral,joy
+dia63_utt8,"I know, I know. It was stupid.",sadness,sadness
+dia63_utt10,With the lilies and the song and the stars?,joy,joy
+dia63_utt11,It was... It was really wonderful.,joy,joy
+dia63_utt13,"Uh, well, actually, I thought about it when we were going out.",neutral,sadness
+dia63_utt14,That's how I imagined I would ask you to marry me.,neutral,joy
+dia63_utt15,"Oh, that would have been very hard to say no to.",neutral,joy
+dia63_utt17,Okay.,neutral,neutral
+dia63_utt18,"Uh, even if the sidecar had a windscreen so your hair wouldn't get messed up,",neutral,neutral
+dia63_utt20,That's all I'm asking.,neutral,neutral
+dia64_utt1,"Actually, I didn't eat mine. It's still in the bathroom.",joy,anger
+dia64_utt2,"No, it isn't. I ain't, Dad.",neutral,anger
+dia64_utt3,And we left ours in Monica's bedroom.,neutral,neutral
+dia64_utt4,"Nope, got it, and got yours too.",neutral,anger
+dia65_utt0,And that's why I'm so glad there's no problem.,joy,neutral
+dia65_utt1,"It's fine. Actually, I'm on the hiring committee, so there'll be at least one friendly friend.",neutral,joy
+dia65_utt2,"Oh, that's great.",joy,neutral
+dia65_utt3,"Do you know, Junior Miss is where I started. I had to sleep with the ugliest guy to get that job.",neutral,sadness
+dia65_utt5,No!,joy,anger
+dia65_utt6,Yeah.,neutral,neutral
+dia65_utt7,"I mean, no, no, no, no, no, no, no, no. Don't you worry, I'm sure with your qualifications you won't need to sleep with some guy to get the job done.",neutral,anger
+dia65_utt8,"Although, I might need some convincing.",neutral,neutral
+dia65_utt10,"God, I feel wild today.",joy,joy
+dia66_utt1,"Yeah, but maybe it's not what we think. Maybe it's, tell Monica I'm sorry I drank the last of the milk.",neutral,neutral
+dia66_utt2,"Or maybe he was writing to tell her that he's changed his name. You know, tell Monica I'm sorry.",neutral,sadness
+dia66_utt4,"Oh, God, isn't it possible that sorry is sitting in there right now?",anger,sadness
+dia66_utt5,"Okay, Phoebe, I think Ross is right. What are we going to do?",sadness,neutral
+dia66_utt6,"Okay, I'm just going to have to go find him and bring him back.",neutral,anger
+dia66_utt8,"You make sure Monica does not find out, okay?",neutral,anger
+dia66_utt11,I will find him.,neutral,anger
+dia67_utt0,Hey.,joy,neutral
+dia67_utt2,"Hey, do you guys know any cute guys?",neutral,neutral
+dia67_utt3,"Well, of course I do. My good friend Joey over here.",joy,joy
+dia67_utt4,"I'm sorry. Thank you, Chandler.",joy,sadness
+dia67_utt5,"Anyway, there's this big charity ball this weekend, and Ralph Lauren bought a table, so I kind of have to go.",neutral,neutral
+dia67_utt6,What's the charity?,neutral,neutral
+dia67_utt7,"I don't know. Something, either trees or disease. Ralph mumbles a lot. Does Ralph mumble?",neutral,neutral
+dia67_utt8,"Ralph mumbles a lot. Does Ralph mumble when you're not paying attention? Yeah, it's weird.",neutral,neutral
+dia67_utt10,"Well, what kind of guy are you looking for?",neutral,neutral
+dia68_utt0,Hey.,joy,neutral
+dia68_utt1,"Hey, what are you guys doing later?",neutral,neutral
+dia68_utt2,"Oh, Rachel and I have appointments to get our hair cut.",neutral,neutral
+dia68_utt4,I want to see what he wants first.,neutral,neutral
+dia68_utt5,I just found out Elizabeth's dad wants to meet me.,sadness,neutral
+dia68_utt8,"It would really help me out if you guys could be here to kind of make me look good. Oh, of course.",sadness,neutral
+dia68_utt9,"Make me look good. Oh, of course you'll be here. Thanks.",joy,neutral
+dia68_utt10,Thanks.,joy,neutral
+dia68_utt11,You know how tough those parent-teacher conferences can be?,neutral,neutral
+dia69_utt0,Hi. How are you doing?,joy,neutral
+dia69_utt1,I'm okay. I gotta go down to the police station and look at mug shots.,sadness,sadness
+dia69_utt2,"Thanks for having me over, you guys.",neutral,neutral
+dia69_utt3,"Tag, you're going?",neutral,neutral
+dia69_utt4,"Thanks for having me over, you guys. Tag, you're going?",joy,neutral
+dia69_utt5,We didn't even get a chance to talk.,neutral,sadness
+dia69_utt6,So where did you say you're from again?,neutral,neutral
+dia69_utt8,"Ah, what good are you?",neutral,anger
+dia69_utt9,"Look, I think we should talk about what happened on the terrace.",neutral,neutral
+dia69_utt10,Okay.,neutral,neutral
+dia69_utt11,I never should have said what I said.,sadness,sadness
+dia69_utt13,It just doesn't matter how I feel.,sadness,sadness
+dia69_utt15,I'm not.,neutral,neutral
+dia69_utt16,"Oh, God, I knew it. I freaked you out. No, you didn't.",sadness,neutral
+dia69_utt17,"No, you didn't. The only thing that freaked me out was you saying that nothing could ever happen between us.",sadness,sadness
+dia69_utt19,Yeah. So please don't fire me for doing this.,sadness,sadness
+dia70_utt0,"Get him! Get him! Get him! Yes! You're not laughing now, are you, pal?",anger,anger
+dia70_utt1,That's why you need a bunch of toothless guys hitting each other with sticks.,neutral,anger
+dia70_utt2,Pass it. Pass it.,joy,anger
+dia70_utt4,Shoot it! Shoot it! Shoot it! Shoot it!,joy,anger
+dia71_utt0,I am so psyched I kept this chair for myself.,joy,joy
+dia71_utt1,"Yeah, me too.",neutral,neutral
+dia71_utt4,You can hook it up to your TV and you get radio.,joy,neutral
+dia71_utt5,That chair heals itself.,neutral,neutral
+dia72_utt0,"Tiger. Dragon. Iceberg. Joseph, did you even study at all last night?",anger,anger
+dia72_utt1,"Yes, yes I did.",sadness,neutral
+dia72_utt2,Then do iceberg.,anger,anger
+dia72_utt4,Jean Sharp.,neutral,neutral
+dia72_utt6,"No, but you're questioning my method.",anger,anger
+dia72_utt7,"I'm not questioning it, Phoebe. I'm saying it's stupid. What?",anger,anger
+dia72_utt8,Thank you.,neutral,neutral
+dia72_utt9,"You know, none of my other students thought I was stupid.",anger,anger
+dia72_utt10,Your other student was you!,anger,neutral
+dia72_utt11,"Yeah, well, you know, maybe you just need to try a little harder.",anger,anger
+dia72_utt12,Maybe I need to try a real teacher.,anger,anger
+dia72_utt14,"Here, Andy Cooper, he teaches",anger,neutral
+dia72_utt15,"Right here, here. Andy Cooper. He teaches guitar. And look, ooh, there's a nice picture of him with the little kid.",neutral,neutral
+dia72_utt16,"Fine! You go learn from your qualified instructor. But don't come crying to me when everyone is sick and tired of hearing you play bad, bad Leroy Brown.",anger,anger
+dia72_utt17,That is man the whole damn town.,neutral,anger
+dia72_utt18,"Oh, fine, take his side!",anger,anger
+dia73_utt0,"And shame on you. You should know better. Joey needs to work. Now, come on. Hey.",anger,anger
+dia73_utt1,Hey.,anger,neutral
+dia73_utt2,"No, you can have this back when the five pages are done.",anger,neutral
+dia74_utt2,"Hi. Um, I think there's something that we really need to talk about.",joy,neutral
+dia74_utt5,"Yeah. And to save you from any embarrassment, I think maybe I should talk first.",neutral,neutral
+dia74_utt6,Okay. Okay.,neutral,neutral
+dia74_utt13,You know what?,neutral,neutral
+dia74_utt14,"If you want to, we can do it one more time.",neutral,neutral
+dia74_utt15,"I mean, I'd be okay with that.",neutral,neutral
+dia74_utt16,"In fact, I have some time right now. Okay.",neutral,neutral
+dia74_utt17,You know what? Can I talk now?,joy,anger
+dia74_utt18,"Oh, sure. Okay.",neutral,neutral
+dia75_utt0,We should definitely play football more often. Maybe there's like a league we could join or something. Isn't there like a national football league?,neutral,neutral
+dia76_utt0,Yeah.,joy,neutral
+dia76_utt4,"Okay, well, you know when you're in bed with a woman?",joy,neutral
+dia76_utt5,Hmm.,neutral,neutral
+dia76_utt6,"And, uh... You know, you're fooling around with her.",joy,anger
+dia76_utt7,"And you get all these, like, mental images in your brain, you know, like, uh, Elle McPherson or, uh, that girl at the Xerox.",joy,neutral
+dia76_utt8,"With the belly button raised? Oh, my.",joy,joy
+dia76_utt9,And then all of a sudden your mom pops in your head,anger,neutral
+dia76_utt10,"And you're like, mom, get out of here.",anger,anger
+dia76_utt11,"You know, but of course, like, after that, you can't possibly think of anything else, and you can't, you know, stop what you're doing, so it's kind of like you're...",anger,neutral
+dia76_utt12,"else and you can't, you know, stop what you're doing so it's kind of like you're... you know.",neutral,neutral
+dia76_utt15,You said... I said shit.,neutral,anger
+dia76_utt16,Not scare.,neutral,neutral
+dia77_utt2,"Look at Emma. I just can't decide who she looks more like, you or Rachel.",neutral,joy
+dia77_utt3,What are you kidding? She's gorgeous. It's all Rachel.,joy,anger
+dia77_utt4,"I'm sorry. For the last time, why aren't you two together again?",neutral,sadness
+dia77_utt6,"I know, I know, because you're not in that place.",neutral,anger
+dia77_utt7,"Which would be fine, except you totally are.",neutral,anger
+dia77_utt8,"It's it's complicated, okay",sadness,neutral
+dia77_utt9,"Yeah, that's true. You love her, you always have. You have a child together. There's no right answer.",neutral,sadness
+dia77_utt10,We've been together.,sadness,sadness
+dia77_utt11,"Okay, and then apart.",neutral,neutral
+dia77_utt12,"and then together, and then apart, and now we have a baby.",sadness,joy
+dia77_utt13,"It's just, if we got together again and it didn't work out, I could never do that to Emma.",sadness,sadness
+dia77_utt14,"I mean, she came into this world thinking everything. Oh, that's now me.",sadness,joy
+dia77_utt15,"What, did they put something in the water in this place?",neutral,anger
+dia77_utt16,Since Rachel and we're doing we're doing really well right now,sadness,joy
+dia77_utt17,"I know, I know, I know. I know, and if you try to make it more, you might wreck it.",neutral,neutral
+dia77_utt18,"Yeah, exactly.",neutral,neutral
+dia77_utt19,Or you might get everything you wanted since you were 15.,neutral,joy
+dia78_utt0,"God, I forgot how much I love driving.",joy,joy
+dia78_utt1,"You don't have a valid driver's license? Okay, that is a pullover right now.",neutral,anger
+dia78_utt2,"Ross, you're so tense. You've just got to relax, okay? Just need to relax, all right? Just need to relax.",neutral,anger
+dia78_utt3,What are you cooking? Are you okay? That's not funny. Just stop horsing around.,anger,anger
+dia78_utt4,I am not horsing around.,joy,anger
+dia78_utt6,"Okay, stay calm. Nothing's going to happen to you. You are not in that much trouble.",neutral,neutral
+dia78_utt8,I was talking to myself. You're going down.,anger,anger
+dia79_utt0,"Hey, honey. I missed you today.",joy,joy
+dia79_utt2,What do you want to do tonight?,neutral,neutral
+dia79_utt3,"Oh, well, maybe we could...",neutral,neutral
+dia79_utt4,"Okay, trying to turn me on by making a mess?",joy,anger
+dia79_utt5,Know your audience.,joy,neutral
+dia79_utt6,"Besides, tomorrow we're doing those fertility tests. And until then, you need to keep your tadpoles in the tank.",neutral,anger
+dia79_utt7,You really need to take those tests.,sadness,neutral
+dia79_utt8,"Honey, we've been trying to have a baby for over a year.",neutral,sadness
+dia79_utt9,I just think it's a good idea to find out if everything's okay. Just a few routine tests. But I don't want to do it in a cup.,neutral,neutral
+dia79_utt10,Just a few routine tests. But I don't want to do it in a cup.,sadness,neutral
+dia80_utt0,"Hi. Hi, Max. Hey, do you know everybody?",neutral,neutral
+dia80_utt1,No. Have you seen David?,neutral,neutral
+dia80_utt2,"No, no, he has a family.",neutral,sadness
+dia80_utt3,"If you see him, tell him to pack his bags. We are going to Minsk.",neutral,anger
+dia80_utt5,Minsk. It's in Russia.,neutral,neutral
+dia80_utt6,I know where Minsky is.,neutral,anger
+dia80_utt7,"We got the grant. Three years, all expenses paid.",joy,joy
+dia80_utt8,So when do you leave?,neutral,neutral
+dia80_utt9,January 1st.,neutral,neutral
+dia81_utt0,"You wanted to see me, Professor Gellar?",joy,neutral
+dia81_utt1,"Yes, yes, please come in.",neutral,neutral
+dia81_utt2,"Ooh, ooh.",joy,joy
+dia82_utt0,Pretty great. Except they did get a little attitude from the robot.,joy,joy
+dia82_utt1,those robots. They're supposed to be our faithful servants.,anger,anger
+dia82_utt2,"Anyway, it wasn't the robot. It was the guy who controls us.",neutral,neutral
+dia82_utt3,"Yeah, he doesn't like me. He had the cheese knock over the sandwich",anger,anger
+dia82_utt5,You had the cheese knock over the sandwich table right when I was reaching for one. Oh.,anger,anger
+dia82_utt7,So why don't you just get him fired?,neutral,anger
+dia82_utt8,"I may have to. I hate to do it, but I'm the star.",anger,anger
+dia82_utt10,There's a limit to how many sandwiches I can eat off the floor.,neutral,anger
+dia82_utt11,Excuse me.,neutral,neutral
+dia82_utt12,Joey Tribbiani.,neutral,neutral
+dia82_utt13,Joe! I'm glad I found you. I got an audition for you.,joy,joy
+dia82_utt15,"The thing is, it's kind of on the QT.",neutral,neutral
+dia82_utt16,The actor who has the part doesn't know he might be fired.,neutral,neutral
+dia82_utt17,"It's a lead in a series, Mac and Cheese.",neutral,neutral
+dia82_utt18,I'm the lead in mac and cheese.,anger,joy
+dia83_utt0,"Oh, good God. If you want a baby so bad, just go steal it.",anger,anger
+dia83_utt2,I'm not crazy about babies. I'm crazy about us.,joy,joy
+dia83_utt4,We've always talked about having babies someday. I'm not saying it has to be right now.,neutral,neutral
+dia83_utt5,"Yeah, but I'm starting to think that we can handle it. We're good.",neutral,joy
+dia83_utt6,Yeah.,neutral,neutral
+dia83_utt7,We're really good.,joy,joy
+dia84_utt2,"He said nice to meet you Glenda Well, obviously I couldn't give him my real name",neutral,neutral
+dia84_utt4,"Come on, you saw the way he ran at it.",sadness,anger
+dia84_utt5,"What do you think, he's gonna stick around and talk to the daughter he abandoned?",sadness,anger
+dia84_utt6,"What did you say to him? Well, I said...",neutral,neutral
+dia84_utt7,I told him that I was the executor person of Francis' will and that I needed to talk to him. So I'm going to meet him at the coffee house later.,neutral,neutral
+dia85_utt0,"Yeah, sure.",neutral,neutral
+dia85_utt1,"Okay, in about ten seconds, you're gonna see him kiss me.",joy,anger
+dia85_utt2,"And in about five seconds, you're going to see why.",neutral,anger
+dia85_utt3,"Ross, did I ever tell you about the time that I went backpacking through Western Europe?",neutral,neutral
+dia85_utt4,"Okay, get ready to see some begging.",joy,anger
+dia85_utt7,Thank you.,joy,neutral
+dia85_utt9,You use the Europe story.,joy,anger
+dia85_utt10,That's the magic story you use when you want to have sex.,anger,anger
+dia85_utt12,I,neutral,neutral
+dia85_utt13,I heard it from my friend Irene who heard it from some guy.,neutral,neutral
+dia85_utt15,"No, no. She told me that his name was Ken Adams.",neutral,anger
+dia86_utt0,How we doing? You guys ready?,neutral,neutral
+dia86_utt1,So Mom already called this morning to remind me not to wear my ear up. Did you know my ears were not my best feature?,neutral,sadness
+dia86_utt2,Some days it's all I can think about.,neutral,sadness
+dia86_utt3,Hi. I'm sorry I'm late. I couldn't find my bearings.,neutral,neutral
+dia87_utt1,"OK, fine.",neutral,neutral
+dia87_utt2,I just have one question for you.,neutral,neutral
+dia87_utt3,"When we exit, should we walk or run or prance or stroll?",neutral,joy
+dia87_utt4,"Stop it, stop it! He talks slow, but he might pee fast. Okay, let's move.",joy,anger
+dia88_utt1,"Well, um, Alexandra's... Oh, it hasn't ended.",neutral,neutral
+dia88_utt3,"Hey, don't get upset.",sadness,neutral
+dia88_utt4,"Okay. Oh, too late. I'm leaving. Come on, Chandler. Let's go.",anger,anger
+dia88_utt5,"Well, I thought I'd... Yeah, what the hell?",neutral,anger
+dia89_utt1,"Oh, that's good. Maybe he'll hear you and pull the cord.",anger,anger
+dia89_utt3,Are you sure he didn't break it? Because it really hurt.,neutral,anger
+dia89_utt4,"No, it's just a good bone bruise. And right here is the puncture wound from your wrist.",neutral,sadness
+dia89_utt5,I'm sorry. I'm really sorry.,sadness,sadness
+dia89_utt8,"Sorry. Hey, hey, I got my asses back.",joy,joy
+dia89_utt9,which we can celebrate later.,neutral,neutral
+dia89_utt10,Sorry. Sorry.,neutral,sadness
+dia90_utt0,"Okay, Paolo, why don't you just go get dressed and you be on your way, okay? Okay. Bye-bye.",joy,anger
+dia90_utt1,"Rachel, how did this happen?",neutral,anger
+dia90_utt3,Where?,neutral,neutral
+dia90_utt4,Where? At his apartment. Is this juice?,neutral,neutral
+dia90_utt5,"Whoa, whoa. And the fact that you dumped him because he hit on Phoebe?",anger,anger
+dia90_utt6,"Oh, God, I know I'm pathetic. I'm a loser.",sadness,sadness
+dia91_utt1,It's breast milk!,neutral,anger
+dia91_utt2,Oh.,neutral,neutral
+dia91_utt3,"Baby, that is juice squeezed from a person.",neutral,anger
+dia91_utt4,"What is the big deal? No, no!",anger,anger
+dia91_utt7,You won't even taste it?,neutral,neutral
+dia91_utt9,"And if you just pretend that it's milk,",neutral,neutral
+dia92_utt2,"Oh, sure. Oh, sure.",joy,neutral
+dia92_utt8,"Oh, my God!",anger,neutral
+dia92_utt9,"Oh, my God. Well, if they've ripped off our table, ours must be worth much more than one in fifty dollars.",anger,anger
+dia92_utt11,"Of course not. It smells like wine, which you spilled. And thanks for wrecking my sheep, by the way.",anger,anger
+dia93_utt0,How is she?,sadness,neutral
+dia93_utt1,"It's too soon to tell. She's resting, which is a good sign.",neutral,neutral
+dia93_utt2,"How's the hair? I'm not gonna lie to you, Robert.",neutral,neutral
+dia93_utt3,"How's the hair? I'm not gonna lie to you, Ross. It doesn't look good.",sadness,anger
+dia93_utt4,I put a clip on one side which seems to have stopped the curling.,neutral,neutral
+dia93_utt5,"Well, can we see you?",neutral,neutral
+dia93_utt6,"Your hair looks too good. I think it would upset her. Ross, why don't you come on in?",sadness,neutral
+dia93_utt7,How you doing? I'm okay.,sadness,neutral
+dia94_utt0,"Of course, the packaging does appeal to grown-ups and kids alike.",neutral,neutral
+dia94_utt1,"Ross, you're being silly. I've tried it. It's no big deal. Come on, just taste it.",joy,neutral
+dia94_utt3,It doesn't taste bad,neutral,neutral
+dia94_utt4,"Yeah, it tastes kind of sweet, sort of like...",neutral,neutral
+dia94_utt5,Like what? Cantaloupe juice.,joy,neutral
+dia94_utt6,Exactly.,neutral,neutral
+dia94_utt8,Uh-huh.,neutral,neutral
+dia94_utt9,"Oh, you've tasted it.",anger,anger
+dia94_utt10,"You can keep saying it, but it won't stop being true.",neutral,anger
+dia94_utt11,Give me the bottle.,anger,anger
+dia95_utt0,Still don't get why Greg and Ginny would give us a fake number.,anger,anger
+dia95_utt1,"You know, if they knew what they were doing, they probably didn't give you real names either. Okay.",neutral,neutral
+dia95_utt2,"Maybe people give out fake numbers, but they don't give out fake names.",anger,anger
+dia95_utt3,"Oh, yeah? Hi, Ken Adams. Nice to meet you.",neutral,neutral
+dia95_utt4,Regina Fulangi.,neutral,neutral
+dia95_utt6,Although you did tell an awful lot of jokes.,anger,neutral
+dia95_utt8,Joe Toad.,anger,anger
+dia95_utt9,"Well, maybe it was all of your questions.",neutral,anger
+dia95_utt10,What about my question?,neutral,neutral
+dia96_utt0,"Oh, I'm sorry. It's just my foot itches like crazy.",neutral,neutral
+dia96_utt1,"Oh, okay.",neutral,neutral
+dia96_utt3,"Relax, it's not like we're forking.",joy,neutral
+dia97_utt0,Look at it. Oh. Wallpaper's a little faded. That's okay. Carpet's a little loose. Hardwood floors!,joy,joy
+dia97_utt2,Oh!,neutral,joy
+dia97_utt3,"Oh, Monica! It's so beautiful! I know!",joy,joy
+dia97_utt4,I know!,joy,joy
+dia97_utt5,"So I'm here, ready to play.",joy,neutral
+dia97_utt6,Okay.,neutral,neutral
+dia97_utt7,"I brought a bunch of stuff for the house, so check it out. Ha ha.",joy,joy
+dia97_utt9,That's a dog. Every house should have a dog.,joy,joy
+dia97_utt11,"Well, maybe it's so big because the house was built on radioactive waste.",joy,anger
+dia97_utt13,"No. No, that's the ghost for the attic.",neutral,anger
+dia97_utt15,But you've got one. Because the house is sitting on an ancient Indian burial ground.,neutral,anger
+dia97_utt17,"Okay, obviously you don't know much about the U.S. government.",neutral,anger
+dia97_utt20,I need to talk to you.,joy,neutral
+dia97_utt21,Sure. What's up?,neutral,neutral
+dia98_utt0,"All right, I just got changed in 30 seconds so you could be alone with him. You better go for it. Please, I'm not going for anything.",anger,anger
+dia98_utt2,"If you don't, I will.",anger,anger
+dia98_utt3,Please go.,joy,neutral
+dia99_utt0,"Hey guys, guys, did you see my new china cabinet?",joy,neutral
+dia99_utt1,Uh-huh.,neutral,neutral
+dia99_utt2,"Watch, watch.",joy,neutral
+dia99_utt4,And? And?,joy,neutral
+dia99_utt7,"Oh, okay. How did it go? Tell me everything.",neutral,neutral
+dia99_utt8,"Well, the movie was great, dinner was great, and there's nothing like a cool, crisp New York evening.",neutral,joy
+dia100_utt0,as my lawful husband. Do you take Joanie as your wife?,neutral,neutral
+dia101_utt0,"I'm sorry, was that another joke? Was that another question?",sadness,anger
+dia102_utt0,You've got Carol the Moor.,neutral,anger
+dia102_utt1,Oh.,neutral,neutral
+dia103_utt0,She's clearly an Emma.,neutral,neutral
+dia103_utt1,"Oh, honey, but you love that name.",sadness,joy
+dia103_utt2,"Yeah, but I love you more.",joy,joy
+dia103_utt3,"Besides, you know, nothing goes with being",neutral,neutral
+dia103_utt4,so I'm screwed.,joy,anger
+dia104_utt0,"Oh, I'm a duck. I go quack, quack. I'm happy all the time.",joy,joy
+dia104_utt1,Nice try.,sadness,anger
+dia104_utt2,"Wait, wait, wait, wait.",joy,neutral
+dia104_utt5,This is not going to work.,anger,neutral
+dia104_utt6,But this will work.,joy,neutral
+dia104_utt7,You are so great. I love you.,joy,joy
+dia104_utt14,You love me.,joy,joy
+dia104_utt15,"No, I don't! Stop it, stop it, stop it, stop it!",anger,anger
+dia105_utt0,"Hello, Greg? Hi, this is Monica from the plane.",neutral,neutral
+dia105_utt2,"Listen, the number that you gave me, 8535... That is their old number. Jimmy's been giving it out since they moved.",anger,anger
+dia105_utt3,That is their old number. Jimmy's been giving it out since they moved.,anger,neutral
+dia105_utt4,Jenny? That is so Jenny.,joy,joy
+dia105_utt5,"Hey, listen, how would you like to get together, say, next Saturday?",neutral,neutral
+dia105_utt6,"say, next Saturday?",neutral,neutral
+dia105_utt7,"Okay, have that Sunday.",neutral,neutral
+dia105_utt8,The week after that?,joy,neutral
+dia105_utt9,What?,joy,neutral
+dia105_utt10,"You know what, Greg?",anger,neutral
+dia105_utt11,"You know what? We are good, interesting, funny people with good questions.",anger,neutral
+dia106_utt0,"Hey, Chandler, you know that girl you went to college with who became a movie director?",neutral,neutral
+dia106_utt1,"Oh yeah, Dana Keystone, she was in my movement class.",neutral,neutral
+dia106_utt2,What's a movement class?,neutral,neutral
+dia106_utt3,It's Chandler's way of pretending he didn't take mime. LAUGHTER,neutral,joy
+dia106_utt4,"Well, listen, anyway, she's directing the new Al Pacino movie. You gotta get me an audition. Oh, I don't know, man. I haven't talked to her in like ten years.",joy,neutral
+dia106_utt5,"You've got to get me an audition. Oh, I don't know, man. I haven't talked to her in like ten years.",neutral,neutral
+dia107_utt0,I am.,neutral,neutral
+dia107_utt1,What are you talking about? You're a terrific actor.,neutral,joy
+dia108_utt3,Ouch.,anger,anger
+dia108_utt6,Ow! Ow!,anger,anger
+dia108_utt8,I was kind of hoping that was it.,sadness,neutral
+dia108_utt9,"Hey, where are Monica and Rachel anyway?",neutral,neutral
+dia108_utt10,"Yeah, I love you. Okay, bye.",joy,neutral
+dia108_utt11,Hi. Hi.,joy,neutral
+dia108_utt13,"Oh, honey, don't worry. She's going to make it on time.",neutral,neutral
+dia108_utt14,Yeah. Yeah.,neutral,neutral
+dia109_utt0,I guess I set up the video camera to try and entice Joey.,neutral,anger
+dia109_utt1,"But sadly, I could not be enticed.",joy,neutral
+dia109_utt3,I'm Monica. I'm disgusting. I stalk guys and keep their underpants.,sadness,anger
+dia109_utt4,"Well, I think we've all learned something about who's disgusting and who's not.",anger,anger
+dia109_utt5,Huh?,neutral,neutral
+dia109_utt6,"All right. Now, I'm going to get back to my bucket.",neutral,neutral
+dia109_utt7,"I'm only eating the skin, so the chicken's up for grabs.",neutral,neutral
+dia110_utt0,"Oh, okay. Oh, they gave you the old-time pricing.",neutral,neutral
+dia110_utt1,Yeah.,neutral,neutral
+dia110_utt2,"Well, what period is it from?",neutral,neutral
+dia110_utt3,"Uh, it's from your. Like the days of your, you know?",neutral,anger
+dia110_utt4,"Yes, I do.",neutral,neutral
+dia110_utt5,"Oh, it's just perfect.",joy,joy
+dia110_utt6,"Well, I bet it has a great story behind it, too.",joy,neutral
+dia110_utt8,"Oh yes, that I know. This is from White Plains.",joy,neutral
+dia110_utt9,"White Plains. Mm-hmm. Oh, it sounds like such a magical place.",joy,neutral
+dia111_utt0,You still don't think I'm boyfriend material?,anger,sadness
+dia111_utt1,Huh?,neutral,neutral
+dia111_utt2,Saw you checking me out during the game last night.,neutral,anger
+dia112_utt0,I'm... Shut up!,anger,anger
+dia112_utt1,"Goodbye, Phoebe and Ursula. I'll miss you. P.S. Your mom lives in Montauk. You just wrote this!",sadness,anger
+dia112_utt2,"Well, it's pretty much the gist. Except for the poem. You read the poem, right?",neutral,neutral
+dia112_utt3,No.,sadness,neutral
+dia112_utt4,"All right, hang on.",neutral,neutral
+dia113_utt0,"Rachel, it's going to happen. Chandler is going to move in here.",neutral,anger
+dia113_utt2,"No, no, just let me finish, okay?",neutral,neutral
+dia113_utt4,This isn't something that we just impulsively decided to do in Vegas. This is something that we both really want.,neutral,joy
+dia113_utt5,And it is going to happen.,neutral,neutral
+dia113_utt7,"Yes, sweetie.",neutral,neutral
+dia113_utt8,You mean we're not gonna live together anymore?,sadness,sadness
+dia113_utt9,No.,sadness,neutral
+dia113_utt10,"Oh, my God. I'm going to miss you so much.",sadness,sadness
+dia113_utt11,What if it's you?,sadness,anger
+dia113_utt12,"I mean, it's the end of an era.",sadness,sadness
+dia113_utt13,I know!,sadness,joy

@@ -225,6 +225,84 @@ Run last: `python make_figures.py`. It reads only files the other steps wrote (n
 | `ensemble_*.csv/json` | The combined WavLM + Whisper model |
 | `figures/` | Every figure (see `make_figures.py`) |
 
+## Steps 13–14: LLM approach (words written from the audio, then a local LLM)
+
+An LLM reads text, not sound. To keep the whole project audio only, the text is written by Whisper large-v3 from each clip's audio, on this computer. **MELD's own transcript is never shown to the LLM.** (The lexicon rules in `symbolic.py` do read MELD's transcript, so say so in the report.) Nothing is trained: only the prompt changes between attempts. Prompts are compared on dev (the same 794 clips), the best one is run on test once, and the 200 eval clips are picked out of that run by clip id, as for the other approaches.
+
+Extra setup (once). Ollama is a program that runs LLMs on this computer: it starts itself after the install and listens on this computer only, so nothing is sent over the internet. `llama3.1:8b` is Meta's Llama 3.1 with 8 billion parameters (4.9 GB download, runs on the GPU).
+
+```bash
+winget install -e --id Ollama.Ollama
+ollama pull llama3.1:8b
+```
+
+| Step | Command | What it does | Time |
+|---|---|---|---|
+| 13 | `python llm_transcribe.py dev` | Whisper large-v3 writes down the 794 dev clips | 2.5 min |
+| 13 | `python llm_transcribe.py examples` | The same for 12 random train clips (3 per emotion), shown to the LLM in prompt 3 | 30 s |
+| 14 | `python llm_prompt.py tune` | Runs the 3 prompts on dev, writes the comparison | 1.5 min |
+| 13 | `python llm_transcribe.py test` | Writes down the 1,983 test clips (first test audio read of this approach) | 4.5 min |
+| 14 | `python llm_prompt.py test` | Runs the prompt with the best dev macro-F1 on test, once | 1.5 min |
+| 4, 12 | `python evaluate.py`, `python make_figures.py` | Add the LLM to the table and the figures | seconds |
+
+### `llm_transcribe.py` (step 13)
+
+- **`load_model()`**: Whisper large-v3 with its decoder (step 10 used only the encoder), in 16-bit numbers to halve the memory.
+- **`transcribe(paths, processor, model)`**: 16 clips at a time: each is loaded with librosa, turned into a log-mel spectrogram padded with silence to Whisper's 30 s window, and the decoder writes the English text (at most 128 tokens).
+- **`pick_examples(per_class=3)`**: 3 random train clips per emotion (seed 211), for the few-shot prompt. They are random, not hand-picked.
+- **`words(text)`**, **`word_errors(reference, heard)`**: word error rate of Whisper's text against MELD's transcript, the only use of MELD's text in this approach. `words` keeps lower-case letters and digits, so "Don't!" becomes "dont". `word_errors` is the fewest word insertions, deletions and swaps that turn one list into the other.
+- **`main()`**: transcribes one split and writes `transcripts_<split>.csv` (clip id and Whisper's text, with no MELD text in it) and `transcripts_<split>.json` (word error rate, empty transcripts, time). Whisper's word error rate against MELD's text is 0.233 on dev and 0.265 on test, and no clip came out empty.
+
+### `llm_prompt.py` (step 14)
+
+- **`URL`, `MODEL`, `OPTIONS`**: where Ollama listens (`127.0.0.1`, not the name `localhost`, which made every request wait 2 s on this machine), the model, and `temperature` 0 (always take the most likely word, so a prompt gives the same answer each time), `seed` 211, and at most 8 tokens (pieces of words) of reply.
+- **`line(text)`**, **`build(attempt, text, examples)`**: the chat messages for one clip: a system message (the task, plus the label meanings from attempt 2), for attempt 3 the 12 examples as earlier question and answer turns, then the clip.
+- **`ask(messages)`**: sends the messages to Ollama with `urllib` (no extra package) and returns the reply.
+- **`to_label(reply)`**: the first of the four emotion words in the reply, or `None`. A reply with none (the LLM said "Surprise", "Relief" or "pain") is counted as `unparsed` and predicted as `neutral`, the most common class.
+- **`load_clips(name)`**: clip id, true emotion and Whisper's text. It never loads MELD's transcript.
+- **`few_shot_examples()`**: the 12 train lines, shuffled so the same emotion never comes twice in a row.
+- **`classify(...)`**, **`tune()`**, **`final()`**: one prediction per clip; every prompt on dev (`llm_tuning.csv`, plus each attempt's dev predictions); the best dev prompt on test (`llm_full_test.json`, `llm_test_predictions.csv`, and `llm_predictions.csv` for the 200 eval clips).
+
+The prompt of the kept attempt (attempt 3). Attempt 1 is the first paragraph only, attempt 2 adds the four meanings, and attempt 3 adds the examples:
+
+```
+system:  You label the emotion of one spoken line from the TV show Friends. You only see
+         the words, written down from the audio. Answer with exactly one word: anger,
+         joy, neutral or sadness.
+
+         anger: annoyed, irritated, shouting or furious.
+         joy: happy, amused, excited or laughing.
+         sadness: upset, disappointed, hurt or crying.
+         neutral: a plain statement, question or greeting with no strong feeling.
+user:    Line: "<example 1>"          assistant: <its MELD label>
+         ... (12 examples) ...
+user:    Line: "<this clip's Whisper text>"
+         Emotion:
+```
+
+The 12 examples (random train clips and their MELD labels): neutral "I mean, all week long, everywhere I look, there's you."; sadness "I can't seem to say goodbye."; joy "Would you look at her? She's so peaceful."; joy "I... Do you think he'll ever forgive me? I-Of course he will. But, Chandler, the most important thing is that you forgive yourself."; sadness "It was embarrassing. The kids made fun of me."; anger "Look, okay, does this look like a garbage can to you? No."; anger "And last year, is that why you sent us to that medieval times restaurant?"; neutral "How would you feel about taking out my assistant, Tag? I'll pay."; neutral "Hey, so was he excited about the tickets?"; joy "Do not take a nap on this stoop, or you could wake up with your shoes gone."; anger "He's coming. Be cool, be cool, be cool."; sadness "Oh. You, uh, you want to hear a freakish coincidence? Guess who's doing laundry there, too?". Some labels are not clear from the words alone, which is true of MELD in general.
+
+**Prompting took three attempts**, all decided before any test result existed:
+
+| Attempt | Change | Why | Dev macro-F1 | Off-label replies on dev | Test macro-F1 |
+|---|---|---|---|---|---|
+| 1 | The task and the four labels only (zero-shot) | The simplest prompt, as a floor | 0.503 | 12 | not run |
+| 2 | Plus one line saying what each label means | 12 of attempt 1's 794 dev replies were not one of the four labels (for example "Relief" or "pain"), and a bare label name says little about how it is used | 0.512 | 4 | not run |
+| 3 | Plus 12 example lines from train with their labels | Shows the LLM how MELD uses the four labels, the usual next step after saying what they mean | **0.541** | 4 | **0.483** |
+
+Attempt 3 has the best dev macro-F1, so it is the one run on test. Attempts 1 and 2 were never run on test, so no test score was used to choose between them. Their dev predictions are in `outputs/llm_dev_attempt{1,2}_predictions.csv`.
+
+**Results.** All 1,983 test clips: macro-F1 0.483, accuracy 0.557 (F1 per emotion: anger 0.450, joy 0.358, neutral 0.671, sadness 0.452; one off-label reply). That is above every frozen audio model (best: Whisper 0.464) and below fine-tuned WavLM (0.512), fine-tuned Whisper (0.522) and the combined model (0.539). On the 200 eval clips: 0.444 [0.37, 0.51], accuracy 0.460. That interval overlaps the interval of every audio model except the CNN, so with 200 clips no ranking is claimed. The LLM is weakest on joy and relatively better on sadness than fine-tuned Whisper (0.396). Time on the 1,983 test clips: 274 s to transcribe (0.14 s a clip) plus 81 s for the LLM (0.04 s a clip). The LLM sees only the words, so identical words get the same answer whatever the tone: "Hey. Hey." appears twice in dev, once labelled neutral and once joy.
+
+### New outputs (steps 13–14)
+
+| File | Use |
+|---|---|
+| `transcripts_dev/test/examples.csv`, `.json` | Whisper's text for each clip, and its word error rate and time |
+| `llm_tuning.csv`, `llm_dev_attempt{1,2,3}_predictions.csv` | The 3 prompts on dev |
+| `llm_predictions.csv`, `llm_full_test.json` | Predictions for the 200 eval clips (read by `evaluate.py`), and scores on all test clips |
+| `llm_test_predictions.csv` | The prediction for every test clip, for the lab-format file |
+
 ## Progress report outline
 
 1. **Task and motivation:** input (a short spoken utterance), output (emotion label), intended use (e.g. flagging frustrated callers in support lines), why it is hard (natural, overlapping, laugh-track speech).

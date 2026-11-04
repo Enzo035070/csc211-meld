@@ -1,0 +1,8 @@
+{
+  "split": "examples",
+  "model": "openai/whisper-large-v3",
+  "n_clips": 12,
+  "word_error_rate": 0.3782,
+  "empty_transcripts": 0,
+  "seconds": 26
+}

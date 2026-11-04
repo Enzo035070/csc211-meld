@@ -1,0 +1,4 @@
+attempt,prompt,dev_macro_f1,dev_accuracy,unparsed,seconds
+1,zero-shot: the task and the four labels,0.5026,0.5856,12,31
+2,attempt 1 plus a one-line meaning for each label,0.5118,0.6134,4,29
+3,attempt 2 plus 12 labelled example lines from train (3 per emotion),0.5409,0.5932,4,30

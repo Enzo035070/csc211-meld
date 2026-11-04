@@ -94,7 +94,11 @@ DL = [
      "finetuned_whisper-large-v3_predictions.csv", "finetuned_whisper-large-v3_pred",
      636_017_924, "fine-tuned"),
     ("WavLM + Whisper combined", "ensemble_full_test.json", "ensemble_predictions.csv",
-     "ensemble_pred", 315_716_548 + 636_017_924, "combined")
+     "ensemble_pred", 315_716_548 + 636_017_924, "combined"),
+    # size counts the whole pipeline: Llama 3.1 8B (8.03 B) plus Whisper large-v3 (1.55 B)
+    # that writes its input text
+    ("Llama 3.1 8B on Whisper text", "llm_full_test.json", "llm_predictions.csv",
+     "llm_pred", 8_030_000_000 + 1_550_000_000, "LLM")
 ]
 DL = [m for m in DL if (C.OUT_DIR / m[1]).exists()]
 MODEL_RUNS = {
@@ -377,7 +381,7 @@ def confusion_matrices():
 
 def size_vs_score(scores):
     fig, ax = plt.subplots(figsize=(7, 4))
-    for i, kind in enumerate(["from scratch", "frozen", "fine-tuned", "combined"]):
+    for i, kind in enumerate(["from scratch", "frozen", "fine-tuned", "combined", "LLM"]):
         pts = [(m[4], scores[m[0]][0], m[0]) for m in DL if m[5] == kind]
         if not pts:
             continue
@@ -391,7 +395,7 @@ def size_vs_score(scores):
                 textcoords="offset points", xytext=(8, -3), fontsize=8.5, color=INK2)
     ax.set_xscale("log")
     ax.set(title="Model size against macro-F1 on all test clips",
-           xlabel="parameters (log scale)", ylabel="test macro-F1", xlim=(1e4, 3e9))
+           xlabel="parameters (log scale)", ylabel="test macro-F1", xlim=(1e4, 3e10))
     ax.legend(loc="upper left")
     save(fig, "size_vs_score.png")
 

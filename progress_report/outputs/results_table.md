@@ -12,6 +12,7 @@
 | Deep learning: Whisper-large-v3 frozen     | 200 |      0.482 | [0.41, 0.55] |      0.485 |
 | Deep learning: Whisper-large-v3 fine-tuned | 200 |      0.557 | [0.48, 0.61] |      0.560 |
 | Deep learning: WavLM + Whisper combined    | 200 |      0.512 | [0.44, 0.58] |      0.515 |
+| LLM: Llama 3.1 8B on Whisper transcripts   | 200 |      0.444 | [0.37, 0.51] |      0.460 |
 
 - Label set: emotion4 (anger, joy, neutral, sadness). Eval set: 200 MELD test clips, class-balanced, identical for every approach.
 - CI = 95% bootstrap interval for macro-F1 (2,000 resamples).

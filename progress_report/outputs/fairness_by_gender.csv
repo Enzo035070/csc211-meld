@@ -21,3 +21,5 @@ Deep learning: Whisper-large-v3 fine-tuned,F,79,0.519
 Deep learning: Whisper-large-v3 fine-tuned,M,88,0.554
 Deep learning: WavLM + Whisper combined,F,79,0.515
 Deep learning: WavLM + Whisper combined,M,88,0.488
+LLM: Llama 3.1 8B on Whisper transcripts,F,79,0.459
+LLM: Llama 3.1 8B on Whisper transcripts,M,88,0.426
