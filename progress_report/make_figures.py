@@ -228,7 +228,7 @@ def cnn_tuning():
         f"width {w}\n({int(t[t['width'] == w]['params'].iloc[0]):,} params)"
         for w in g.index
     ])
-    ax.set(title="CNN width chosen on dev (mean Â± sd of 3 seeds; grey = each seed)",
+    ax.set(title="CNN width chosen on dev (mean ± sd of 3 seeds; grey = each seed)",
            ylabel="best dev macro-F1")
     ax.margins(x=0.25)
     save(fig, "cnn_tuning.png")
