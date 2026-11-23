@@ -294,6 +294,8 @@ Attempt 3 has the best dev macro-F1, so it is the one run on test. Attempts 1 an
 
 **Results.** All 1,983 test clips: macro-F1 0.483, accuracy 0.557 (F1 per emotion: anger 0.450, joy 0.358, neutral 0.671, sadness 0.452; one off-label reply). That is above every frozen audio model (best: Whisper 0.464) and below fine-tuned WavLM (0.512), fine-tuned Whisper (0.522) and the combined model (0.539). On the 200 eval clips: 0.444 [0.37, 0.51], accuracy 0.460. That interval overlaps the interval of every audio model except the CNN, so with 200 clips no ranking is claimed. The LLM is weakest on joy and relatively better on sadness than fine-tuned Whisper (0.396). Time on the 1,983 test clips: 274 s to transcribe (0.14 s a clip) plus 81 s for the LLM (0.04 s a clip). The LLM sees only the words, so identical words get the same answer whatever the tone: "Hey. Hey." appears twice in dev, once labelled neutral and once joy.
 
+**Reproducibility note (checked Nov 16).** Ollama and the model run on this computer, and the LLM's answers can shift slightly when Ollama is updated. The saved predictions come from the first run, and the Ollama version used then was not written down. A re-run on the 200 eval clips with Ollama 0.40.15 (same prompt and settings, three times) gave 1 different prediction each time: clip_186, "Come on, I'll only use my left hand, huh?" (true label anger), saved as joy and now neutral. Macro-F1 on the 200 clips is 0.4441 instead of 0.4438, so the table value 0.444 still holds. The saved files were not overwritten. If the LLM is run again, write down the Ollama version (`ollama --version`).
+
 ### New outputs (steps 13–14)
 
 | File | Use |
