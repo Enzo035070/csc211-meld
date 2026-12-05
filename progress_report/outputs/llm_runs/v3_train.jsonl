@@ -1,0 +1,201 @@
+{"model": "llama3.1:8b", "options": {"temperature": 0, "seed": 211, "num_ctx": 4096, "num_predict": 32}, "schema": {"type": "object", "properties": {"emotion": {"type": "string", "enum": ["anger", "joy", "neutral", "sadness"]}}, "required": ["emotion"]}, "prompt": "<task>\nLabel the emotion of one spoken line from the TV show Friends. You only see the words,\nwritten down automatically from the audio, so they may contain small mistakes.\n</task>\n\n<labels>\nanger: annoyed, irritated, shouting or furious\njoy: happy, amused, excited or laughing\nneutral: a plain statement, question or greeting with no strong feeling\nsadness: upset, disappointed, hurt or crying\n</labels>\n\n<examples>\n<example_1>\nI mean, all week long, everywhere I look, there's you.\nAnswer: neutral\n</example_1>\n\n<example_2>\nI can't seem to say goodbye.\nAnswer: sadness\n</example_2>\n\n<example_3>\nWould you look at her? She's so peaceful.\nAnswer: joy\n</example_3>\n\n<example_4>\nI... Do you think he'll ever forgive me? I-Of course he will. But, Chandler, the most important thing is that you forgive yourself.\nAnswer: joy\n</example_4>\n\n<example_5>\nIt was embarrassing. The kids made fun of me.\nAnswer: sadness\n</example_5>\n\n<example_6>\nLook, okay, does this look like a garbage can to you? No.\nAnswer: anger\n</example_6>\n\n<example_7>\nAnd last year, is that why you sent us to that medieval times restaurant?\nAnswer: anger\n</example_7>\n\n<example_8>\nHow would you feel about taking out my assistant, Tag? I'll pay.\nAnswer: neutral\n</example_8>\n\n<example_9>\nHey, so was he excited about the tickets?\nAnswer: neutral\n</example_9>\n\n<example_10>\nDo not take a nap on this stoop, or you could wake up with your shoes gone.\nAnswer: joy\n</example_10>\n\n<example_11>\nHe's coming. Be cool, be cool, be cool.\nAnswer: anger\n</example_11>\n\n<example_12>\nOh. You, uh, you want to hear a freakish coincidence? Guess who's doing laundry there, too?\nAnswer: sadness\n</example_12>\n</examples>\n\n<line>\n{line}\n</line>\n\nAnswer with exactly one of the labels."}
+{"clip_id": "dia2_utt3", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.185, "prompt_tokens": 489}
+{"clip_id": "dia11_utt1", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 502}
+{"clip_id": "dia15_utt3", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 489}
+{"clip_id": "dia21_utt13", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 482}
+{"clip_id": "dia28_utt7", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.107, "prompt_tokens": 492}
+{"clip_id": "dia36_utt5", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 483}
+{"clip_id": "dia38_utt0", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 485}
+{"clip_id": "dia47_utt15", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.14, "prompt_tokens": 496}
+{"clip_id": "dia51_utt7", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.109, "prompt_tokens": 491}
+{"clip_id": "dia51_utt9", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 489}
+{"clip_id": "dia54_utt6", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 495}
+{"clip_id": "dia86_utt4", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.139, "prompt_tokens": 491}
+{"clip_id": "dia88_utt0", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 494}
+{"clip_id": "dia89_utt4", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 493}
+{"clip_id": "dia94_utt6", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.142, "prompt_tokens": 496}
+{"clip_id": "dia94_utt12", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 486}
+{"clip_id": "dia95_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 497}
+{"clip_id": "dia95_utt16", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 490}
+{"clip_id": "dia109_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 499}
+{"clip_id": "dia110_utt3", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 484}
+{"clip_id": "dia111_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 491}
+{"clip_id": "dia129_utt10", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.142, "prompt_tokens": 497}
+{"clip_id": "dia131_utt2", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.106, "prompt_tokens": 482}
+{"clip_id": "dia145_utt8", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 493}
+{"clip_id": "dia152_utt9", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 487}
+{"clip_id": "dia152_utt10", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 485}
+{"clip_id": "dia173_utt10", "prediction": "sadness", "raw": "{\"emotion\": \"sadness\"}", "seconds": 0.114, "prompt_tokens": 484}
+{"clip_id": "dia177_utt2", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.106, "prompt_tokens": 488}
+{"clip_id": "dia180_utt14", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 496}
+{"clip_id": "dia182_utt6", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 489}
+{"clip_id": "dia182_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 495}
+{"clip_id": "dia182_utt11", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia186_utt0", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.14, "prompt_tokens": 488}
+{"clip_id": "dia188_utt3", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.143, "prompt_tokens": 497}
+{"clip_id": "dia188_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 488}
+{"clip_id": "dia195_utt4", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 489}
+{"clip_id": "dia199_utt0", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 492}
+{"clip_id": "dia202_utt13", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.142, "prompt_tokens": 492}
+{"clip_id": "dia206_utt7", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.108, "prompt_tokens": 493}
+{"clip_id": "dia218_utt2", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 493}
+{"clip_id": "dia218_utt6", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.144, "prompt_tokens": 517}
+{"clip_id": "dia219_utt11", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 486}
+{"clip_id": "dia231_utt10", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.142, "prompt_tokens": 499}
+{"clip_id": "dia235_utt9", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 490}
+{"clip_id": "dia246_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 502}
+{"clip_id": "dia256_utt2", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.142, "prompt_tokens": 489}
+{"clip_id": "dia273_utt3", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 492}
+{"clip_id": "dia285_utt10", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 491}
+{"clip_id": "dia288_utt7", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 487}
+{"clip_id": "dia295_utt6", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 493}
+{"clip_id": "dia295_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 488}
+{"clip_id": "dia310_utt6", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.151, "prompt_tokens": 505}
+{"clip_id": "dia314_utt9", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 496}
+{"clip_id": "dia316_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.15, "prompt_tokens": 514}
+{"clip_id": "dia317_utt13", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 492}
+{"clip_id": "dia331_utt4", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 499}
+{"clip_id": "dia336_utt1", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 488}
+{"clip_id": "dia337_utt15", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 489}
+{"clip_id": "dia344_utt3", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.143, "prompt_tokens": 499}
+{"clip_id": "dia344_utt11", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 486}
+{"clip_id": "dia351_utt5", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 495}
+{"clip_id": "dia355_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 490}
+{"clip_id": "dia360_utt0", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 495}
+{"clip_id": "dia366_utt6", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 497}
+{"clip_id": "dia376_utt1", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.106, "prompt_tokens": 482}
+{"clip_id": "dia393_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 482}
+{"clip_id": "dia398_utt8", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.139, "prompt_tokens": 487}
+{"clip_id": "dia400_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 493}
+{"clip_id": "dia409_utt2", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 498}
+{"clip_id": "dia413_utt2", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 490}
+{"clip_id": "dia418_utt0", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 502}
+{"clip_id": "dia428_utt8", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 505}
+{"clip_id": "dia432_utt0", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 482}
+{"clip_id": "dia441_utt0", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.14, "prompt_tokens": 494}
+{"clip_id": "dia443_utt4", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 495}
+{"clip_id": "dia448_utt4", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia451_utt7", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.109, "prompt_tokens": 487}
+{"clip_id": "dia454_utt2", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.109, "prompt_tokens": 495}
+{"clip_id": "dia474_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 484}
+{"clip_id": "dia474_utt16", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.141, "prompt_tokens": 484}
+{"clip_id": "dia475_utt0", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 494}
+{"clip_id": "dia488_utt0", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.141, "prompt_tokens": 488}
+{"clip_id": "dia496_utt7", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 496}
+{"clip_id": "dia506_utt7", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.15, "prompt_tokens": 511}
+{"clip_id": "dia507_utt14", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 487}
+{"clip_id": "dia509_utt0", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 490}
+{"clip_id": "dia513_utt4", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.106, "prompt_tokens": 485}
+{"clip_id": "dia518_utt0", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 495}
+{"clip_id": "dia518_utt3", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 491}
+{"clip_id": "dia521_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.149, "prompt_tokens": 501}
+{"clip_id": "dia524_utt4", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 497}
+{"clip_id": "dia529_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 488}
+{"clip_id": "dia538_utt6", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.147, "prompt_tokens": 507}
+{"clip_id": "dia541_utt8", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.139, "prompt_tokens": 486}
+{"clip_id": "dia545_utt3", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 487}
+{"clip_id": "dia546_utt9", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.143, "prompt_tokens": 503}
+{"clip_id": "dia553_utt4", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 492}
+{"clip_id": "dia564_utt3", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 484}
+{"clip_id": "dia568_utt4", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 494}
+{"clip_id": "dia568_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 494}
+{"clip_id": "dia579_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.139, "prompt_tokens": 486}
+{"clip_id": "dia588_utt6", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 490}
+{"clip_id": "dia590_utt0", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 503}
+{"clip_id": "dia590_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.151, "prompt_tokens": 504}
+{"clip_id": "dia602_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 486}
+{"clip_id": "dia604_utt3", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.106, "prompt_tokens": 482}
+{"clip_id": "dia607_utt12", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 486}
+{"clip_id": "dia619_utt3", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.139, "prompt_tokens": 493}
+{"clip_id": "dia619_utt7", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 488}
+{"clip_id": "dia629_utt2", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 486}
+{"clip_id": "dia633_utt5", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia634_utt3", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.141, "prompt_tokens": 489}
+{"clip_id": "dia637_utt0", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 494}
+{"clip_id": "dia638_utt7", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 492}
+{"clip_id": "dia649_utt11", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 493}
+{"clip_id": "dia658_utt6", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 486}
+{"clip_id": "dia658_utt20", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 501}
+{"clip_id": "dia659_utt18", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 489}
+{"clip_id": "dia660_utt6", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 487}
+{"clip_id": "dia664_utt2", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 500}
+{"clip_id": "dia670_utt0", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 487}
+{"clip_id": "dia674_utt0", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.147, "prompt_tokens": 509}
+{"clip_id": "dia679_utt14", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 495}
+{"clip_id": "dia680_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.139, "prompt_tokens": 488}
+{"clip_id": "dia698_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 485}
+{"clip_id": "dia700_utt3", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.106, "prompt_tokens": 487}
+{"clip_id": "dia704_utt3", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 501}
+{"clip_id": "dia712_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 493}
+{"clip_id": "dia714_utt0", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.145, "prompt_tokens": 507}
+{"clip_id": "dia720_utt2", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.14, "prompt_tokens": 483}
+{"clip_id": "dia733_utt4", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 487}
+{"clip_id": "dia736_utt11", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia739_utt10", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.139, "prompt_tokens": 487}
+{"clip_id": "dia740_utt3", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 503}
+{"clip_id": "dia747_utt10", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 491}
+{"clip_id": "dia749_utt7", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.141, "prompt_tokens": 496}
+{"clip_id": "dia752_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 482}
+{"clip_id": "dia752_utt9", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 500}
+{"clip_id": "dia757_utt9", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 488}
+{"clip_id": "dia761_utt4", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 490}
+{"clip_id": "dia763_utt9", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 503}
+{"clip_id": "dia766_utt2", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 486}
+{"clip_id": "dia771_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 484}
+{"clip_id": "dia775_utt0", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.108, "prompt_tokens": 489}
+{"clip_id": "dia780_utt2", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 487}
+{"clip_id": "dia781_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 488}
+{"clip_id": "dia784_utt1", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.151, "prompt_tokens": 507}
+{"clip_id": "dia791_utt9", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 486}
+{"clip_id": "dia801_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 492}
+{"clip_id": "dia806_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 494}
+{"clip_id": "dia813_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 486}
+{"clip_id": "dia816_utt0", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 494}
+{"clip_id": "dia816_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.146, "prompt_tokens": 492}
+{"clip_id": "dia821_utt14", "prediction": "anger", "raw": "{\"emotion\": \"anger\"}", "seconds": 0.107, "prompt_tokens": 483}
+{"clip_id": "dia832_utt10", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 497}
+{"clip_id": "dia834_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 497}
+{"clip_id": "dia839_utt0", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.143, "prompt_tokens": 493}
+{"clip_id": "dia840_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 486}
+{"clip_id": "dia843_utt9", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.146, "prompt_tokens": 532}
+{"clip_id": "dia845_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 496}
+{"clip_id": "dia845_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.109, "prompt_tokens": 497}
+{"clip_id": "dia848_utt1", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.144, "prompt_tokens": 505}
+{"clip_id": "dia855_utt4", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.11, "prompt_tokens": 496}
+{"clip_id": "dia866_utt10", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 492}
+{"clip_id": "dia875_utt8", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 496}
+{"clip_id": "dia876_utt0", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.145, "prompt_tokens": 505}
+{"clip_id": "dia898_utt1", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 486}
+{"clip_id": "dia902_utt12", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.139, "prompt_tokens": 483}
+{"clip_id": "dia902_utt15", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 496}
+{"clip_id": "dia905_utt16", "prediction": "joy", "raw": "{ \"emotion\": \"joy\" }", "seconds": 0.144, "prompt_tokens": 497}
+{"clip_id": "dia910_utt7", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 493}
+{"clip_id": "dia916_utt6", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.108, "prompt_tokens": 491}
+{"clip_id": "dia923_utt0", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia935_utt4", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.146, "prompt_tokens": 507}
+{"clip_id": "dia939_utt9", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 497}
+{"clip_id": "dia944_utt1", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 486}
+{"clip_id": "dia945_utt11", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.144, "prompt_tokens": 490}
+{"clip_id": "dia946_utt9", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia950_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 488}
+{"clip_id": "dia950_utt12", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 487}
+{"clip_id": "dia955_utt5", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 490}
+{"clip_id": "dia980_utt5", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.145, "prompt_tokens": 510}
+{"clip_id": "dia980_utt6", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 500}
+{"clip_id": "dia983_utt2", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 492}
+{"clip_id": "dia988_utt4", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.141, "prompt_tokens": 498}
+{"clip_id": "dia996_utt6", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.151, "prompt_tokens": 505}
+{"clip_id": "dia1003_utt5", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.142, "prompt_tokens": 499}
+{"clip_id": "dia1005_utt2", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.144, "prompt_tokens": 505}
+{"clip_id": "dia1007_utt5", "prediction": "sadness", "raw": "{\"emotion\": \"sadness\"}", "seconds": 0.114, "prompt_tokens": 500}
+{"clip_id": "dia1007_utt7", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 491}
+{"clip_id": "dia1007_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 492}
+{"clip_id": "dia1007_utt13", "prediction": "neutral", "raw": "{ \"emotion\": \"neutral\" }", "seconds": 0.14, "prompt_tokens": 491}
+{"clip_id": "dia1013_utt2", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.14, "prompt_tokens": 493}
+{"clip_id": "dia1017_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.147, "prompt_tokens": 490}
+{"clip_id": "dia1017_utt7", "prediction": "anger", "raw": "{ \"emotion\": \"anger\" }", "seconds": 0.141, "prompt_tokens": 500}
+{"clip_id": "dia1023_utt4", "prediction": "sadness", "raw": "{\"emotion\": \"sadness\"}", "seconds": 0.114, "prompt_tokens": 494}
+{"clip_id": "dia1024_utt11", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 487}
+{"clip_id": "dia1026_utt8", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.148, "prompt_tokens": 485}
+{"clip_id": "dia1035_utt2", "prediction": "sadness", "raw": "{ \"emotion\": \"sadness\" }", "seconds": 0.149, "prompt_tokens": 490}
+{"clip_id": "dia1038_utt13", "prediction": "neutral", "raw": "{\"emotion\": \"neutral\"}", "seconds": 0.107, "prompt_tokens": 488}

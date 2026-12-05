@@ -10,3 +10,6 @@ progress_report/human_labelling/clips/
 
 # Model checkpoints (about 360 MB each for wav2vec2); the history.csv files next to them are kept
 *.pt
+
+# Submitted separately, not pushed from here
+progress_report/submission/bonus/ai.txt

@@ -1,0 +1,8 @@
+{
+  "split": "train",
+  "model": "openai/whisper-large-v3",
+  "n_clips": 200,
+  "word_error_rate": 0.263,
+  "empty_transcripts": 0,
+  "seconds": 52
+}

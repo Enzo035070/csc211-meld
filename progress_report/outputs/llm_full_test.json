@@ -1,29 +1,26 @@
 {
   "model": "llama3.1:8b (Ollama), prompted on Whisper large-v3 transcripts",
+  "prompt_version": "v5",
   "n_clips": 1983,
-  "macro_f1": 0.4827,
-  "accuracy": 0.5572,
+  "macro_f1": 0.4842,
+  "accuracy": 0.5376,
   "per_class_f1": {
-    "anger": 0.4503,
-    "joy": 0.3579,
-    "neutral": 0.671,
-    "sadness": 0.4518
+    "anger": 0.4448,
+    "joy": 0.4635,
+    "neutral": 0.6337,
+    "sadness": 0.3949
   },
-  "dev": {
-    "prompt_attempt": 3,
-    "prompt": "attempt 2 plus 12 labelled example lines from train (3 per emotion)",
-    "best_val_macro_f1": 0.5409
-  },
-  "unparsed_replies": 1,
+  "invalid_replies": 0,
   "empty_transcripts": 0,
   "whisper_word_error_rate": 0.2649,
   "options": {
     "temperature": 0,
     "seed": 211,
-    "num_predict": 8
+    "num_ctx": 4096,
+    "num_predict": 32
   },
   "timing_seconds_on_test": {
-    "llm": 81,
+    "llm": 278,
     "transcribing": 274,
     "n_clips": 1983
   }

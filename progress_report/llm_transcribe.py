@@ -11,6 +11,8 @@ the prompt is fixed):
     python llm_transcribe.py dev        about 2.5 minutes
     python llm_transcribe.py examples   about 30 seconds: 3 random train clips per
                                         emotion, to show the LLM in the few-shot prompt
+    python llm_transcribe.py train      about 1 minute: 50 random train clips per emotion
+                                        (not the examples), to develop prompts on (Lab 8)
     python llm_transcribe.py test       about 4.5 minutes
 Outputs: outputs/transcripts_<split>.csv  (clip_id, text)
          outputs/transcripts_<split>.json (word error rate, empty transcripts, time)
@@ -80,11 +82,24 @@ def pick_examples(per_class=3):
     return train.groupby("emotion").sample(n=per_class, random_state=C.SEED).reset_index(drop=True)
 
 
+def pick_train_subset(per_class=50):
+    """A fixed training subset to develop prompts on (Lab 8): 50 random train clips per
+    emotion, leaving out the few-shot example clips, which appear in a prompt."""
+    train = load_split("train")
+    train = train[~train["clip_id"].isin(pick_examples()["clip_id"])]
+    return train.groupby("emotion").sample(n=per_class, random_state=C.SEED).reset_index(drop=True)
+
+
 def main():
     split = sys.argv[1] if len(sys.argv) > 1 else ""
-    if split not in ("dev", "test", "examples"):
-        raise SystemExit("Usage: python llm_transcribe.py dev|test|examples")
-    clips = pick_examples() if split == "examples" else load_split(split)
+    if split not in ("dev", "test", "examples", "train"):
+        raise SystemExit("Usage: python llm_transcribe.py dev|test|examples|train")
+    if split == "examples":
+        clips = pick_examples()
+    elif split == "train":
+        clips = pick_train_subset()
+    else:
+        clips = load_split(split)
     print(f"{split}: {len(clips)} clips")
 
     start = time.time()

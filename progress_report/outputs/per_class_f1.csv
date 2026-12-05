@@ -11,4 +11,4 @@ Deep learning: WavLM-large fine-tuned,0.636,0.4,0.444,0.43
 Deep learning: Whisper-large-v3 frozen,0.51,0.424,0.55,0.444
 Deep learning: Whisper-large-v3 fine-tuned,0.512,0.577,0.606,0.535
 Deep learning: WavLM + Whisper combined,0.577,0.449,0.523,0.5
-LLM: Llama 3.1 8B on Whisper transcripts,0.588,0.29,0.43,0.468
+LLM: Llama 3.1 8B on Whisper transcripts,0.438,0.582,0.462,0.494

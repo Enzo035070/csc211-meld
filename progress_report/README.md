@@ -296,6 +296,43 @@ Attempt 3 has the best dev macro-F1, so it is the one run on test. Attempts 1 an
 
 **Reproducibility note (checked Nov 16).** Ollama and the model run on this computer, and the LLM's answers can shift slightly when Ollama is updated. The saved predictions come from the first run, and the Ollama version used then was not written down. A re-run on the 200 eval clips with Ollama 0.40.15 (same prompt and settings, three times) gave 1 different prediction each time: clip_186, "Come on, I'll only use my left hand, huh?" (true label anger), saved as joy and now neutral. Macro-F1 on the 200 clips is 0.4441 instead of 0.4438, so the table value 0.444 still holds. The saved files were not overwritten. If the LLM is run again, write down the Ollama version (`ollama --version`).
 
+### `llm_harness.py` (step 14, second version: follows Lab 8)
+
+Rebuilt on Nov 19 because the first version (`llm_prompt.py`) did not follow Lab 8: it tried prompts on dev only (no training subset, no control version), read answers with a regular expression and turned unreadable answers into neutral, and did not save the responses. `llm_prompt.py` and its outputs are kept as the first version (`outputs/llm_attempt1_*`, `llm_dev_attempt{1,2,3}_predictions.csv`, `llm_tuning.csv`; its test macro-F1 was 0.483).
+
+Run `python llm_transcribe.py train` once (200 train clips, 50 per emotion, seed 211, not the 12 few-shot example clips; 52 s; word error rate 0.263), then:
+
+| Command | What it does | Time |
+|---|---|---|
+| `python llm_harness.py` | Every prompt in `PROMPTS` on the 200-clip training subset | ~30 s per prompt |
+| `python llm_harness.py val v0 v3 v4 v5` | The best few on the 794 dev clips | ~2 min per prompt |
+| `python llm_harness.py test v5` | The chosen prompt on test, once | ~5 min |
+
+- **`PROMPTS`**: one template per version, in Lab 8's labelled sections (`<task>`, `<labels>`, `<examples>`, `<line>`), with the change and the hypothesis written above each.
+- **`predict(prompt, text)`**: sends one prompt to Ollama with `format` set to a JSON schema that allows only the four labels (temperature 0, seed 211). Anything else is `None` and is written as INVALID, which counts as wrong.
+- **`run(version, clips, set_name)`**: prints the exact prompt for the first clip, then saves every response (raw reply, prediction, seconds, prompt tokens) to `outputs/llm_runs/<version>_<set>.jsonl`, whose first line is the setup. If the setup and clips are unchanged it reuses the saved responses.
+- **`compare(...)`**: macro-F1, accuracy, invalid answers, seconds per clip, and fixes and breaks against the first version; appends a row per version to `outputs/llm_prompt_log.csv`.
+- **`test(version)`**: the single test run: `llm_full_test.json`, `llm_test_predictions.csv`, `llm_predictions.csv` (the 200 eval clips) and `submission/llm_eval.csv` (Lab 3 format, moved to `submission/bonus/`).
+
+**Prompt log** (Ollama 0.40.15, llama3.1:8b; 0 invalid answers in every run):
+
+| Version | Change | Hypothesis | Train macro-F1 / acc. (200) | Dev macro-F1 / acc. (794) |
+|---|---|---|---|---|
+| v0 | Baseline: task and the four labels (first version's attempt 1) | | 0.503 / 0.505 | 0.528 / 0.587 |
+| v1 | Control: labels listed in reverse order | Should not matter; the change is the noise floor | 0.540 / 0.535 (15 fixes, 9 breaks) | – |
+| v2 | v0 + a meaning for each label (first version's attempt 2) | Saying what each emotion sounds like in words moves lines away from neutral | 0.448 / 0.470 (neutral 110 of 200) | – |
+| v3 | v2 + 12 labelled train examples (first version's attempt 3) | Real examples show how little some emotions show in the words | 0.488 / 0.510 | 0.518 / 0.596 |
+| v4 | v0 + "short greetings, thanks and friendly teasing are usually said happily" | v0's largest error group on train: 22 of 50 joy clips called neutral, mostly greetings and thanks | 0.537 / 0.530 | 0.536 / 0.597 |
+| v5 | v4 + "a question or disagreement is not anger unless the speaker is clearly annoyed" | v0's second largest group: 14 of 50 neutral clips called anger, mostly questions | **0.556** / 0.555 (24 fixes, 14 breaks) | **0.541** / 0.581 |
+
+The control moved train macro-F1 by 0.037, so only v5 (+0.053) beats the noise floor on train. On dev, v5 is best but only 0.013 above v0. v5 has the best dev score, so it is the one run on test.
+
+**Results (v5).** All 1,983 test clips: macro-F1 0.484, accuracy 0.538 (F1: anger 0.445, joy 0.464, neutral 0.634, sadness 0.395), 0 invalid. Against the first version: joy up from 0.358, sadness down from 0.452, overall the same (0.483). On the 200 eval clips: 0.494 [0.42, 0.56], accuracy 0.495. Time: 0.14 s a clip for the LLM (the JSON schema made it slower than the first version's 0.04 s), plus 0.14 s a clip to transcribe.
+
+### `submission/bonus/` (bonus progress report, Nov 20)
+
+`ml_train.py` (the combined model's training, self-contained: WavLM-large and Whisper fine-tuning with the kept recipes, `combine` for the weight on dev, `curves` for `weights/training_curves.png`), `ml_inference.py` (loads the 5 checkpoints from `weights/` and predicts `sample.flac`; `csv` writes `ml_eval.csv` from the saved test probabilities, macro-F1 0.5393, same as step 11), `llm_harness.py` (copy of the step above), `llm_inference.py` (Whisper transcript + prompt v5 on `sample.flac`), `eval.py` (every number in the report from the five CSVs), `make_diagram.py` (`model_diagram.png`), `progress.docx` / `progress.pdf`. On this computer `weights/<model>_seed<N>` are links to the run folders in `dl_runs/`; the weight files themselves are not copied.
+
 ### New outputs (steps 13–14)
 
 | File | Use |
