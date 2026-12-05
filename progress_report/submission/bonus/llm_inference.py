@@ -22,7 +22,7 @@ from transformers import WhisperForConditionalGeneration, WhisperProcessor
 SR = 16000
 LABELS = ["anger", "joy", "neutral", "sadness"]
 WHISPER = "openai/whisper-large-v3"
-URL = "http://127.0.0.1:11434/api/chat"  # Ollama on this computer
+URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "llama3.1:8b"
 OPTIONS = {"temperature": 0, "seed": 211, "num_ctx": 4096, "num_predict": 32}
 SCHEMA = {
@@ -30,7 +30,6 @@ SCHEMA = {
     "properties": {"emotion": {"type": "string", "enum": LABELS}},
     "required": ["emotion"],
 }
-# prompt v5 from llm_harness.py; {line} is replaced by the transcript
 PROMPT = """<task>
 Label the emotion of one spoken line from the TV show Friends. You only see the words,
 written down automatically from the audio, so they may contain small mistakes.

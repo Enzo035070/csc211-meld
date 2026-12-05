@@ -36,20 +36,18 @@ from sklearn.metrics import f1_score
 
 SEED = 211
 LABELS = ["anger", "joy", "neutral", "sadness"]
-MELD_DIR = Path(r"D:\csc211-meld\data")  # manifest.csv and audio
+MELD_DIR = Path(r"D:\csc211-meld\data")
 ROOT = Path(__file__).resolve().parent
-OUT_DIR = ROOT / "outputs"  # transcripts, saved responses and the prompt log
+OUT_DIR = ROOT / "outputs"
 
-# the number instead of "localhost", which made every request wait 2 s on this computer
 URL = "http://127.0.0.1:11434/api/chat"
-MODEL = "llama3.1:8b"  # Ollama 0.40.15
+MODEL = "llama3.1:8b"
 OPTIONS = {
-    "temperature": 0,  # always take the most likely next token, so runs repeat
+    "temperature": 0,
     "seed": SEED,
-    "num_ctx": 4096,  # context window in tokens; the longest prompt (v3) is under 1,000
-    "num_predict": 32,  # room for the short JSON answer
+    "num_ctx": 4096,
+    "num_predict": 32,
 }
-# the JSON the model must answer in: exactly one of the labels
 SCHEMA = {
     "type": "object",
     "properties": {"emotion": {"type": "string", "enum": LABELS}},
@@ -105,41 +103,18 @@ def examples_block():
     return "<examples>\n" + "\n\n".join(parts) + "\n</examples>"
 
 
-# One entry per prompt version. {line} is replaced by each clip's transcript.
-# The change and the hypothesis are written above each version BEFORE it is run.
 PROMPTS = {
-    # baseline (llm_prompt.py attempt 1): the task and the four labels
     "v0": f"{TASK}\n\n{LABELS_V0}\n\n{LINE}",
 
-    # control: v0 with the labels listed in reverse order
-    # hypothesis: this should not matter, so the change in score is the noise floor;
-    #             a later change must beat it to count
     "v1": f"{TASK}\n\n{LABELS_V1}\n\n{LINE}",
 
-    # change: a short meaning for each label (llm_prompt.py attempt 2)
-    # hypothesis: the model calls many lines neutral; saying what each emotion sounds like in
-    #             words (e.g. joy = amused, laughing) will move some of those to the right emotion
     "v2": f"{TASK}\n\n{MEANINGS}\n\n{LINE}",
 
-    # change: v2 plus 12 labelled example lines from train, 3 per emotion (llm_prompt.py attempt 3)
-    # hypothesis: real examples show how short and casual the lines are, and how little some
-    #             emotions show in the words, so the model will copy the right threshold
     "v3": f"{TASK}\n\n{MEANINGS}\n\n{examples_block()}\n\n{LINE}",
 
-    # Error analysis of v0 on train: the largest group of mistakes is joy called neutral
-    # (22 of 50 joy clips), almost all short greetings and thanks ("Hey.", "Thanks.",
-    # "Rach. Hi. Hi."). v2's meanings made this worse (37), so v4 and v5 build on v0.
-    # change: v0 plus one sentence in <task> about how greetings sound in this show
-    # hypothesis: the friends greet each other warmly, and MELD labels many of those lines
-    #             joy; saying so will fix joy-as-neutral mistakes without breaking much else
     "v4": f"{TASK[:-7]}In this show, short greetings, thanks and friendly teasing between the\n"
           f"friends are usually said happily.\n</task>\n\n{LABELS_V0}\n\n{LINE}",
 
-    # The second largest group in v0: neutral called anger (14 of 50), mostly questions and
-    # mild disagreement ("So what if you saw him with a girl?").
-    # change: v4 plus one sentence in <task> saying questions are not anger by themselves
-    # hypothesis: the model reads a challenging question as anger; saying that a question or
-    # disagreement needs clear annoyance to be anger will fix some of those
     "v5": f"{TASK[:-7]}In this show, short greetings, thanks and friendly teasing between the\n"
           f"friends are usually said happily. A question or a disagreement is not anger unless\n"
           f"the speaker is clearly annoyed.\n</task>\n\n{LABELS_V0}\n\n{LINE}",
@@ -150,8 +125,8 @@ def load_set(name):
     """Clip id, true emotion and Whisper's text. MELD's own transcript is never loaded."""
     labels = load_split(name)[["clip_id", "emotion"]]
     heard = pd.read_csv(OUT_DIR / f"transcripts_{name}.csv")
-    clips = labels.merge(heard, on="clip_id")  # train: only the transcribed subset
-    clips["text"] = clips["text"].fillna("")  # a clip Whisper heard nothing in
+    clips = labels.merge(heard, on="clip_id")
+    clips["text"] = clips["text"].fillna("")
     return clips
 
 
@@ -210,7 +185,6 @@ def preds_of(results):
 
 
 def macro_f1(truth, preds):
-    # INVALID is not one of the labels, so it always counts as wrong
     return f1_score(truth, preds, labels=LABELS, average="macro", zero_division=0)
 
 
@@ -283,7 +257,6 @@ def test(version):
     out.to_csv(OUT_DIR / "llm_test_predictions.csv", index=False)
     pd.DataFrame({"Example ID": clips["clip_id"], "LLM Prediction": preds}).to_csv(
         ROOT / "llm_eval.csv", index=False)
-    # the 200 eval clips are test clips, so pick their rows by clip id
     evals = pd.read_csv(OUT_DIR / "eval_set.csv")[["item", "clip_id"]]
     heard = clips[["clip_id", "text"]].rename(columns={"text": "heard"})
     evals.merge(out[["clip_id", "llm_pred"]], on="clip_id").merge(heard, on="clip_id").to_csv(

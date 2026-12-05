@@ -21,7 +21,7 @@ from sklearn.metrics import accuracy_score, f1_score
 HERE = Path(__file__).resolve().parent
 LABELS = ["anger", "joy", "neutral", "sadness"]
 SEED, RESAMPLES = 211, 2000
-APPROACHES = [  # (name, file, column) for each approach scored on the full test set
+APPROACHES = [
     ("Algorithmic approach (acoustic rules)", "symbolic_eval.csv", "Algorithmic Prediction"),
     ("ML approach (WavLM + Whisper, combined)", "ml_eval.csv", "ML Prediction"),
     ("LLM approach (Whisper words, Llama 3.1 8B)", "llm_eval.csv", "LLM Prediction"),
@@ -29,7 +29,6 @@ APPROACHES = [  # (name, file, column) for each approach scored on the full test
 
 
 def macro_f1(truth, pred):
-    # INVALID is not one of the labels, so it always counts as wrong
     return f1_score(truth, pred, labels=LABELS, average="macro", zero_division=0)
 
 

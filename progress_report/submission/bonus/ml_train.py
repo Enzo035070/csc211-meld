@@ -38,24 +38,22 @@ from torch import nn
 from transformers import (AutoFeatureExtractor, AutoModelForAudioClassification,
                           WhisperFeatureExtractor, WhisperModel)
 
-MELD_DIR = Path(r"D:\csc211-meld\data")  # manifest.csv and audio/{train,dev,test}
+MELD_DIR = Path(r"D:\csc211-meld\data")
 WEIGHTS = Path(__file__).resolve().parent / "weights"
 LABELS = ["anger", "joy", "neutral", "sadness"]
 SR = 16000
-CLIP_SAMPLES = 8 * SR  # every model reads the first 8 s of a clip
+CLIP_SAMPLES = 8 * SR
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 SEEDS = {"wavlm": [211, 212], "whisper": [211, 212, 213]}
 
-# hyperparameters (each one's reason is in the report and README)
-LR, HEAD_LR, FROZEN_EPOCHS = 1e-5, 1e-3, 1  # pretrained layers, new layers
+LR, HEAD_LR, FROZEN_EPOCHS = 1e-5, 1e-3, 1
 WAVLM = {"name": "microsoft/wavlm-large", "batch": 8, "max_epochs": 15, "patience": 3}
 WHISPER = {"name": "openai/whisper-large-v3", "batch": 16, "max_epochs": 10, "patience": 3,
            "trained_layers": 8, "window_s": 10}
-FRAMES_PER_S, SAMPLES_PER_FRAME = 50, 320  # Whisper encoder frames
-W_GRID = np.round(np.arange(0, 1.01, 0.1), 1)  # weight of WavLM when combining
+FRAMES_PER_S, SAMPLES_PER_FRAME = 50, 320
+W_GRID = np.round(np.arange(0, 1.01, 0.1), 1)
 
 
-# ---------------------------------------------------------------- data
 
 def load_split(split):
     """Manifest rows for one split: the 4 emotions, clips 1 to 10 s long."""
@@ -90,7 +88,6 @@ def macro_f1(truth, pred):
     return f1_score(truth, pred, labels=[0, 1, 2, 3], average="macro", zero_division=0)
 
 
-# ---------------------------------------------------------------- WavLM-large
 
 def length_groups(waves, size, rng=None):
     """Groups of clips with similar lengths, so a group needs almost no padding.
@@ -98,7 +95,7 @@ def length_groups(waves, size, rng=None):
     order = np.argsort([len(w) for w in waves], kind="stable")
     groups = [order[i:i + size] for i in range(0, len(order), size)]
     if rng is not None:
-        rng.shuffle(groups)  # shuffle the group order every epoch
+        rng.shuffle(groups)
     return groups
 
 
@@ -114,7 +111,7 @@ def wavlm_model():
     """WavLM-large with the two new layers (projector 1024 -> 256, classifier 256 -> 4)."""
     model = AutoModelForAudioClassification.from_pretrained(
         WAVLM["name"], num_labels=len(LABELS), apply_spec_augment=False).to(DEVICE)
-    model.freeze_feature_encoder()  # the convolutional part reading the waveform
+    model.freeze_feature_encoder()
     return model
 
 
@@ -129,15 +126,12 @@ def wavlm_predict(model, waves, extractor):
     return probs
 
 
-# ---------------------------------------------------------------- Whisper large-v3
 
 def whisper_encoder():
     """Whisper large-v3's encoder, cut from a 30 s to a 10 s window (first 500 positions)."""
-    # training in 16 bit gave a NaN loss so the encoder is converted to 32 bit
-    # loading 16 bit first gives the same values with half the peak memory
     model = WhisperModel.from_pretrained(WHISPER["name"], dtype=torch.float16)
     encoder = model.get_encoder()
-    del model  # frees the decoder
+    del model
     encoder = encoder.float()
     n = WHISPER["window_s"] * FRAMES_PER_S
     positions = nn.Embedding(n, encoder.config.d_model)
@@ -190,7 +184,6 @@ def whisper_predict(model, waves, extractor):
     return probs
 
 
-# ---------------------------------------------------------------- training
 
 def train(kind, seed):
     """Fine-tune one model with one seed. Epoch 1 trains only the new layers; then the
@@ -206,7 +199,7 @@ def train(kind, seed):
     if kind == "wavlm":
         extractor = AutoFeatureExtractor.from_pretrained(cfg["name"])
         model = wavlm_model()
-        model.gradient_checkpointing_enable()  # recompute in-between values: fits 16 GB
+        model.gradient_checkpointing_enable()
         pretrained = [p for p in model.base_model.parameters() if p.requires_grad]
     else:
         extractor = WhisperFeatureExtractor.from_pretrained(cfg["name"],
@@ -229,7 +222,7 @@ def train(kind, seed):
     for epoch in range(1, cfg["max_epochs"] + 1):
         start = time.perf_counter()
         for p in pretrained:
-            p.requires_grad = epoch > FROZEN_EPOCHS  # Adam skips weights with no gradient
+            p.requires_grad = epoch > FROZEN_EPOCHS
         model.train()
         losses = []
         if kind == "wavlm":
@@ -244,7 +237,7 @@ def train(kind, seed):
         else:
             order = rng.permutation(len(train_waves))
             for idx, x, n in whisper_batches(train_waves, order, extractor, cfg["batch"]):
-                with torch.autocast("cuda", dtype=torch.bfloat16):  # 16-bit maths: fits 16 GB
+                with torch.autocast("cuda", dtype=torch.bfloat16):
                     logits = model(x, n)
                 loss = loss_fn(logits.float(), y_train[idx])
                 opt.zero_grad()
@@ -262,13 +255,13 @@ def train(kind, seed):
         pd.DataFrame(history).to_csv(run_dir / "history.csv", index=False)
         if best is None or history[-1]["val_macro_f1"] > best:
             best = history[-1]["val_macro_f1"]
-            torch.save(model.state_dict(), run_dir / "best.pt")  # the weight checkpoint
+            torch.save(model.state_dict(), run_dir / "best.pt")
             np.save(run_dir / "dev_probs.npy", dev_probs)
             since_best = 0
         else:
             since_best += 1
             if since_best >= cfg["patience"]:
-                break  # early stopping on dev macro-F1
+                break
 
 
 def combine():
@@ -301,7 +294,7 @@ def curves():
     left.set(xlabel="Epoch", ylabel="Training loss (class-weighted cross-entropy)")
     right.set(xlabel="Epoch", ylabel="Dev macro-F1")
     for ax in (left, right):
-        ax.axvline(FROZEN_EPOCHS + 0.5, color="grey", linestyle=":")  # pretrained layers unfreeze
+        ax.axvline(FROZEN_EPOCHS + 0.5, color="grey", linestyle=":")
         ax.legend(fontsize=8)
     fig.tight_layout()
     fig.savefig(WEIGHTS / "training_curves.png", dpi=200)
